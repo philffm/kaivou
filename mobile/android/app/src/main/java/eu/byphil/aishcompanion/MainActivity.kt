@@ -50,9 +50,6 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
-import com.google.mlkit.vision.barcode.common.Barcode
-import com.google.mlkit.vision.codescanner.GmsBarcodeScannerOptions
-import com.google.mlkit.vision.codescanner.GmsBarcodeScanning
 
 /**
  * Kaivou on the phone: Today, Feeds, Library and Notes, as on the iPhone.
@@ -192,12 +189,9 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    private fun scan(onResult: (String?) -> Unit) {
-        val options = GmsBarcodeScannerOptions.Builder().setBarcodeFormats(Barcode.FORMAT_QR_CODE).build()
-        GmsBarcodeScanning.getClient(this, options).startScan()
-            .addOnSuccessListener { onResult(it.rawValue) }
-            .addOnFailureListener { onResult(null) }
-    }
+    // made with the activity: the F-Droid scanner registers for its result before the activity starts
+    private val scanner = QrScanner(this)
+    private fun scan(onResult: (String?) -> Unit) = scanner.scan(onResult)
 }
 
 /** The four tabs of the iPhone; Settings is a screen of its own, behind the gear on Today. */
@@ -296,7 +290,7 @@ private fun App(model: AppModel, onScan: ((String?) -> Unit) -> Unit, onReady: (
                     feedSource = "feed:" + f.url; feedSel = ""; go(Tab.Feeds)
                 })
             }
-            listOf("account" to "Account & Plan", "sync" to "Library sync", "ai" to "On-device AI", "feeds" to "Feed preferences",
+            listOf("account" to "Account & Plan", "sync" to "Library sync", "ai" to (if (LocalLlm.SUPPORTED) "On-device AI" else "Summaries & reading"), "feeds" to "Feed preferences",
                 "access" to "Accessibility", "storage" to "Storage", "backup" to "Backup & restore", "alarm" to "Morning alarm").forEach { (panel, title) ->
                 add(PaletteEntry("Settings", title, Icons.Outlined.Settings, detail = "Settings") { webUrl = ""; openSettings(panel) })
             }

@@ -92,7 +92,8 @@ fun SettingsScreen(model: AppModel, onScan: ((String?) -> Unit) -> Unit, startPa
     val rows = listOf(
         SettingsRow("account", "ACCOUNT", Icons.Outlined.Person, "Account & Plan", if (model.accountEmail.isNotBlank()) model.accountEmail else "Sign in with an email code", "login log in sign in email code otp plan license pro account"),
         SettingsRow("sync", "ACCOUNT", Icons.Outlined.Sync, "Library sync", if (model.library.isConnected()) "Joined · " + model.library.config()?.label().orEmpty() else "Join the library of your browser", "library sync nextcloud webdav s3 notes encrypted passphrase browser articles"),
-        SettingsRow("ai", "SUMMARIZING", Icons.Outlined.AutoAwesome, "On-device AI", "Model · summary language · highlights · read aloud", "model gemma download language ghost highlight key passages read aloud tts speak summary"),
+        SettingsRow("ai", "SUMMARIZING", Icons.Outlined.AutoAwesome, if (LocalLlm.SUPPORTED) "On-device AI" else "Summaries & reading",
+            if (LocalLlm.SUPPORTED) "Model · summary language · highlights · read aloud" else "Summary language · highlights · read aloud", "model gemma download language ghost highlight key passages read aloud tts speak summary"),
         SettingsRow("feeds", "FEEDS", Icons.Outlined.RssFeed, "Feed preferences", if (model.groupSimilar) "Grouping similar items" else "Not grouping", "group similar stories stacks refresh"),
         SettingsRow("access", "APP", Icons.Outlined.Accessibility, "Accessibility", if (model.leftHanded) "Left-handed layout" else "Right-handed layout", "left handed right hand thumb reach text size font large accessibility"),
         SettingsRow("storage", "APP", Icons.Outlined.Storage, "Storage", "Archive, models and cache", "storage space disk archive clear delete models cache free"),
@@ -122,7 +123,7 @@ fun SettingsScreen(model: AppModel, onScan: ((String?) -> Unit) -> Unit, startPa
             null -> {}
                         "account" -> AccountCard(model)
                         "sync" -> LibrarySyncCard(model, onScan)
-                        "ai" -> { ModelCard(model); SummaryCard(model) }
+                        "ai" -> { if (LocalLlm.SUPPORTED) ModelCard(model); SummaryCard(model) }
                         "feeds" -> FeedsCard(model)
                         "storage" -> StorageCard(model)
                         "access" -> AccessibilityCard(model)

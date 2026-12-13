@@ -1,0 +1,28 @@
+# Build recipe for F-Droid: goes into a merge request on gitlab.com/fdroid/fdroiddata as metadata/eu.byphil.kaivou.yml.
+# Before sending it: set `commit` to a tag that contains the fdroid flavor, and versionName/versionCode to its version.
+Categories:
+  - Reading
+License: AGPL-3.0-only
+AuthorName: byPhil
+WebSite: https://kaivou.byphil.eu
+SourceCode: https://github.com/philffm/kaivou
+IssueTracker: https://github.com/philffm/kaivou/issues
+
+AutoName: Kaivou
+
+RepoType: git
+Repo: https://github.com/philffm/kaivou.git
+
+Builds:
+  - versionName: 'TODO'
+    versionCode: 0
+    commit: TODO
+    subdir: mobile/android/app
+    sudo:
+      - apt-get update
+      - apt-get install -y nodejs
+    gradle:
+      - fdroid
+
+AutoUpdateMode: None
+UpdateCheckMode: None

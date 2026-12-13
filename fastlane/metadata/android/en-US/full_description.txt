@@ -1,0 +1,12 @@
+Kaivou is a calm reading app: follow feeds, keep what you want to read, mark what matters.
+
+* RSS and Atom feeds, with a starter list and OPML import
+* Your reading list and books, with highlights and notes
+* Read aloud
+* A morning alarm that reads you your briefing, an article or one of your highlights
+* Sync with the Kaivou browser extension through your own Nextcloud, WebDAV or S3 storage, end-to-end encrypted
+* Everything works without an account
+
+This F-Droid build contains free software only. Unlike the APK on GitHub it has no on-device AI model, so it does not write summaries on the phone; summaries made in your browser arrive with the sync. QR codes are read with ZXing, which needs the camera.
+
+Optional online services (byPhil Cloud, sign-in) are off until you use them.

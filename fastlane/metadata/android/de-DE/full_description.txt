@@ -1,0 +1,12 @@
+Kaivou ist eine ruhige Lese-App: Feeds folgen, aufheben, was du lesen willst, markieren, was zählt.
+
+* RSS- und Atom-Feeds, mit Startliste und OPML-Import
+* Deine Leseliste und Bücher, mit Markierungen und Notizen
+* Vorlesen
+* Ein Wecker, der dir dein Briefing, einen Artikel oder eine deiner Markierungen vorliest
+* Abgleich mit der Kaivou-Browsererweiterung über deine eigene Nextcloud, WebDAV oder S3, Ende-zu-Ende verschlüsselt
+* Alles funktioniert ohne Konto
+
+Diese F-Droid-Version enthält nur freie Software. Anders als die APK auf GitHub hat sie kein KI-Modell auf dem Gerät und schreibt deshalb keine Zusammenfassungen auf dem Handy; Zusammenfassungen aus deinem Browser kommen mit dem Abgleich. QR-Codes liest sie mit ZXing, dafür braucht sie die Kamera.
+
+Optionale Online-Dienste (byPhil Cloud, Anmeldung) sind aus, bis du sie benutzt.

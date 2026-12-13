@@ -99,7 +99,7 @@ private fun ShareSheet(link: String?, text: String, canSend: Boolean, onNote: ()
             Text("Kaivou", style = MaterialTheme.typography.titleMedium)
             Text(link ?: text, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 3, overflow = TextOverflow.Ellipsis)
             if (link == null) { Button(onClick = onNote, modifier = Modifier.fillMaxWidth()) { Text("Save as a note") }; return@Column }
-            Button(onClick = onSummarize, modifier = Modifier.fillMaxWidth()) { Icon(Icons.Filled.AutoAwesome, null, Modifier.size(18.dp)); Text("  Summarize on this phone") }
+            if (LocalLlm.SUPPORTED) Button(onClick = onSummarize, modifier = Modifier.fillMaxWidth()) { Icon(Icons.Filled.AutoAwesome, null, Modifier.size(18.dp)); Text("  Summarize on this phone") }
             if (canSend) OutlinedButton(onClick = onSend, modifier = Modifier.fillMaxWidth()) { Icon(Icons.AutoMirrored.Filled.Send, null, Modifier.size(18.dp)); Text("  Send to browser") }
             OutlinedButton(onClick = onNote, modifier = Modifier.fillMaxWidth()) { Text("Save as a note") }
             OutlinedButton(onClick = {

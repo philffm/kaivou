@@ -211,7 +211,7 @@ fun FeedsScreen(
                         IconButton(onClick = { menuOpen = true }) { Icon(Icons.Filled.MoreVert, contentDescription = "More") }
                         DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
                             DropdownMenuItem(text = { Text("Today's briefing") }, leadingIcon = { Icon(Icons.Filled.WbSunny, null) }, onClick = { menuOpen = false; showBriefing = true })
-                            DropdownMenuItem(text = { Text(if (model.rating) "Rating by mood…" else "Rate by mood (on-device AI)") }, leadingIcon = { Icon(Icons.Filled.Mood, null) }, enabled = !model.rating,
+                            if (LocalLlm.SUPPORTED) DropdownMenuItem(text = { Text(if (model.rating) "Rating by mood…" else "Rate by mood (on-device AI)") }, leadingIcon = { Icon(Icons.Filled.Mood, null) }, enabled = !model.rating,
                                 onClick = { menuOpen = false; scope.launch { snackbar.showSnackbar(model.rateMood()) } })
                         }
                     }
@@ -262,7 +262,7 @@ fun FeedsScreen(
                             )
                             else LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                                 if (!searchActive && source == "all") item(key = "recap") {
-                                    Box(Modifier.padding(bottom = 10.dp)) { RecapCard(model) { scope.launch { model.refreshRecap()?.let { snackbar.showSnackbar(it) } } } }
+                                    if (LocalLlm.SUPPORTED) Box(Modifier.padding(bottom = 10.dp)) { RecapCard(model) { scope.launch { model.refreshRecap()?.let { snackbar.showSnackbar(it) } } } }
                                 }
                                 itemsIndexed(stacks, key = { _, it -> selectionKey(it.lead.feed.url, it.lead.stored.item.id) }) { row, st ->
                                     val leadKey = selectionKey(st.lead.feed.url, st.lead.stored.item.id)
