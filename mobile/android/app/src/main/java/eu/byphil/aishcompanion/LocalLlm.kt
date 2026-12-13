@@ -12,9 +12,6 @@ import com.google.ai.edge.litertlm.EngineConfig
  * so the roughly 3 GB it needs are held only for the seconds it is working. Blocking: call off the main thread.
  */
 object LocalLlm {
-    /** Can this build run a model on the phone at all? (The F-Droid build cannot.) */
-    const val SUPPORTED = true
-
     fun installed(context: Context): Boolean = ModelStore.of(context).installed()
 
     /**

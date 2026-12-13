@@ -172,7 +172,7 @@ fun AlarmCard(model: AppModel) {
                 when (a.newsMode) {
                     NewsMode.ALL -> "Everything new from your feeds."
                     NewsMode.NO_BAD -> "Leaves out war, crime, disasters and death; everything else stays."
-                    NewsMode.GOOD -> "Only stories rated positive." + if (LocalLlm.SUPPORTED) " Works best with the on-device AI rating." else ""
+                    NewsMode.GOOD -> "Only stories rated positive. Works best with the on-device AI rating."
                 },
                 listOf(NewsMode.ALL.name to "All news", NewsMode.NO_BAD.name to "No bad news", NewsMode.GOOD.name to "Good only"),
                 a.newsMode.name,

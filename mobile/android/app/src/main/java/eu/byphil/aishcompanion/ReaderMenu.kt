@@ -76,7 +76,7 @@ fun ReaderMenu(
                         if (summary.canSummarize) Button(onClick = summary.summarize, enabled = !summary.busy, modifier = Modifier.fillMaxWidth()) {
                             Icon(Icons.Filled.AutoAwesome, null, Modifier.size(18.dp))
                             Text(if (summary.text.isBlank()) "  Summarize on this phone" else "  Summarize again")
-                        } else if (LocalLlm.SUPPORTED) Text("To summarize here, download the on-device model in Settings.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        } else Text("To summarize here, download the on-device model in Settings.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                     ReaderPage.TEXT -> ReaderSettings(model)
                     ReaderPage.LISTEN -> {

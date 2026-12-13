@@ -123,7 +123,7 @@ fun AskCard(model: AppModel, article: Article) {
                 if (idea.a.isNotEmpty() || installed) SuggestionChip(onClick = { if (idea.a.isNotEmpty()) Asking.keep(model.articles, article.id, idea) else send(idea.q) }, label = { Text(idea.q) })
             }
             Asking.failure?.takeIf { it.first == article.id }?.let { Text(it.second, color = scheme.error, style = MaterialTheme.typography.bodySmall) }
-            if (!installed) Text(if (LocalLlm.SUPPORTED) "To ask your own questions, download the on-device AI in Settings → On-device AI." else "Questions answered in your browser appear here.", style = MaterialTheme.typography.bodySmall)
+            if (!installed) Text("To ask your own questions, download the on-device AI in Settings → On-device AI.", style = MaterialTheme.typography.bodySmall)
             else {
                 if (article.blocks.sumOf { it.text.length } > Ask.PAGE) Text("The article is long: the answer comes from its beginning.", style = MaterialTheme.typography.bodySmall)
                 OutlinedTextField(

@@ -54,7 +54,7 @@ fun OnboardingCard(model: AppModel, onOpenSettings: (String) -> Unit, onAddByAdd
 
     Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
         Text("Welcome", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.SemiBold)
-        Text("Your feeds, your reading list and ${if (LocalLlm.SUPPORTED) "AI summaries" else "notes"} on this phone. Everything works without an account or the browser extension.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text("Your feeds, your reading list and AI summaries on this phone. Everything works without an account or the browser extension.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
 
         SettingsCaption("Pick a few feeds")
         SettingsCard {
@@ -83,7 +83,7 @@ fun OnboardingCard(model: AppModel, onOpenSettings: (String) -> Unit, onAddByAdd
         SettingsCaption("Optional")
         OnboardingLink(Icons.Filled.Link, "Join your library", "Sync feeds, notes and articles with the Kaivou extension, end-to-end encrypted.") { onOpenSettings("sync") }
         OnboardingLink(Icons.Filled.Person, "Sign in for Pro", "Your plan and the cloud AI, with an email code.") { onOpenSettings("account") }
-        if (LocalLlm.SUPPORTED) OnboardingLink(Icons.Filled.AutoAwesome, "Download the on-device AI", "Summaries, recaps and the morning briefing, written on this phone.") { onOpenSettings("ai") }
+        OnboardingLink(Icons.Filled.AutoAwesome, "Download the on-device AI", "Summaries, recaps and the morning briefing, written on this phone.") { onOpenSettings("ai") }
 
         TextButton(onClick = { model.finishOnboarding() }, Modifier.align(Alignment.CenterHorizontally)) { Text("Skip for now") }
     }

@@ -36,14 +36,6 @@ folder or an S3 bucket), end-to-end encrypted:
   folding or unfolding keeps the open article, scroll position and web page. Not yet: tabletop posture / hinge awareness.
 
 ## Build
-Two variants (the application id of both is `eu.byphil.kaivou`):
-
-* `full`: the APK on GitHub releases, with Google's code scanner and the on-device model (`src/full`).
-* `fdroid`: free software only, with ZXing instead and no model (`src/fdroid`). Store texts: `fastlane/` in the repo root,
-  build recipe: `fdroid/eu.byphil.kaivou.yml`. Without `-PversionName/-PversionCode` the version comes from `current_version.json`.
-
-`./gradlew assembleFullDebug assembleFdroidDebug`
-
 Open `mobile/android` in Android Studio (Koala or newer), let it sync, run on a device. The Gradle wrapper is pinned to 8.13 (the
 range the Android Gradle plugin 8.13 supports; Gradle 9.x needs a newer plugin). Unit tests: `./gradlew test`. They use the shared
 vectors in `src/test/resources/` (`feed-sync-vector.json`, `sync-vector.json`, `article-v1-vector.json`), copies of `plugin/tests/fixtures/`: keep them identical (CI compares).
