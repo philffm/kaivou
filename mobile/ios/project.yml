@@ -211,7 +211,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(KAIVO_BUNDLE_ID).uitests
         GENERATE_INFOPLIST_FILE: YES
-        TEST_TARGET_NAME: Kaivou
+        TEST_TARGET_NAME: Kaivo
   KaivoExtension:
     type: app-extension
     platform: iOS
