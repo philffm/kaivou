@@ -14,29 +14,29 @@
   "vtt": true
  },
  "analytics-es": {
-  "duration": 18.2,
-  "bytes": 890775,
+  "duration": 17.8,
+  "bytes": 913474,
   "uploaded": "2026-10-27",
   "transcript": "¿A dónde se fue tu tiempo de lectura? Abre Analítica y tu biblioteca se convierte en un informe: tu racha, el tiempo que te ahorraron los resúmenes, tus temas a lo largo de las semanas y las palabras a las que siempre vuelves.",
   "vtt": true
  },
  "analytics-fr": {
-  "duration": 19,
-  "bytes": 928825,
+  "duration": 18.6,
+  "bytes": 950948,
   "uploaded": "2026-10-27",
   "transcript": "Où est passé votre temps de lecture ? Ouvrez les Statistiques, et votre bibliothèque devient un rapport : votre série, le temps que les résumés vous ont fait gagner, vos thèmes au fil des semaines et les mots auxquels vous revenez sans cesse.",
   "vtt": true
  },
  "analytics-ja": {
-  "duration": 19.8,
-  "bytes": 851541,
+  "duration": 20,
+  "bytes": 861893,
   "uploaded": "2026-10-27",
   "transcript": "読書の時間、どこへ行った？分析を開くと、ライブラリがレポートになります。連続記録、要約で節約できた時間、週ごとのテーマの移り変わり、そしてよく戻ってくる言葉。",
   "vtt": true
  },
  "analytics-zh": {
-  "duration": 18.1,
-  "bytes": 816473,
+  "duration": 18.3,
+  "bytes": 833103,
   "uploaded": "2026-10-27",
   "transcript": "你的阅读时间都去哪儿了？打开“分析”，你的资料库就变成一份报告：连续阅读天数、摘要帮你节省的时间、几周来的主题变化，以及你反复回到的词。",
   "vtt": true
@@ -56,57 +56,57 @@
   "vtt": true
  },
  "bibliothek-es": {
-  "duration": 16.1,
-  "bytes": 795672,
+  "duration": 15.8,
+  "bytes": 755105,
   "uploaded": "2026-10-20",
   "transcript": "Tus lecturas, por fin localizables. Todo lo que resumiste se queda en tu dispositivo. Con etiquetas, búsqueda y estadísticas.",
   "vtt": true
  },
  "bibliothek-fr": {
-  "duration": 16.7,
-  "bytes": 840294,
+  "duration": 16.3,
+  "bytes": 811104,
   "uploaded": "2026-10-21",
   "transcript": "Enfin, tout ce que vous lisez se retrouve. Tout ce que vous avez résumé reste sur votre appareil. Avec des tags, une recherche et des statistiques.",
   "vtt": true
  },
  "bibliothek-ja": {
-  "duration": 16.9,
-  "bytes": 807116,
+  "duration": 17,
+  "bytes": 791240,
   "uploaded": "2026-10-20",
   "transcript": "読んだ記事が、すぐ見つかる。要約したものはすべて、あなたの端末に保存。タグ、検索、統計つき。",
   "vtt": true
  },
  "bibliothek-nl": {
-  "duration": 16,
-  "bytes": 769037,
+  "duration": 16.5,
+  "bytes": 764524,
   "uploaded": "2026-10-21",
   "transcript": "Wat je las, vind je eindelijk terug. Alles wat je samenvatte blijft op je apparaat. Met tags, zoeken en statistieken.",
   "vtt": true
  },
  "bibliothek-pt": {
-  "duration": 16.6,
-  "bytes": 805904,
+  "duration": 16.3,
+  "bytes": 793678,
   "uploaded": "2026-10-21",
   "transcript": "Suas leituras, finalmente fáceis de achar. Tudo o que você resumiu fica no seu dispositivo. Com etiquetas, pesquisa e estatísticas.",
   "vtt": true
  },
  "bibliothek-sv": {
-  "duration": 16.5,
-  "bytes": 809817,
+  "duration": 16,
+  "bytes": 767919,
   "uploaded": "2026-10-21",
   "transcript": "Din läsning, äntligen lätt att hitta. Allt du har sammanfattat stannar på din enhet. Med taggar, sökning och statistik.",
   "vtt": true
  },
  "bibliothek-zh-tw": {
-  "duration": 16.1,
-  "bytes": 773931,
+  "duration": 16.3,
+  "bytes": 770714,
   "uploaded": "2026-10-21",
   "transcript": "讀過的內容，一搜就到。你做過摘要的所有內容，都留在你的設備上。有標籤，有搜索，還有統計。",
   "vtt": true
  },
  "bibliothek-zh": {
-  "duration": 16.1,
-  "bytes": 776771,
+  "duration": 16.3,
+  "bytes": 765777,
   "uploaded": "2026-10-21",
   "transcript": "读过的内容，一搜就到。你做过摘要的所有内容，都留在你的设备上。有标签，有搜索，还有统计。",
   "vtt": true
@@ -136,64 +136,64 @@
   "vtt": true
  },
  "digest-es": {
-  "duration": 18.7,
-  "bytes": 833125,
+  "duration": 18.3,
+  "bytes": 841582,
   "uploaded": "2026-10-20",
   "transcript": "Guardamos mucho más de lo que leemos. Convierte la pila en un solo resumen: elige unos cuantos y llegan a tu Kindle como una revista.",
   "vtt": true
  },
  "digest-fr": {
-  "duration": 19.2,
-  "bytes": 882340,
+  "duration": 18.8,
+  "bytes": 873474,
   "uploaded": "2026-10-21",
   "transcript": "On sauvegarde bien plus qu’on ne lit. Alors transformez la pile en un seul digest : choisissez quelques articles, et ils arrivent sur votre Kindle sous forme d’un magazine.",
   "vtt": true
  },
  "digest-ja": {
-  "duration": 19.3,
-  "bytes": 879487,
+  "duration": 19.5,
+  "bytes": 870965,
   "uploaded": "2026-10-20",
   "transcript": "保存する量は、読む量よりずっと多い。積み上がった記事は、ひとつのダイジェストに。いくつか選べば、1冊の雑誌としてKindleに届きます。",
   "vtt": true
  },
  "digest-ko": {
-  "duration": 19.8,
-  "bytes": 821799,
+  "duration": 19.1,
+  "bytes": 812547,
   "uploaded": "2026-10-20",
   "transcript": "우리는 읽는 것보다 훨씬 많이 저장합니다. 그 더미를 하나의 다이제스트로. 몇 개를 고르면 한 권의 잡지처럼 Kindle에 도착합니다.",
   "vtt": true
  },
  "digest-nl": {
-  "duration": 18.5,
-  "bytes": 851781,
+  "duration": 19.1,
+  "bytes": 862891,
   "uploaded": "2026-10-21",
   "transcript": "We bewaren veel meer dan we lezen. Maak van de stapel dus één digest: kies een paar bewaarde artikelen, en ze komen als één tijdschrift op je Kindle.",
   "vtt": true
  },
  "digest-pt": {
-  "duration": 19.1,
-  "bytes": 846757,
+  "duration": 18.8,
+  "bytes": 856434,
   "uploaded": "2026-10-21",
   "transcript": "Salvamos muito mais do que lemos. Então transforme a pilha em um único digest: escolha alguns salvos, e eles chegam ao seu Kindle como uma revista só.",
   "vtt": true
  },
  "digest-sv": {
-  "duration": 19,
-  "bytes": 849350,
+  "duration": 18.5,
+  "bytes": 835681,
   "uploaded": "2026-10-21",
   "transcript": "Vi sparar långt mer än vi läser. Gör högen till en enda digest: välj några sparade artiklar, så landar de på din Kindle som en tidning.",
   "vtt": true
  },
  "digest-zh-tw": {
-  "duration": 18.6,
-  "bytes": 827768,
+  "duration": 18.8,
+  "bytes": 826755,
   "uploaded": "2026-10-21",
   "transcript": "存得多，讀得少。那就把這一堆變成一份合集：選幾篇保存的文章，它們就會像一本雜誌一樣，出現在你的 Kindle 上。",
   "vtt": true
  },
  "digest-zh": {
-  "duration": 18.6,
-  "bytes": 832525,
+  "duration": 18.8,
+  "bytes": 823054,
   "uploaded": "2026-10-21",
   "transcript": "存得多，读得少。那就把这一堆变成一份合集：选几篇保存的文章，它们就会像一本杂志一样，出现在你的 Kindle 上。",
   "vtt": true
@@ -213,29 +213,29 @@
   "vtt": true
  },
  "export-es": {
-  "duration": 21.2,
-  "bytes": 1024691,
+  "duration": 20.8,
+  "bytes": 1011010,
   "uploaded": "2026-10-27",
   "transcript": "Tus resúmenes pertenecen a tus notas. Cada resumen sale como una nota limpia: directo a Obsidian, o como Markdown, Word, OpenDocument o PDF. Con el título, la fuente, tus etiquetas y tus subrayados, listo para guardar.",
   "vtt": true
  },
  "export-fr": {
-  "duration": 22.6,
-  "bytes": 1109406,
+  "duration": 22.3,
+  "bytes": 1097517,
   "uploaded": "2026-10-27",
   "transcript": "Vos résumés ont leur place dans vos notes. Chaque résumé sort sous forme de note propre : directement dans Obsidian, ou en Markdown, Word, OpenDocument ou PDF. Avec le titre, la source, vos tags et vos surlignages, prête à être conservée.",
   "vtt": true
  },
  "export-ja": {
-  "duration": 23.1,
-  "bytes": 1043692,
+  "duration": 23.3,
+  "bytes": 1061125,
   "uploaded": "2026-10-27",
   "transcript": "要約は、あなたのノートにあるべき。すべての要約が、きれいなノートとして出ていきます。Obsidianへ直接、またはMarkdown、Word、OpenDocument、PDFで。タイトル、出典、タグ、ハイライト付きで、そのまま保管できます。",
   "vtt": true
  },
  "export-zh": {
-  "duration": 21.9,
-  "bytes": 1021353,
+  "duration": 22,
+  "bytes": 1001590,
   "uploaded": "2026-10-27",
   "transcript": "你的摘要，该放进你的笔记里。每份摘要都能变成一条干净的笔记：直接发到 Obsidian，或导出为 Markdown、Word、OpenDocument、PDF。带上标题、来源、你的标签和高亮，随时保存。",
   "vtt": true
@@ -255,64 +255,64 @@
   "vtt": true
  },
  "feeds-es": {
-  "duration": 16.6,
-  "bytes": 858061,
+  "duration": 16.3,
+  "bytes": 845877,
   "uploaded": "2026-10-20",
   "transcript": "Sin algoritmo. Tu feed es tuyo. Eliges tus fuentes y las curas a tu manera. Un clic y tienes un resumen de todo el día.",
   "vtt": true
  },
  "feeds-fr": {
-  "duration": 17.2,
-  "bytes": 880375,
+  "duration": 16.9,
+  "bytes": 898802,
   "uploaded": "2026-10-21",
   "transcript": "Un lecteur RSS qui résume. Abonnez-vous à vos sources préférées. Un clic, et vous obtenez un briefing de toute la journée.",
   "vtt": true
  },
  "feeds-ja": {
-  "duration": 17.3,
-  "bytes": 903546,
+  "duration": 17.5,
+  "bytes": 917599,
   "uploaded": "2026-10-20",
   "transcript": "アルゴリズムなし。フィードはあなたのもの。ソースは自分で選んで、自分好みに整える。ワンクリックで、その日のニュースをまとめて要約します。",
   "vtt": true
  },
  "feeds-ko": {
-  "duration": 17.8,
-  "bytes": 880044,
+  "duration": 17.1,
+  "bytes": 862306,
   "uploaded": "2026-10-20",
   "transcript": "알고리즘은 없어요. 피드는 내 것. 소스는 내가 직접 고르고 꾸려요. 클릭 한 번이면 하루 전체를 브리핑으로 받아볼 수 있어요.",
   "vtt": true
  },
  "feeds-nl": {
-  "duration": 16.5,
-  "bytes": 887529,
+  "duration": 17,
+  "bytes": 901125,
   "uploaded": "2026-10-21",
   "transcript": "Een RSS-lezer die samenvat. Abonneer je op je favoriete bronnen. Eén klik, en je krijgt een briefing van de hele dag.",
   "vtt": true
  },
  "feeds-pt": {
-  "duration": 17.1,
-  "bytes": 876552,
+  "duration": 16.8,
+  "bytes": 883380,
   "uploaded": "2026-10-21",
   "transcript": "Um leitor de RSS que resume. Assine suas fontes favoritas. Um clique, e você recebe um briefing do dia inteiro.",
   "vtt": true
  },
  "feeds-sv": {
-  "duration": 17,
-  "bytes": 863599,
+  "duration": 16.5,
+  "bytes": 882008,
   "uploaded": "2026-10-21",
   "transcript": "En RSS-läsare som sammanfattar. Prenumerera på dina favoritkällor. Ett klick, så får du en briefing över hela dagen.",
   "vtt": true
  },
  "feeds-zh-tw": {
-  "duration": 16.6,
-  "bytes": 874607,
+  "duration": 16.8,
+  "bytes": 895875,
   "uploaded": "2026-10-21",
   "transcript": "會做摘要的 RSS 閱讀器。訂閱你喜歡的來源。點一下，就能得到整天內容的簡報。",
   "vtt": true
  },
  "feeds-zh": {
-  "duration": 16.6,
-  "bytes": 879861,
+  "duration": 16.8,
+  "bytes": 871102,
   "uploaded": "2026-10-21",
   "transcript": "会做摘要的 RSS 阅读器。订阅你喜欢的来源。点一下，就能得到整天内容的简报。",
   "vtt": true
@@ -332,64 +332,64 @@
   "vtt": true
  },
  "ghost-es": {
-  "duration": 19.2,
-  "bytes": 1326669,
+  "duration": 18.9,
+  "bytes": 1283731,
   "uploaded": "2026-10-21",
   "transcript": "La IA marca lo que importa mientras lees. Tras el resumen, la IA marca los pasajes clave directamente en el artículo, como marcas fantasma. Toca una para conservarla o descártala. Así, hojear se convierte en leer con intención.",
   "vtt": true
  },
  "ghost-fr": {
-  "duration": 19.7,
-  "bytes": 1305620,
+  "duration": 19.3,
+  "bytes": 1249495,
   "uploaded": "2026-10-21",
   "transcript": "L’IA surligne l’essentiel pendant que vous lisez. Après le résumé, l’IA marque les passages clés directement dans l’article, en surlignage fantôme. Touchez-en un pour le garder, ou ignorez-le. Survoler devient lire avec intention.",
   "vtt": true
  },
  "ghost-ja": {
-  "duration": 22,
-  "bytes": 1240090,
+  "duration": 22.1,
+  "bytes": 1259112,
   "uploaded": "2026-10-21",
   "transcript": "AIが、読むべき箇所に印をつける。要約のあと、AIが重要な箇所を記事の中に直接マークします。ゴースト・ハイライトです。タップして残すか、消すか。流し読みが、狙いを定めた読書に変わります。",
   "vtt": true
  },
  "ghost-ko": {
-  "duration": 19.3,
-  "bytes": 1124577,
+  "duration": 18.5,
+  "bytes": 1070051,
   "uploaded": "2026-10-21",
   "transcript": "AI가 읽을 때 중요한 곳을 표시합니다. 요약이 끝나면 AI가 핵심 구절을 기사 안에 바로 표시합니다. 고스트 하이라이트입니다. 하나를 눌러 남기거나 지우세요. 훑어보기가 목적 있는 읽기로 바뀝니다.",
   "vtt": true
  },
  "ghost-nl": {
-  "duration": 19,
-  "bytes": 1259345,
+  "duration": 19.5,
+  "bytes": 1287791,
   "uploaded": "2026-10-21",
   "transcript": "De AI markeert wat telt terwijl je leest. Na de samenvatting markeert de AI de belangrijkste passages direct in het artikel, als spookmarkeringen. Tik er één aan om hem te bewaren, of wijs hem af. Zo wordt scannen gericht lezen.",
   "vtt": true
  },
  "ghost-pt": {
-  "duration": 19.8,
-  "bytes": 1290963,
+  "duration": 19.6,
+  "bytes": 1272504,
   "uploaded": "2026-10-21",
   "transcript": "A IA marca o que importa enquanto você lê. Depois do resumo, a IA marca as passagens principais direto no artigo, como destaques fantasma. Toque em um para mantê-lo, ou dispense. Passar os olhos vira leitura com propósito.",
   "vtt": true
  },
  "ghost-sv": {
-  "duration": 21,
-  "bytes": 1304756,
+  "duration": 20.5,
+  "bytes": 1313909,
   "uploaded": "2026-10-21",
   "transcript": "AI:n markerar det som räknas medan du läser. Efter sammanfattningen markerar AI:n de viktigaste styckena direkt i artikeln, som spökmarkeringar. Tryck på en för att behålla den, eller avfärda den. Så blir skumläsning till läsning med avsikt.",
   "vtt": true
  },
  "ghost-zh-tw": {
-  "duration": 19.8,
-  "bytes": 1098471,
+  "duration": 19.9,
+  "bytes": 1082681,
   "uploaded": "2026-10-21",
   "transcript": "AI 替你標出重點。摘要之後，AI 會直接在文章裡標出最關鍵的段落，也就是幽靈高亮。點一下保留它，或者忽略它。瀏覽就這樣變成了有目的的閱讀。",
   "vtt": true
  },
  "ghost-zh": {
-  "duration": 19.8,
-  "bytes": 1097552,
+  "duration": 19.9,
+  "bytes": 1078359,
   "uploaded": "2026-10-21",
   "transcript": "AI 替你标出重点。摘要之后，AI 会直接在文章里标出最关键的段落，也就是幽灵高亮。点一下保留它，或者忽略它。浏览就这样变成了有目的的阅读。",
   "vtt": true
@@ -409,64 +409,64 @@
   "vtt": true
  },
  "graph-es": {
-  "duration": 17.7,
-  "bytes": 761834,
+  "duration": 17.3,
+  "bytes": 758752,
   "uploaded": "2026-10-20",
   "transcript": "Lo que lees está conectado. Tu grafo de conocimiento conecta artículos por sus temas. Toca uno y obtienes un resumen de todo lo que has leído sobre él.",
   "vtt": true
  },
  "graph-fr": {
-  "duration": 18.2,
-  "bytes": 804790,
+  "duration": 17.8,
+  "bytes": 796528,
   "uploaded": "2026-10-21",
   "transcript": "Ce que vous lisez est relié. Votre graphe de connaissances relie les articles par leurs thèmes. Touchez-en un, et vous obtenez un briefing sur tout ce que vous avez lu à ce sujet.",
   "vtt": true
  },
  "graph-ja": {
-  "duration": 18.3,
-  "bytes": 760078,
+  "duration": 18.5,
+  "bytes": 760579,
   "uploaded": "2026-10-20",
   "transcript": "読んだものは、つながっている。ナレッジグラフは、記事をテーマでつなぎます。テーマをタップすると、そのテーマについて読んだ内容をまとめて要約します。",
   "vtt": true
  },
  "graph-ko": {
-  "duration": 18.8,
-  "bytes": 746972,
+  "duration": 18.1,
+  "bytes": 728532,
   "uploaded": "2026-10-20",
   "transcript": "읽은 것들은 서로 연결되어 있습니다. 지식 그래프는 주제로 글을 연결합니다. 하나를 누르면 그 주제로 읽은 모든 것을 브리핑해 줍니다.",
   "vtt": true
  },
  "graph-nl": {
-  "duration": 17.5,
-  "bytes": 754988,
+  "duration": 18,
+  "bytes": 748950,
   "uploaded": "2026-10-21",
   "transcript": "Wat je leest, hangt samen. Je kennisgrafiek verbindt artikelen via hun onderwerpen. Tik er één aan, en je krijgt een briefing over alles wat je erover hebt gelezen.",
   "vtt": true
  },
  "graph-pt": {
-  "duration": 18.1,
-  "bytes": 766078,
+  "duration": 17.8,
+  "bytes": 757413,
   "uploaded": "2026-10-21",
   "transcript": "O que você lê está conectado. Seu grafo de conhecimento liga os artigos pelos temas. Toque em um, e você recebe um briefing de tudo o que já leu sobre ele.",
   "vtt": true
  },
  "graph-sv": {
-  "duration": 18,
-  "bytes": 736713,
+  "duration": 17.5,
+  "bytes": 722721,
   "uploaded": "2026-10-21",
   "transcript": "Det du läser hänger ihop. Din kunskapsgraf länkar artiklar via deras ämnen. Tryck på ett, så får du en briefing över allt du har läst om det.",
   "vtt": true
  },
  "graph-zh-tw": {
-  "duration": 17.6,
-  "bytes": 741175,
+  "duration": 17.8,
+  "bytes": 737491,
   "uploaded": "2026-10-21",
   "transcript": "讀過的內容，彼此相連。你的知識圖譜會通過主題，把文章連在一起。點一個主題，就能得到你讀過的所有相關內容的簡報。",
   "vtt": true
  },
  "graph-zh": {
-  "duration": 17.6,
-  "bytes": 739877,
+  "duration": 17.8,
+  "bytes": 728636,
   "uploaded": "2026-10-21",
   "transcript": "读过的内容，彼此相连。你的知识图谱会通过主题，把文章连在一起。点一个主题，就能得到你读过的所有相关内容的简报。",
   "vtt": true
@@ -486,64 +486,64 @@
   "vtt": true
  },
  "highlights-es": {
-  "duration": 20.2,
-  "bytes": 1747000,
+  "duration": 19.8,
+  "bytes": 1670187,
   "uploaded": "2026-10-20",
   "transcript": "Subrayar apenas ayuda a aprender. Lo muestra una gran revisión de técnicas de estudio. Así que no te quedes en el subrayado: pregunta, y la respuesta te muestra de dónde viene.",
   "vtt": true
  },
  "highlights-fr": {
-  "duration": 20.7,
-  "bytes": 1808588,
+  "duration": 20.4,
+  "bytes": 1705218,
   "uploaded": "2026-10-21",
   "transcript": "Surligner aide à peine à apprendre. C’est ce que conclut une vaste revue des techniques d’apprentissage. Ne vous arrêtez donc pas au surlignage : posez une question, et la réponse vous montre d’où elle vient.",
   "vtt": true
  },
  "highlights-ja": {
-  "duration": 20.8,
-  "bytes": 1836234,
+  "duration": 21,
+  "bytes": 1754944,
   "uploaded": "2026-10-20",
   "transcript": "マーカーを引くだけでは、ほとんど身につかない。学習法の大規模なレビューがそう示しています。だからマーカーで終わらせず、質問してみましょう。答えには根拠の箇所が示されます。",
   "vtt": true
  },
  "highlights-ko": {
-  "duration": 21.3,
-  "bytes": 1562579,
+  "duration": 20.6,
+  "bytes": 1563757,
   "uploaded": "2026-10-20",
   "transcript": "형광펜만으로는 거의 기억에 남지 않습니다. 학습법에 대한 대규모 리뷰가 그렇게 말합니다. 그러니 형광펜에서 멈추지 말고 질문하세요. 답변이 어디에서 왔는지 보여 줍니다.",
   "vtt": true
  },
  "highlights-nl": {
-  "duration": 20.1,
-  "bytes": 1784943,
+  "duration": 20.5,
+  "bytes": 1772791,
   "uploaded": "2026-10-21",
   "transcript": "Markeren helpt nauwelijks bij het leren. Dat vond een groot overzicht van leertechnieken. Stop dus niet bij de markering: vraag erover, en het antwoord laat zien waar het vandaan komt.",
   "vtt": true
  },
  "highlights-pt": {
-  "duration": 20.6,
-  "bytes": 1757271,
+  "duration": 20.3,
+  "bytes": 1702423,
   "uploaded": "2026-10-21",
   "transcript": "Destacar quase não ajuda a aprender. É o que mostrou uma grande revisão de técnicas de aprendizagem. Então não pare no destaque: pergunte sobre ele, e a resposta mostra de onde vem.",
   "vtt": true
  },
  "highlights-sv": {
-  "duration": 20.5,
-  "bytes": 1756616,
+  "duration": 20,
+  "bytes": 1736267,
   "uploaded": "2026-10-21",
   "transcript": "Att bara stryka under hjälper knappt. Det visar en stor genomgång av inlärningsmetoder. Så sluta inte vid markeringen: fråga om den, så visar svaret var det kommer ifrån.",
   "vtt": true
  },
  "highlights-zh-tw": {
-  "duration": 20.1,
-  "bytes": 1546567,
+  "duration": 20.3,
+  "bytes": 1491121,
   "uploaded": "2026-10-21",
   "transcript": "光劃重點，幾乎沒用。這是一項大型學習方法綜述得出的結論。所以別停在高亮這一步，去問一問，答案會告訴你它出自哪裡。",
   "vtt": true
  },
  "highlights-zh": {
-  "duration": 20.1,
-  "bytes": 1500856,
+  "duration": 20.3,
+  "bytes": 1473688,
   "uploaded": "2026-10-21",
   "transcript": "光划重点，几乎没用。这是一项大型学习方法综述得出的结论。所以别停在高亮这一步，去问一问，答案会告诉你它出自哪里。",
   "vtt": true
@@ -563,64 +563,64 @@
   "vtt": true
  },
  "instant-es": {
-  "duration": 25.5,
-  "bytes": 940755,
+  "duration": 25.1,
+  "bytes": 924392,
   "uploaded": "2026-10-21",
   "transcript": "¿Por qué esperar a que termine el resumen? Activa la lectura instantánea y se lee en voz alta mientras aún se escribe.",
   "vtt": true
  },
  "instant-fr": {
-  "duration": 26.3,
-  "bytes": 959321,
+  "duration": 26,
+  "bytes": 941050,
   "uploaded": "2026-10-21",
   "transcript": "Pourquoi attendre la fin du résumé ? Activez la lecture instantanée, et il est lu à voix haute pendant qu’il s’écrit encore.",
   "vtt": true
  },
  "instant-ja": {
-  "duration": 25.3,
-  "bytes": 940059,
+  "duration": 25.5,
+  "bytes": 927031,
   "uploaded": "2026-10-21",
   "transcript": "要約が終わるまで、待つ必要ある？即時読み上げをオンにすると、要約は書かれている途中から読み上げられます。",
   "vtt": true
  },
  "instant-ko": {
-  "duration": 26.8,
-  "bytes": 947746,
+  "duration": 26,
+  "bytes": 934071,
   "uploaded": "2026-10-21",
   "transcript": "요약이 끝날 때까지 왜 기다리나요? 즉시 읽기를 켜면 요약이 작성되는 중에도 소리 내어 읽어 줍니다.",
   "vtt": true
  },
  "instant-nl": {
-  "duration": 25.7,
-  "bytes": 962430,
+  "duration": 26.2,
+  "bytes": 955116,
   "uploaded": "2026-10-21",
   "transcript": "Waarom wachten tot de samenvatting klaar is? Zet Direct lezen aan, en hij wordt voorgelezen terwijl hij nog wordt geschreven.",
   "vtt": true
  },
  "instant-pt": {
-  "duration": 26.5,
-  "bytes": 967514,
+  "duration": 26.2,
+  "bytes": 944809,
   "uploaded": "2026-10-21",
   "transcript": "Por que esperar o resumo terminar? Ative a Leitura instantânea, e ele é falado enquanto ainda está sendo escrito.",
   "vtt": true
  },
  "instant-sv": {
-  "duration": 27.7,
-  "bytes": 982298,
+  "duration": 27.2,
+  "bytes": 972256,
   "uploaded": "2026-10-21",
   "transcript": "Varför vänta tills sammanfattningen är klar? Slå på Snabbläsning, så läses den upp medan den fortfarande skrivs.",
   "vtt": true
  },
  "instant-zh-tw": {
-  "duration": 26.6,
-  "bytes": 949768,
+  "duration": 26.8,
+  "bytes": 947910,
   "uploaded": "2026-10-21",
   "transcript": "何必等摘要寫完？打開即時朗讀，摘要還在撰寫的時候，就已經讀給你聽了。",
   "vtt": true
  },
  "instant-zh": {
-  "duration": 26.6,
-  "bytes": 943074,
+  "duration": 26.8,
+  "bytes": 946651,
   "uploaded": "2026-10-21",
   "transcript": "何必等摘要写完？打开即时朗读，摘要还在撰写的时候，就已经读给你听了。",
   "vtt": true
@@ -707,29 +707,29 @@
   "vtt": true
  },
  "mcp-es": {
-  "duration": 25.7,
-  "bytes": 1324294,
+  "duration": 25.3,
+  "bytes": 1284384,
   "uploaded": "2026-10-27",
   "transcript": "Tu app de IA nunca ha leído lo que tú lees. Claude Desktop, LM Studio o Cursor ya pueden buscar en tu biblioteca y citar tus subrayados. Pregunta qué toca leer, haz que guarden lo mejor de tus feeds, o pídele el resumen de tu año. Nada pasa por nuestro servidor, y tú decides qué pueden leer.",
   "vtt": true
  },
  "mcp-fr": {
-  "duration": 26.5,
-  "bytes": 1391534,
+  "duration": 26.1,
+  "bytes": 1349878,
   "uploaded": "2026-10-27",
   "transcript": "Votre appli d’IA n’a jamais lu ce que vous lisez. Claude Desktop, LM Studio ou Cursor peuvent désormais chercher dans votre bibliothèque et citer vos surlignages. Demandez ce qui est à lire, faites enregistrer le meilleur de vos flux, ou réclamez le bilan de votre année. Rien ne passe par notre serveur, et vous choisissez ce qu’elles peuvent lire.",
   "vtt": true
  },
  "mcp-ja": {
-  "duration": 28.3,
-  "bytes": 1270018,
+  "duration": 28.4,
+  "bytes": 1282543,
   "uploaded": "2026-10-27",
   "transcript": "あなたのAIアプリは、あなたが読んだものを読んでいない。Claude Desktop、LM Studio、Cursorが、あなたのライブラリを検索し、ハイライトを引用できるようになりました。期限が近いものを聞いたり、フィードの良い記事を保存させたり、一年のまとめを頼んだり。こちらのサーバーは経由せず、読ませる範囲もあなたが決めます。",
   "vtt": true
  },
  "mcp-zh": {
-  "duration": 25.6,
-  "bytes": 1111897,
+  "duration": 25.8,
+  "bytes": 1157397,
   "uploaded": "2026-10-27",
   "transcript": "AI 应用从没读过你读的东西。Claude Desktop、LM Studio 或 Cursor 现在可以搜索你的资料库，引用你的高亮。问问有哪些到期，让它把订阅里最好的文章存下来，或者让它做出你的年度回顾。一切不经过我们的服务器，能读什么由你决定。",
   "vtt": true
@@ -804,64 +804,64 @@
   "vtt": true
  },
  "paper-es": {
-  "duration": 23,
-  "bytes": 1299708,
+  "duration": 22.6,
+  "bytes": 1128855,
   "uploaded": "2026-10-21",
   "transcript": "¿Preprint o revisado por pares? Entérate antes de citar. Resume un artículo científico y se reconoce por su DOI. Ensayo, revisión o preprint: lo ves de un vistazo. Se extraen el diseño, la muestra y las limitaciones, y la cita llega directa del registro DOI.",
   "vtt": true
  },
  "paper-fr": {
-  "duration": 22,
-  "bytes": 1273748,
+  "duration": 21.7,
+  "bytes": 1101830,
   "uploaded": "2026-10-21",
   "transcript": "Preprint ou évalué ? Sachez avant de citer. Résumez un article scientifique et il est reconnu grâce à son DOI. Essai, revue ou preprint : vous le voyez d’un coup d’œil. Le design, l’échantillon et les limites sont extraits, et la citation vient directement du registre DOI.",
   "vtt": true
  },
  "paper-ja": {
-  "duration": 23.9,
-  "bytes": 1267314,
+  "duration": 24,
+  "bytes": 1107325,
   "uploaded": "2026-10-21",
   "transcript": "プレプリントか、査読済みか。引用する前に知ろう。論文を要約すると、DOIから論文だと認識されます。試験、レビュー、プレプリントがひと目でわかります。研究デザイン、サンプル、限界が抜き出され、引用はDOIレジストリから直接作られます。",
   "vtt": true
  },
  "paper-ko": {
-  "duration": 23.7,
-  "bytes": 1253133,
+  "duration": 22.9,
+  "bytes": 1076931,
   "uploaded": "2026-10-21",
   "transcript": "프리프린트일까, 동료 심사를 거쳤을까? 인용하기 전에 확인하세요. 논문을 요약하면 DOI로 논문임을 알아봅니다. 시험, 리뷰, 프리프린트가 한눈에 보입니다. 연구 설계, 표본, 한계가 추출되고, 인용은 DOI 등록처에서 바로 가져옵니다.",
   "vtt": true
  },
  "paper-nl": {
-  "duration": 21.5,
-  "bytes": 1276274,
+  "duration": 22,
+  "bytes": 1110967,
   "uploaded": "2026-10-21",
   "transcript": "Preprint of peer-reviewed? Weet het vóór je citeert. Vat een paper samen en het wordt herkend aan zijn DOI. Trial, review of preprint: je ziet het in één oogopslag. Opzet, steekproef en beperkingen worden eruit gehaald, en het citaat komt rechtstreeks uit het DOI-register.",
   "vtt": true
  },
  "paper-pt": {
-  "duration": 22.1,
-  "bytes": 1274831,
+  "duration": 21.9,
+  "bytes": 1083179,
   "uploaded": "2026-10-21",
   "transcript": "Preprint ou revisado? Saiba antes de citar. Resuma um artigo científico e ele é reconhecido pelo DOI. Ensaio, revisão ou preprint: você vê de relance. Desenho, amostra e limitações são extraídos, e a citação vem direto do registro de DOI.",
   "vtt": true
  },
  "paper-sv": {
-  "duration": 22.9,
-  "bytes": 1304385,
+  "duration": 22.4,
+  "bytes": 1112971,
   "uploaded": "2026-10-21",
   "transcript": "Preprint eller granskad? Vet innan du citerar. Sammanfatta en forskningsartikel så känns den igen på sin DOI. Studie, översikt eller preprint: du ser det direkt. Upplägg, urval och begränsningar plockas fram, och källhänvisningen kommer rakt från DOI-registret.",
   "vtt": true
  },
  "paper-zh-tw": {
-  "duration": 23,
-  "bytes": 1235750,
+  "duration": 23.1,
+  "bytes": 1060659,
   "uploaded": "2026-10-21",
   "transcript": "預印本還是同行評審？引用前先弄清。摘要一篇論文，它會憑 DOI 被識別出來。試驗、綜述還是預印本，一眼就能看出。研究設計、樣本和局限會被提取出來，引用信息直接來自 DOI 註冊庫。",
   "vtt": true
  },
  "paper-zh": {
-  "duration": 23,
-  "bytes": 1228413,
+  "duration": 23.1,
+  "bytes": 1076197,
   "uploaded": "2026-10-21",
   "transcript": "预印本还是同行评审？引用前先弄清。摘要一篇论文，它会凭 DOI 被识别出来。试验、综述还是预印本，一眼就能看出。研究设计、样本和局限会被提取出来，引用信息直接来自 DOI 注册库。",
   "vtt": true
@@ -881,64 +881,64 @@
   "vtt": true
  },
  "pdf-es": {
-  "duration": 19.7,
-  "bytes": 1174863,
+  "duration": 19.3,
+  "bytes": 1138711,
   "uploaded": "2026-10-21",
   "transcript": "Un PDF de 84 páginas. ¿Quién lo lee? Abre un PDF en el navegador y pulsa en resumir. Informes, estudios, manuales: las ideas clave en segundos y en tu idioma. Y puedes ver qué leyó el modelo.",
   "vtt": true
  },
  "pdf-fr": {
-  "duration": 20.6,
-  "bytes": 1203160,
+  "duration": 20.2,
+  "bytes": 1172251,
   "uploaded": "2026-10-21",
   "transcript": "Un PDF de 84 pages. Qui lit ça ? Ouvrez un PDF dans votre navigateur et touchez Résumer. Rapports, études, manuels : les points clés en quelques secondes, dans votre langue. Et vous voyez ce que le modèle a lu.",
   "vtt": true
  },
  "pdf-ja": {
-  "duration": 20.4,
-  "bytes": 1090698,
+  "duration": 20.5,
+  "bytes": 1090105,
   "uploaded": "2026-10-21",
   "transcript": "84ページのPDF。誰が読む？ブラウザでPDFを開いて、要約をタップ。レポート、論文、マニュアル。要点が数秒で、あなたの言語で手に入ります。モデルが何を読んだかも確認できます。",
   "vtt": true
  },
  "pdf-ko": {
-  "duration": 21.2,
-  "bytes": 1065833,
+  "duration": 20.5,
+  "bytes": 1063295,
   "uploaded": "2026-10-21",
   "transcript": "84쪽짜리 PDF. 누가 다 읽을까요? 브라우저에서 PDF를 열고 요약을 누르세요. 보고서, 연구, 설명서까지 핵심을 몇 초 만에, 당신의 언어로. 모델이 무엇을 읽었는지도 볼 수 있어요.",
   "vtt": true
  },
  "pdf-nl": {
-  "duration": 19.8,
-  "bytes": 1163373,
+  "duration": 20.3,
+  "bytes": 1144515,
   "uploaded": "2026-10-21",
   "transcript": "Een pdf van 84 pagina’s. Wie leest dat? Open een pdf in je browser en tik op Samenvatten. Rapporten, studies, handleidingen: de kernpunten in seconden, in jouw taal. En je ziet wat het model heeft gelezen.",
   "vtt": true
  },
  "pdf-pt": {
-  "duration": 20.1,
-  "bytes": 1175948,
+  "duration": 19.8,
+  "bytes": 1115439,
   "uploaded": "2026-10-21",
   "transcript": "Um PDF de 84 páginas. Quem lê isso? Abra um PDF no navegador e toque em Resumir. Relatórios, estudos, manuais: os pontos principais em segundos, no seu idioma. E você vê o que o modelo leu.",
   "vtt": true
  },
  "pdf-sv": {
-  "duration": 20.1,
-  "bytes": 1151317,
+  "duration": 19.5,
+  "bytes": 1129889,
   "uploaded": "2026-10-21",
   "transcript": "En PDF på 84 sidor. Vem läser den? Öppna en PDF i webbläsaren och tryck på Sammanfatta. Rapporter, studier, manualer: det viktigaste på sekunder, på ditt språk. Och du ser vad modellen har läst.",
   "vtt": true
  },
  "pdf-zh-tw": {
-  "duration": 19.9,
-  "bytes": 1073007,
+  "duration": 20.1,
+  "bytes": 1045514,
   "uploaded": "2026-10-21",
   "transcript": "八十四頁的 PDF，誰會讀？在瀏覽器裡打開 PDF，點一下摘要。報告、研究、手冊：幾秒鐘拿到要點，還是用你的語言。而且你能看到模型讀了什麼。",
   "vtt": true
  },
  "pdf-zh": {
-  "duration": 19.9,
-  "bytes": 1051852,
+  "duration": 20.1,
+  "bytes": 1049274,
   "uploaded": "2026-10-21",
   "transcript": "八十四页的 PDF，谁会读？在浏览器里打开 PDF，点一下摘要。报告、研究、手册：几秒钟拿到要点，还是用你的语言。而且你能看到模型读了什么。",
   "vtt": true
@@ -958,64 +958,64 @@
   "vtt": true
  },
  "pocket-es": {
-  "duration": 18.9,
-  "bytes": 940484,
+  "duration": 18.6,
+  "bytes": 917536,
   "uploaded": "2026-10-20",
   "transcript": "Pocket ya no existe. ¿Y ahora? Guarda cualquier página con un clic, con resumen incluido. Tu biblioteca tiene etiquetas y búsqueda y envía a tu Kindle. Gratis, y todo se queda en tu dispositivo.",
   "vtt": true
  },
  "pocket-fr": {
-  "duration": 18.2,
-  "bytes": 939075,
+  "duration": 17.8,
+  "bytes": 941583,
   "uploaded": "2026-10-21",
   "transcript": "Pocket a disparu. Et maintenant ? Sauvegardez n’importe quelle page en un clic, avec un résumé en prime. Votre bibliothèque a des tags et une recherche, et envoie vers votre Kindle. Gratuit, et tout reste sur votre appareil.",
   "vtt": true
  },
  "pocket-ja": {
-  "duration": 19,
-  "bytes": 896223,
+  "duration": 19.1,
+  "bytes": 901330,
   "uploaded": "2026-10-20",
   "transcript": "Pocketが終了。次はどうする？どんなページもワンクリックで保存、要約つき。ライブラリにはタグと検索があり、Kindleにも送れます。無料で、データはすべてあなたの端末に。",
   "vtt": true
  },
  "pocket-ko": {
-  "duration": 20.7,
-  "bytes": 911685,
+  "duration": 19.9,
+  "bytes": 894223,
   "uploaded": "2026-10-20",
   "transcript": "Pocket이 사라졌다. 이제 어떡하지? 어떤 페이지든 클릭 한 번으로 요약과 함께 저장하세요. 라이브러리에는 태그와 검색이 있고, Kindle로도 보낼 수 있어요. 무료이고, 모든 데이터는 내 기기에 남습니다.",
   "vtt": true
  },
  "pocket-nl": {
-  "duration": 17.5,
-  "bytes": 918945,
+  "duration": 18,
+  "bytes": 924857,
   "uploaded": "2026-10-21",
   "transcript": "Pocket is weg. En nu? Bewaar elke pagina met één klik, met een samenvatting erbij. Je bibliotheek heeft tags en zoeken, en stuurt door naar je Kindle. Gratis, en alles blijft op je apparaat.",
   "vtt": true
  },
  "pocket-pt": {
-  "duration": 19,
-  "bytes": 953252,
+  "duration": 18.8,
+  "bytes": 933419,
   "uploaded": "2026-10-21",
   "transcript": "O Pocket acabou. E agora? Salve qualquer página com um clique, já com um resumo no topo. Sua biblioteca tem etiquetas e pesquisa, e envia para o seu Kindle. De graça, e tudo fica no seu dispositivo.",
   "vtt": true
  },
  "pocket-sv": {
-  "duration": 19,
-  "bytes": 942853,
+  "duration": 18.5,
+  "bytes": 923322,
   "uploaded": "2026-10-21",
   "transcript": "Pocket är borta. Och nu? Spara vilken sida som helst med ett klick, med en sammanfattning överst. Ditt bibliotek har taggar och sökning och skickar till din Kindle. Gratis, och allt stannar på din enhet.",
   "vtt": true
  },
  "pocket-zh-tw": {
-  "duration": 17.6,
-  "bytes": 839237,
+  "duration": 17.8,
+  "bytes": 845174,
   "uploaded": "2026-10-21",
   "transcript": "Pocket 沒了，怎麼辦？一鍵保存任何頁面，頂部還附帶摘要。資料庫有標籤和搜索，還能發送到你的 Kindle。免費，而且一切都留在你的設備上。",
   "vtt": true
  },
  "pocket-zh": {
-  "duration": 17.6,
-  "bytes": 841735,
+  "duration": 17.8,
+  "bytes": 835387,
   "uploaded": "2026-10-21",
   "transcript": "Pocket 没了，怎么办？一键保存任何页面，顶部还附带摘要。资料库有标签和搜索，还能发送到你的 Kindle。免费，而且一切都留在你的设备上。",
   "vtt": true
@@ -1035,64 +1035,64 @@
   "vtt": true
  },
  "privat-es": {
-  "duration": 20.5,
-  "bytes": 826281,
+  "duration": 20.2,
+  "bytes": 831782,
   "uploaded": "2026-10-20",
   "transcript": "La privacidad es un equilibrio. Cuando el riesgo es claro, compartimos menos. Así que eliges: tu propia clave de API, un modelo local con Ollama o byPhil Cloud sin configuración. Tu biblioteca se queda en el navegador.",
   "vtt": true
  },
  "privat-fr": {
-  "duration": 21.1,
-  "bytes": 847539,
+  "duration": 20.7,
+  "bytes": 837007,
   "uploaded": "2026-10-21",
   "transcript": "La confidentialité est un compromis. Quand le risque est clair, on partage moins. Alors vous choisissez : votre propre clé API, un modèle local avec Ollama, ou byPhil Cloud sans configuration. Votre bibliothèque reste dans le navigateur.",
   "vtt": true
  },
  "privat-ja": {
-  "duration": 23.2,
-  "bytes": 854909,
+  "duration": 23.3,
+  "bytes": 855407,
   "uploaded": "2026-10-20",
   "transcript": "プライバシーはトレードオフ。リスクが見えると、人は共有を控えます。だから選べます。自分のAPIキー、Ollamaのローカルモデル、または設定不要のbyPhil Cloud。ライブラリはブラウザの中に残ります。",
   "vtt": true
  },
  "privat-ko": {
-  "duration": 21.7,
-  "bytes": 803778,
+  "duration": 20.9,
+  "bytes": 791745,
   "uploaded": "2026-10-20",
   "transcript": "프라이버시는 저울질입니다. 위험을 알면 사람은 덜 공유합니다. 그래서 선택할 수 있어요. 내 API 키, Ollama로 돌리는 로컬 모델, 또는 설정 없는 byPhil Cloud. 라이브러리는 브라우저 안에 남습니다.",
   "vtt": true
  },
  "privat-nl": {
-  "duration": 17.8,
-  "bytes": 771383,
+  "duration": 18.3,
+  "bytes": 776953,
   "uploaded": "2026-10-21",
   "transcript": "Privacy is een afweging. Wie het risico kent, deelt minder. Dus jij kiest: je eigen API-sleutel, een lokaal model met Ollama, of byPhil Cloud zonder installatie. Je bibliotheek blijft in de browser.",
   "vtt": true
  },
  "privat-pt": {
-  "duration": 20.3,
-  "bytes": 834563,
+  "duration": 20.1,
+  "bytes": 836937,
   "uploaded": "2026-10-21",
   "transcript": "Privacidade é uma troca. Quando o risco é claro, as pessoas compartilham menos. Então você escolhe: sua própria chave de API, um modelo local com Ollama ou o byPhil Cloud, sem configuração. Sua biblioteca fica no navegador.",
   "vtt": true
  },
  "privat-sv": {
-  "duration": 21.2,
-  "bytes": 825239,
+  "duration": 20.7,
+  "bytes": 816942,
   "uploaded": "2026-10-21",
   "transcript": "Integritet är en avvägning. När risken är tydlig delar folk mindre. Så du väljer: din egen API-nyckel, en lokal modell med Ollama eller byPhil Cloud utan installation. Ditt bibliotek stannar i webbläsaren.",
   "vtt": true
  },
  "privat-zh-tw": {
-  "duration": 21.2,
-  "bytes": 781097,
+  "duration": 21.4,
+  "bytes": 779051,
   "uploaded": "2026-10-21",
   "transcript": "隱私是一種權衡。風險一清楚，人們就會少分享。所以由你來選：用自己的 API 密鑰，用 Ollama 跑本地模型，或者免設置的 byPhil Cloud。你的資料庫留在瀏覽器裡。",
   "vtt": true
  },
  "privat-zh": {
-  "duration": 21.2,
-  "bytes": 766421,
+  "duration": 21.4,
+  "bytes": 772780,
   "uploaded": "2026-10-21",
   "transcript": "隐私是一种权衡。风险一清楚，人们就会少分享。所以由你来选：用自己的 API 密钥，用 Ollama 跑本地模型，或者免设置的 byPhil Cloud。你的资料库留在浏览器里。",
   "vtt": true
@@ -1112,64 +1112,64 @@
   "vtt": true
  },
  "quellen-es": {
-  "duration": 16.1,
-  "bytes": 1188381,
+  "duration": 15.8,
+  "bytes": 1144031,
   "uploaded": "2026-10-20",
   "transcript": "Respuestas de IA. Con pruebas. Haz preguntas de seguimiento. Cada respuesta te muestra el pasaje del que procede.",
   "vtt": true
  },
  "quellen-fr": {
-  "duration": 16.7,
-  "bytes": 1223525,
+  "duration": 16.3,
+  "bytes": 1203132,
   "uploaded": "2026-10-21",
   "transcript": "Des réponses IA. Avec preuves. Posez des questions de suivi. Chaque réponse renvoie au passage dont elle vient.",
   "vtt": true
  },
  "quellen-ja": {
-  "duration": 16.9,
-  "bytes": 1130364,
+  "duration": 17,
+  "bytes": 1130528,
   "uploaded": "2026-10-20",
   "transcript": "AIの回答に、根拠を。続けて質問しよう。どの回答も、根拠となる本文の箇所を示します。",
   "vtt": true
  },
  "quellen-ko": {
-  "duration": 17.3,
-  "bytes": 1062091,
+  "duration": 16.6,
+  "bytes": 1036751,
   "uploaded": "2026-10-20",
   "transcript": "AI 답변, 근거까지. 추가 질문을 해 보세요. 모든 답변이 근거가 된 문장을 가리킵니다.",
   "vtt": true
  },
  "quellen-nl": {
-  "duration": 16,
-  "bytes": 1173940,
+  "duration": 16.5,
+  "bytes": 1158444,
   "uploaded": "2026-10-21",
   "transcript": "AI-antwoorden. Met bewijs. Stel vervolgvragen. Elk antwoord wijst naar de passage waar het vandaan komt.",
   "vtt": true
  },
  "quellen-pt": {
-  "duration": 16.6,
-  "bytes": 1191358,
+  "duration": 16.3,
+  "bytes": 1171461,
   "uploaded": "2026-10-21",
   "transcript": "Respostas de IA. Com fonte. Faça perguntas de acompanhamento. Cada resposta aponta a passagem de onde veio.",
   "vtt": true
  },
  "quellen-sv": {
-  "duration": 16.5,
-  "bytes": 1160847,
+  "duration": 16,
+  "bytes": 1148101,
   "uploaded": "2026-10-21",
   "transcript": "AI-svar. Med belägg. Ställ följdfrågor. Varje svar pekar ut stället i texten som det kommer från.",
   "vtt": true
  },
  "quellen-zh-tw": {
-  "duration": 16.1,
-  "bytes": 1026764,
+  "duration": 16.3,
+  "bytes": 983503,
   "uploaded": "2026-10-21",
   "transcript": "AI 回答，有據可查。可以接著追問。每個回答都會告訴你，它出自原文的哪一段。",
   "vtt": true
  },
  "quellen-zh": {
-  "duration": 16.1,
-  "bytes": 1011465,
+  "duration": 16.3,
+  "bytes": 1030352,
   "uploaded": "2026-10-21",
   "transcript": "AI 回答，有据可查。可以接着追问。每个回答都会告诉你，它出自原文的哪一段。",
   "vtt": true
@@ -1189,64 +1189,64 @@
   "vtt": true
  },
  "recherche-es": {
-  "duration": 21.8,
-  "bytes": 1098657,
+  "duration": 21.4,
+  "bytes": 1091496,
   "uploaded": "2026-10-21",
   "transcript": "Una pregunta, cinco fuentes. ¿Dónde se contradicen? Agrupa tus artículos guardados bajo una pregunta. Cada fuente recibe un tipo: revisada por pares, preprint, noticia u opinión. Un clic las compara: en qué coinciden, en qué no y qué falta.",
   "vtt": true
  },
  "recherche-fr": {
-  "duration": 21.8,
-  "bytes": 1118630,
+  "duration": 21.4,
+  "bytes": 1065895,
   "uploaded": "2026-10-21",
   "transcript": "Une question, cinq sources. Où divergent-elles ? Regroupez vos articles sauvegardés sous une seule question. Chaque source reçoit un type : évalué par des pairs, preprint, actualité ou opinion. Un clic les compare : où elles s’accordent, où elles divergent, et ce qui manque.",
   "vtt": true
  },
  "recherche-ja": {
-  "duration": 21.8,
-  "bytes": 993345,
+  "duration": 22,
+  "bytes": 970063,
   "uploaded": "2026-10-21",
   "transcript": "1つの問い、5つの情報源。矛盾はどこ？保存した記事を、ひとつの問いのもとにまとめます。各ソースには種類がつきます。査読済み、プレプリント、ニュース、意見。ワンクリックで比較。一致する点、食い違う点、足りない点がわかります。",
   "vtt": true
  },
  "recherche-ko": {
-  "duration": 25.8,
-  "bytes": 1104374,
+  "duration": 25.1,
+  "bytes": 1061973,
   "uploaded": "2026-10-21",
   "transcript": "질문 하나, 출처 다섯. 어디서 엇갈릴까요? 저장한 글을 하나의 질문 아래 묶어 보세요. 모든 출처에는 유형이 붙습니다. 동료 심사, 프리프린트, 뉴스, 의견. 클릭 한 번으로 비교합니다. 어디서 일치하고, 어디서 엇갈리고, 무엇이 빠졌는지.",
   "vtt": true
  },
  "recherche-nl": {
-  "duration": 21,
-  "bytes": 1051220,
+  "duration": 21.5,
+  "bytes": 1047715,
   "uploaded": "2026-10-21",
   "transcript": "Eén vraag, vijf bronnen. Waar spreken ze elkaar tegen? Bundel je bewaarde artikelen onder één vraag. Elke bron krijgt een type: peer-reviewed, preprint, nieuws of opinie. Met één klik vergelijk je ze: waar ze het eens zijn, waar niet, en wat ontbreekt.",
   "vtt": true
  },
  "recherche-pt": {
-  "duration": 22.9,
-  "bytes": 1141019,
+  "duration": 22.7,
+  "bytes": 1119653,
   "uploaded": "2026-10-21",
   "transcript": "Uma pergunta, cinco fontes. Onde elas discordam? Reúna seus artigos salvos sob uma única pergunta. Cada fonte recebe um tipo: revisado por pares, preprint, notícia ou opinião. Um clique compara tudo: onde concordam, onde discordam e o que está faltando.",
   "vtt": true
  },
  "recherche-sv": {
-  "duration": 24.1,
-  "bytes": 1137898,
+  "duration": 23.6,
+  "bytes": 1089823,
   "uploaded": "2026-10-21",
   "transcript": "En fråga, fem källor. Var säger de emot varandra? Samla dina sparade artiklar under en fråga. Varje källa får en typ: expertgranskad, preprint, nyhet eller åsikt. Ett klick jämför dem: var de är överens, var de inte är det och vad som saknas.",
   "vtt": true
  },
  "recherche-zh-tw": {
-  "duration": 21.1,
-  "bytes": 964465,
+  "duration": 21.3,
+  "bytes": 913774,
   "uploaded": "2026-10-21",
   "transcript": "一個問題，五個來源，分歧在哪？把保存的文章歸到一個問題下。每個來源都有類型：同行評審、預印本、新聞或評論。點一下就能對比：哪裡一致，哪裡有分歧，還缺什麼。",
   "vtt": true
  },
  "recherche-zh": {
-  "duration": 21.1,
-  "bytes": 956895,
+  "duration": 21.3,
+  "bytes": 920783,
   "uploaded": "2026-10-21",
   "transcript": "一个问题，五个来源，分歧在哪？把保存的文章归到一个问题下。每个来源都有类型：同行评审、预印本、新闻或评论。点一下就能对比：哪里一致，哪里有分歧，还缺什么。",
   "vtt": true
@@ -1266,64 +1266,64 @@
   "vtt": true
  },
  "senden-es": {
-  "duration": 17.7,
-  "bytes": 962164,
+  "duration": 17.3,
+  "bytes": 952988,
   "uploaded": "2026-10-20",
   "transcript": "Del resumen al Kindle. Resume la página, abre el menú y envíala a tu Kindle. Segundos después está en tu e-reader, lista para el sofá.",
   "vtt": true
  },
  "senden-fr": {
-  "duration": 18.2,
-  "bytes": 1021333,
+  "duration": 17.8,
+  "bytes": 1029141,
   "uploaded": "2026-10-21",
   "transcript": "Du résumé à votre Kindle. Résumez la page, ouvrez le menu, envoyez-la vers votre Kindle. Quelques secondes plus tard, elle est sur votre liseuse, prête pour le canapé.",
   "vtt": true
  },
  "senden-ja": {
-  "duration": 18.3,
-  "bytes": 965022,
+  "duration": 18.5,
+  "bytes": 1002089,
   "uploaded": "2026-10-20",
   "transcript": "要約をそのままKindleへ。ページを要約して、メニューからKindleへ。数秒後には電子書籍リーダーに届き、ソファでゆっくり読めます。",
   "vtt": true
  },
  "senden-ko": {
-  "duration": 18.8,
-  "bytes": 915669,
+  "duration": 18.1,
+  "bytes": 905498,
   "uploaded": "2026-10-20",
   "transcript": "요약에서 Kindle까지. 페이지를 요약하고, 메뉴를 열고, Kindle로 보내세요. 몇 초 뒤면 전자책 리더에 도착해 소파에서 읽을 수 있어요.",
   "vtt": true
  },
  "senden-nl": {
-  "duration": 17.5,
-  "bytes": 970485,
+  "duration": 18,
+  "bytes": 960680,
   "uploaded": "2026-10-21",
   "transcript": "Van samenvatting naar Kindle. Vat de pagina samen, open het menu, stuur het naar je Kindle. Seconden later staat het op je e-reader, klaar voor op de bank.",
   "vtt": true
  },
  "senden-pt": {
-  "duration": 18.1,
-  "bytes": 983183,
+  "duration": 17.8,
+  "bytes": 972064,
   "uploaded": "2026-10-21",
   "transcript": "Do resumo direto para o Kindle. Resuma a página, abra o menu, envie para o seu Kindle. Segundos depois, ele está no seu leitor de e-books, pronto para o sofá.",
   "vtt": true
  },
  "senden-sv": {
-  "duration": 18,
-  "bytes": 992142,
+  "duration": 17.5,
+  "bytes": 971771,
   "uploaded": "2026-10-21",
   "transcript": "Från sammanfattning till Kindle. Sammanfatta sidan, öppna menyn, skicka den till din Kindle. Några sekunder senare ligger den på din e-läsare, redo för soffan.",
   "vtt": true
  },
  "senden-zh-tw": {
-  "duration": 17.6,
-  "bytes": 895480,
+  "duration": 17.8,
+  "bytes": 891698,
   "uploaded": "2026-10-21",
   "transcript": "從摘要直達 Kindle。摘要這個頁面，打開選單，發送到 Kindle。幾秒鐘後，它就出現在你的電子書閱讀器上，躺在沙發上就能讀。",
   "vtt": true
  },
  "senden-zh": {
-  "duration": 17.6,
-  "bytes": 893975,
+  "duration": 17.8,
+  "bytes": 885637,
   "uploaded": "2026-10-21",
   "transcript": "从摘要直达 Kindle。摘要这个页面，打开菜单，发送到 Kindle。几秒钟后，它就出现在你的电子书阅读器上，躺在沙发上就能读。",
   "vtt": true
@@ -1343,57 +1343,64 @@
   "vtt": true
  },
  "sprache-es": {
-  "duration": 16.7,
-  "bytes": 760798,
+  "duration": 16.4,
+  "bytes": 766026,
   "uploaded": "2026-10-20",
   "transcript": "En otro idioma lees más despacio. Lo demuestran estudios de seguimiento ocular, incluso con lectores fluidos. Resúmenes en 41 idiomas: busca, toca, listo.",
   "vtt": true
  },
  "sprache-fr": {
-  "duration": 17.3,
-  "bytes": 794924,
+  "duration": 17,
+  "bytes": 785102,
   "uploaded": "2026-10-21",
   "transcript": "Lire dans une autre langue ralentit. Les études de suivi oculaire le montrent, même chez les lecteurs aguerris. Des résumés en 41 langues : cherchez, touchez, terminé.",
   "vtt": true
  },
  "sprache-ja": {
-  "duration": 17.5,
-  "bytes": 793280,
+  "duration": 17.7,
+  "bytes": 785392,
   "uploaded": "2026-10-20",
   "transcript": "外国語だと、読むのが遅くなる。視線計測の研究が示しています。流暢な人でさえも。要約は41言語に対応。探して、タップするだけ。",
   "vtt": true
  },
+ "sprache-ko": {
+  "duration": 15.9,
+  "bytes": 746077,
+  "uploaded": "2026-12-14",
+  "transcript": "외국어로는 더 느리게 읽습니다. 시선 추적 연구가 보여 줍니다. 능숙한 독자도 마찬가지입니다. 41개 언어로 요약하세요. 검색하고, 탭하면 끝.",
+  "vtt": true
+ },
  "sprache-nl": {
-  "duration": 15.3,
-  "bytes": 749988,
+  "duration": 15.8,
+  "bytes": 748133,
   "uploaded": "2026-10-21",
   "transcript": "In een vreemde taal lees je trager. Eyetrackingonderzoek laat het zien, zelfs bij vloeiende lezers. Samenvattingen in 41 talen: zoeken, tikken, klaar.",
   "vtt": true
  },
  "sprache-pt": {
-  "duration": 16.1,
-  "bytes": 749625,
+  "duration": 15.8,
+  "bytes": 752588,
   "uploaded": "2026-10-21",
   "transcript": "Você lê mais devagar em outro idioma. Estudos de rastreamento ocular mostram isso, até em leitores fluentes. Resumos em 41 idiomas: pesquise, toque, pronto.",
   "vtt": true
  },
  "sprache-sv": {
-  "duration": 15.7,
-  "bytes": 746198,
+  "duration": 15.2,
+  "bytes": 738144,
   "uploaded": "2026-10-21",
   "transcript": "På ett främmande språk läser du långsammare. Ögonrörelsestudier visar det, även hos van läsare. Sammanfattningar på 41 språk: sök, tryck, klart.",
   "vtt": true
  },
  "sprache-zh-tw": {
-  "duration": 17.8,
-  "bytes": 763251,
+  "duration": 17.9,
+  "bytes": 765307,
   "uploaded": "2026-10-21",
   "transcript": "讀外語，速度會變慢。眼動追蹤研究證實了這一點，連熟練的讀者也一樣。摘要支持四十一種語言：搜索，點選，完成。",
   "vtt": true
  },
  "sprache-zh": {
-  "duration": 17.8,
-  "bytes": 770472,
+  "duration": 17.9,
+  "bytes": 763058,
   "uploaded": "2026-10-21",
   "transcript": "读外语，速度会变慢。眼动追踪研究证实了这一点，连熟练的读者也一样。摘要支持四十一种语言：搜索，点选，完成。",
   "vtt": true
@@ -1413,64 +1420,64 @@
   "vtt": true
  },
  "stimmung-es": {
-  "duration": 20.2,
-  "bytes": 903449,
+  "duration": 19.8,
+  "bytes": 892430,
   "uploaded": "2026-10-21",
   "transcript": "Tus noticias tienen un estado de ánimo. La IA valora cada titular, de pesado a bueno. Toca la carita y solo quedan las buenas noticias. Y el gráfico de ánimo muestra cómo se ha sentido tu lectura a lo largo de las semanas.",
   "vtt": true
  },
  "stimmung-fr": {
-  "duration": 20.7,
-  "bytes": 909540,
+  "duration": 20.4,
+  "bytes": 898083,
   "uploaded": "2026-10-21",
   "transcript": "Votre actualité a une humeur. L’IA note chaque titre, de lourd à positif. Touchez le sourire, et il ne reste que les bonnes nouvelles. Et la courbe d’humeur montre comment votre lecture s’est ressentie au fil des semaines.",
   "vtt": true
  },
  "stimmung-ja": {
-  "duration": 21.5,
-  "bytes": 871879,
+  "duration": 21.7,
+  "bytes": 874863,
   "uploaded": "2026-10-21",
   "transcript": "あなたのニュースにも、気分がある。AIが見出しをひとつずつ、重い話題から良い話題まで評価します。スマイルをタップすれば、良いニュースだけが残ります。そして気分のグラフが、数週間の読書がどんな気分だったかを見せてくれます。",
   "vtt": true
  },
  "stimmung-ko": {
-  "duration": 23,
-  "bytes": 930414,
+  "duration": 22.3,
+  "bytes": 910100,
   "uploaded": "2026-10-21",
   "transcript": "당신의 뉴스에는 분위기가 있습니다. AI가 모든 헤드라인을 무거움부터 좋음까지 평가합니다. 웃는 얼굴을 누르면 좋은 소식만 남습니다. 그리고 분위기 그래프가 몇 주 동안의 독서가 어땠는지 보여 줍니다.",
   "vtt": true
  },
  "stimmung-nl": {
-  "duration": 20.1,
-  "bytes": 878910,
+  "duration": 20.5,
+  "bytes": 882690,
   "uploaded": "2026-10-21",
   "transcript": "Je nieuwsdieet heeft een stemming. De AI beoordeelt elke kop van zwaar tot goed. Tik op de smiley, en alleen het goede nieuws blijft over. En de stemmingsgrafiek laat zien hoe je lezen zich de afgelopen weken voelde.",
   "vtt": true
  },
  "stimmung-pt": {
-  "duration": 20.6,
-  "bytes": 888495,
+  "duration": 20.3,
+  "bytes": 874971,
   "uploaded": "2026-10-21",
   "transcript": "Suas notícias têm um humor. A IA avalia cada manchete, de pesada a boa. Toque no sorriso, e só ficam as boas notícias. E o gráfico de humor mostra como a sua leitura se sentiu ao longo das semanas.",
   "vtt": true
  },
  "stimmung-sv": {
-  "duration": 20.5,
-  "bytes": 908911,
+  "duration": 20,
+  "bytes": 886289,
   "uploaded": "2026-10-21",
   "transcript": "Dina nyheter har en stämning. AI:n betygsätter varje rubrik, från tung till bra. Tryck på smileyn, så blir bara de goda nyheterna kvar. Och stämningsdiagrammet visar hur din läsning har känts under veckorna.",
   "vtt": true
  },
  "stimmung-zh-tw": {
-  "duration": 20.1,
-  "bytes": 830958,
+  "duration": 20.3,
+  "bytes": 831503,
   "uploaded": "2026-10-21",
   "transcript": "你的新聞有情緒。AI 會給每條標題評分，從負面到正面。點一下笑臉，只剩下好消息。情緒走勢圖還會告訴你，這幾周的閱讀心情如何。",
   "vtt": true
  },
  "stimmung-zh": {
-  "duration": 20.1,
-  "bytes": 831373,
+  "duration": 20.3,
+  "bytes": 829686,
   "uploaded": "2026-10-21",
   "transcript": "你的新闻有情绪。AI 会给每条标题评分，从负面到正面。点一下笑脸，只剩下好消息。情绪走势图还会告诉你，这几周的阅读心情如何。",
   "vtt": true
@@ -1489,6 +1496,27 @@
   "transcript": "Your library. Your storage. Keep your library where you want it. Connect Nextcloud, WebDAV, S3 or a folder. Your data is encrypted in the browser, and the same passphrase opens your library on a second device.",
   "vtt": true
  },
+ "sync-es": {
+  "duration": 19.2,
+  "bytes": 827063,
+  "uploaded": "2026-12-14",
+  "transcript": "Tu biblioteca. Tu almacenamiento. Conserva tu biblioteca donde quieras. Conecta Nextcloud, WebDAV, S3 o una carpeta. Tus datos se cifran en el navegador y la misma contraseña abre tu biblioteca en un segundo dispositivo.",
+  "vtt": true
+ },
+ "sync-ja": {
+  "duration": 20.6,
+  "bytes": 789962,
+  "uploaded": "2026-12-14",
+  "transcript": "あなたのライブラリ。あなたの保存先。ライブラリを好きな場所に保存。Nextcloud、WebDAV、S3、またはフォルダーを接続できます。データはブラウザで暗号化され、同じパスフレーズで2台目の端末から開けます。",
+  "vtt": true
+ },
+ "sync-ko": {
+  "duration": 20.8,
+  "bytes": 803674,
+  "uploaded": "2026-12-14",
+  "transcript": "내 라이브러리. 내 저장소. 라이브러리를 원하는 곳에 보관하세요. Nextcloud, WebDAV, S3 또는 폴더를 연결할 수 있습니다. 데이터는 브라우저에서 암호화되고, 같은 암호 문구로 두 번째 기기에서 라이브러리를 열 수 있습니다.",
+  "vtt": true
+ },
  "ytvideo-de": {
   "duration": 17.9,
   "bytes": 1383540,
@@ -1504,64 +1532,64 @@
   "vtt": true
  },
  "ytvideo-es": {
-  "duration": 18.8,
-  "bytes": 1316300,
+  "duration": 18.4,
+  "bytes": 1286631,
   "uploaded": "2026-10-21",
   "transcript": "Una charla de 72 minutos. ¿Quién tiene tiempo? Abre el vídeo y pulsa en resumir. La extensión lee los subtítulos y te da las ideas clave en tu idioma. Haz una pregunta de seguimiento y cada respuesta te muestra el pasaje de la transcripción.",
   "vtt": true
  },
  "ytvideo-fr": {
-  "duration": 19.5,
-  "bytes": 1403801,
+  "duration": 19.2,
+  "bytes": 1376107,
   "uploaded": "2026-10-21",
   "transcript": "Une conférence de 72 minutes. Qui a le temps ? Ouvrez la vidéo et touchez Résumer. L’extension lit les sous-titres, et vous obtenez les points clés dans votre langue. Posez une question de suivi, et chaque réponse vous montre le passage dans la transcription.",
   "vtt": true
  },
  "ytvideo-ja": {
-  "duration": 21.8,
-  "bytes": 1279064,
+  "duration": 21.9,
+  "bytes": 1269677,
   "uploaded": "2026-10-21",
   "transcript": "72分の講義。見る時間、ありますか？動画を開いて、要約をタップ。拡張機能が字幕を読み取り、要点をあなたの言語で届けます。続けて質問すれば、どの回答も文字起こしの該当箇所を示します。",
   "vtt": true
  },
  "ytvideo-ko": {
-  "duration": 21.5,
-  "bytes": 1253916,
+  "duration": 20.7,
+  "bytes": 1206330,
   "uploaded": "2026-10-21",
   "transcript": "72분짜리 강의. 볼 시간이 있나요? 영상을 열고 요약을 누르세요. 확장 프로그램이 자막을 읽고 핵심을 당신의 언어로 알려 줍니다. 추가로 질문하면 모든 답변이 스크립트의 해당 구절을 보여 줍니다.",
   "vtt": true
  },
  "ytvideo-nl": {
-  "duration": 19.8,
-  "bytes": 1361294,
+  "duration": 20.3,
+  "bytes": 1342285,
   "uploaded": "2026-10-21",
   "transcript": "Een lezing van 72 minuten. Wie heeft daar tijd voor? Open de video en tik op Samenvatten. De extensie leest de ondertitels, en je krijgt de kernpunten in jouw taal. Stel een vervolgvraag, en elk antwoord toont je de passage in het transcript.",
   "vtt": true
  },
  "ytvideo-pt": {
-  "duration": 20.2,
-  "bytes": 1386436,
+  "duration": 20,
+  "bytes": 1364165,
   "uploaded": "2026-10-21",
   "transcript": "Uma palestra de 72 minutos. Quem tem tempo? Abra o vídeo e toque em Resumir. A extensão lê as legendas, e você recebe os pontos principais no seu idioma. Faça uma pergunta de acompanhamento, e cada resposta mostra a passagem na transcrição.",
   "vtt": true
  },
  "ytvideo-sv": {
-  "duration": 20,
-  "bytes": 1398198,
+  "duration": 19.5,
+  "bytes": 1321964,
   "uploaded": "2026-10-21",
   "transcript": "Ett föredrag på 72 minuter. Vem hinner det? Öppna videon och tryck på Sammanfatta. Tillägget läser undertexterna, och du får det viktigaste på ditt språk. Ställ en följdfråga, så visar varje svar stället i transkriptionen.",
   "vtt": true
  },
  "ytvideo-zh-tw": {
-  "duration": 17.7,
-  "bytes": 1209266,
+  "duration": 17.9,
+  "bytes": 1188628,
   "uploaded": "2026-10-21",
   "transcript": "七十二分鐘的講座，誰有空看？打開視頻，點一下摘要。擴展會讀取字幕，你就能用自己的語言拿到要點。接著追問，每個回答都會指出文字記錄裡的對應段落。",
   "vtt": true
  },
  "ytvideo-zh": {
-  "duration": 17.7,
-  "bytes": 1182093,
+  "duration": 17.9,
+  "bytes": 1192260,
   "uploaded": "2026-10-21",
   "transcript": "七十二分钟的讲座，谁有空看？打开视频，点一下摘要。扩展会读取字幕，你就能用自己的语言拿到要点。接着追问，每个回答都会指出文字记录里的对应段落。",
   "vtt": true

@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:01.356
+00:00:00.250 --> 00:00:01.021
 Privacy is a trade-off.
 
 2
-00:00:01.456 --> 00:00:03.898
+00:00:01.121 --> 00:00:04.169
 When the risk is clear, people share less.
 
 3
-00:00:03.898 --> 00:00:05.853
+00:00:04.169 --> 00:00:07.264
 So you choose: your own API key, a local model
 
 4
-00:00:05.853 --> 00:00:08.079
+00:00:07.264 --> 00:00:09.852
 with Ollama, or byPhil Cloud with no setup.
 
 5
-00:00:08.079 --> 00:00:09.930
+00:00:09.852 --> 00:00:12.100
 Your library stays in the browser.
