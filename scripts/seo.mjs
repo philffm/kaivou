@@ -194,6 +194,7 @@ for (const file of walk(DOCS)) {
   const lang = $('html').attr('lang') || 'en';
   const title = $('title').text().trim(), desc = $('meta[name="description"]').attr('content') || '';
   const ogImg = $('meta[property="og:image"]').attr('content') || DEFAULT_OG_IMAGE;
+  setMeta($, 'name', 'apple-itunes-app', 'app-id=6839679082');   // Safari on iPhone and iPad shows its own "open / get the app" banner (only where the app is in the App Store)
   setMeta($, 'property', 'og:site_name', 'AI Summary Helper');
   setMeta($, 'property', 'og:locale', OG_LOCALE[lang] || lang.replace('-', '_'));
   setMeta($, 'property', 'og:type', rel.includes('blog/') && !/blog\/index\.html$/.test(rel) ? 'article' : 'website');
