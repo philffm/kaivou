@@ -8914,5 +8914,23 @@
   },
   "f_where_you_meet_again_what_yo_0bf5": {
     "message": "Der du møter igjen det du har lest."
+  },
+  "f_not_uploaded_yet_the_phone_t_1a25": {
+    "message": "Ikke lastet opp ennå: telefonen som tok det opp, sender det ved neste synkronisering."
+  },
+  "f_play_voice_memo_5071": {
+    "message": "Spill av talememo"
+  },
+  "f_the_voice_memo_could_not_be__a8dc": {
+    "message": "Talememoet kunne ikke lastes inn."
+  },
+  "f_voice_memo_3a75": {
+    "message": "Talememo"
+  },
+  "f_voice_memo_deleted_04b8": {
+    "message": "Talememo slettet"
+  },
+  "f_voice_memos_play_here_once_a_2203": {
+    "message": "Talememoer kan spilles av her når en biblioteksynkronisering er satt opp."
   }
 }

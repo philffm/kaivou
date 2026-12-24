@@ -65,6 +65,12 @@ object SyncCrypto {
         return String(gunzip(plain), Charsets.UTF_8)
     }
 
+    /** A file as it is (a voice memo's sound): version 1 | nonce | AES-GCM of the bytes, not gzipped, as the extension's encryptBytes. `nonce` only for tests. */
+    fun encryptBytes(keys: Keys, bytes: ByteArray, nonce: ByteArray = ByteArray(12).also { SecureRandom().nextBytes(it) }): ByteArray {
+        val c = Cipher.getInstance("AES/GCM/NoPadding").apply { init(Cipher.ENCRYPT_MODE, SecretKeySpec(keys.enc, "AES"), GCMParameterSpec(128, nonce)) }
+        return byteArrayOf(FILE_VERSION.toByte()) + nonce + c.doFinal(bytes)
+    }
+
     /** A file as it is (a book): version 1 | nonce | AES-GCM of the bytes, not gzipped (the extension's encryptBytes). */
     fun decryptBytes(keys: Keys, file: ByteArray): ByteArray {
         if (file.size < 29 || file[0].toInt() != FILE_VERSION) throw WrongKey("This file is not a file this version understands.")

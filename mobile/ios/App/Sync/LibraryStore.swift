@@ -264,6 +264,13 @@ final class LibraryStore: @unchecked Sendable {
         _ = try await host.run("return sync.library.editNote(input);", input: ["id": id, "text": text])
     }
 
+    struct Created: Decodable { let id: String }
+
+    /// A voice memo: a note with `audio`. → the note's id, which names the sound's file.
+    func memo(text: String, seconds: Double, size: Int) async throws -> String {
+        try JSONDecoder().decode(Created.self, from: try await host.run("return sync.library.memo(input);", input: ["text": text, "dur": seconds, "size": size])).id
+    }
+
     func removeNote(_ id: String) async throws {
         _ = try await host.run("return sync.library.removeNote(input);", input: ["id": id])
     }

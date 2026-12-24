@@ -8632,5 +8632,23 @@
   },
   "f_where_you_meet_again_what_yo_0bf5": {
     "message": "Donde vuelves a encontrar lo que leíste."
+  },
+  "f_not_uploaded_yet_the_phone_t_1a25": {
+    "message": "Aún no se ha subido: el teléfono que la grabó la enviará en su próxima sincronización."
+  },
+  "f_play_voice_memo_5071": {
+    "message": "Reproducir nota de voz"
+  },
+  "f_the_voice_memo_could_not_be__a8dc": {
+    "message": "No se pudo cargar la nota de voz."
+  },
+  "f_voice_memo_3a75": {
+    "message": "Nota de voz"
+  },
+  "f_voice_memo_deleted_04b8": {
+    "message": "Nota de voz eliminada"
+  },
+  "f_voice_memos_play_here_once_a_2203": {
+    "message": "Las notas de voz se reproducen aquí cuando configures una sincronización de biblioteca."
   }
 }

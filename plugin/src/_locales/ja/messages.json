@@ -8632,5 +8632,23 @@
   },
   "f_where_you_meet_again_what_yo_0bf5": {
     "message": "読んだものと再び出会う場所。"
+  },
+  "f_not_uploaded_yet_the_phone_t_1a25": {
+    "message": "まだアップロードされていません：録音した端末が次回の同期で送信します。"
+  },
+  "f_play_voice_memo_5071": {
+    "message": "ボイスメモを再生"
+  },
+  "f_the_voice_memo_could_not_be__a8dc": {
+    "message": "ボイスメモを読み込めませんでした。"
+  },
+  "f_voice_memo_3a75": {
+    "message": "ボイスメモ"
+  },
+  "f_voice_memo_deleted_04b8": {
+    "message": "ボイスメモを削除しました"
+  },
+  "f_voice_memos_play_here_once_a_2203": {
+    "message": "ライブラリの同期を設定すると、ここでボイスメモを再生できます。"
   }
 }

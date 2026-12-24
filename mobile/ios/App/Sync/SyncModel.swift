@@ -190,6 +190,8 @@ final class SyncModel {
         // reading a large library again takes a moment: only when there is something new
         if brought { library.reload() }
         await library.settled()
+        // voice memos recorded here go up once their notes have (plugin/formats/memo-v1.md)
+        await library.uploadMemos()
         await refresh()
         fetching = false
         if seconds == nil { followUp() }

@@ -8914,5 +8914,23 @@
   },
   "f_where_you_meet_again_what_yo_0bf5": {
     "message": "Waar je weer tegenkomt wat je las."
+  },
+  "f_not_uploaded_yet_the_phone_t_1a25": {
+    "message": "Nog niet geüpload: de telefoon die het opnam stuurt het bij de volgende synchronisatie."
+  },
+  "f_play_voice_memo_5071": {
+    "message": "Spraakmemo afspelen"
+  },
+  "f_the_voice_memo_could_not_be__a8dc": {
+    "message": "Het spraakmemo kon niet worden geladen."
+  },
+  "f_voice_memo_3a75": {
+    "message": "Spraakmemo"
+  },
+  "f_voice_memo_deleted_04b8": {
+    "message": "Spraakmemo verwijderd"
+  },
+  "f_voice_memos_play_here_once_a_2203": {
+    "message": "Spraakmemo’s spelen hier af zodra een bibliotheeksynchronisatie is ingesteld."
   }
 }

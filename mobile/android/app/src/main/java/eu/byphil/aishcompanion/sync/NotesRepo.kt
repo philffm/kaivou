@@ -5,7 +5,16 @@ import java.security.SecureRandom
 import java.time.Instant
 
 /** A note of this phone or of the browser. Dates are ISO strings, as in the browser. */
-data class Note(val id: String, val text: String, val tags: List<String>, val created: String, val url: String = "", val title: String = "", val quote: String = "")
+data class Note(val id: String, val text: String, val tags: List<String>, val created: String, val url: String = "", val title: String = "", val quote: String = "", val audio: MemoAudio? = null)
+
+/** A voice memo's sound (plugin/formats/memo-v1.md): seconds and bytes; the file lies beside the records, named after the note. */
+data class MemoAudio(val dur: Double, val size: Long) {
+    fun toJson(): JSONObject = JSONObject().put("mime", MIME).put("dur", Math.round(dur * 10) / 10.0).put("size", size)
+    companion object {
+        const val MIME = "audio/mp4"
+        fun of(o: JSONObject?): MemoAudio? = o?.let { val d = it.optDouble("dur", 0.0); val n = it.optLong("size", 0); if (d > 0 && n > 0) MemoAudio(d, n) else null }
+    }
+}
 
 object NoteText {
     private val TAIL = Regex("(?:^|\\s)#([\\p{L}\\p{N}_-]{1,40})\\s*$")
@@ -31,7 +40,7 @@ class NotesRepo(private val lib: LibrarySync, private val now: () -> Long = { Sy
     fun list(): List<Note> = records.keys("note:").mapNotNull { k -> records.get(k)?.let { SyncFields.noteOf(it) } }
         .filter { it.optString("kind", "note") == "note" && it.optString("text").isNotBlank() }
         .map { Note(it.optString("id"), it.optString("text"), (0 until it.getJSONArray("tags").length()).map { i -> it.getJSONArray("tags").getString(i) }.sortedBy { t -> t.lowercase() }, it.optString("created"),   // tags are a set: shown in a steady order
-            it.optString("url"), it.optString("title"), it.optString("quote")) }
+            it.optString("url"), it.optString("title"), it.optString("quote"), MemoAudio.of(it.optJSONObject("audio"))) }
         .sortedByDescending { it.created }
 
     /** Adds a note; trailing #tags become tags. Returns it, or null for empty text. */
@@ -40,6 +49,13 @@ class NotesRepo(private val lib: LibrarySync, private val now: () -> Long = { Sy
         val note = JSONObject().put("id", newId()).put("kind", "note").put("text", text.take(NoteText.MAX_TEXT)).put("created", Instant.ofEpochMilli(now()).toString())
         if (url.isNotBlank()) note.put("url", url.take(2048)); if (title.isNotBlank()) note.put("title", title.take(300)); if (quote.isNotBlank()) note.put("quote", quote.take(600))
         note.put("tags", org.json.JSONArray(tags.distinctBy { it.lowercase() }.take(NoteText.MAX_TAGS)))
+        save(note); return list().firstOrNull { it.id == note.getString("id") }
+    }
+
+    /** A voice memo: a note with `audio`, its text the placeholder ("Voice memo · 0:42"). The sound's file is named after the returned id. */
+    fun addMemo(text: String, audio: MemoAudio): Note? {
+        val note = JSONObject().put("id", newId()).put("kind", "note").put("text", text.take(NoteText.MAX_TEXT)).put("created", Instant.ofEpochMilli(now()).toString())
+            .put("tags", org.json.JSONArray()).put("audio", audio.toJson())
         save(note); return list().firstOrNull { it.id == note.getString("id") }
     }
 

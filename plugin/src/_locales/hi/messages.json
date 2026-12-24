@@ -8632,5 +8632,23 @@
   },
   "f_where_you_meet_again_what_yo_0bf5": {
     "message": "जहाँ पढ़ी हुई बातों से फिर मुलाक़ात होती है।"
+  },
+  "f_not_uploaded_yet_the_phone_t_1a25": {
+    "message": "अभी अपलोड नहीं हुआ: जिस फ़ोन ने इसे रिकॉर्ड किया, वह अगले सिंक में भेजेगा।"
+  },
+  "f_play_voice_memo_5071": {
+    "message": "वॉइस मेमो चलाएँ"
+  },
+  "f_the_voice_memo_could_not_be__a8dc": {
+    "message": "वॉइस मेमो लोड नहीं हो सका।"
+  },
+  "f_voice_memo_3a75": {
+    "message": "वॉइस मेमो"
+  },
+  "f_voice_memo_deleted_04b8": {
+    "message": "वॉइस मेमो हटाया गया"
+  },
+  "f_voice_memos_play_here_once_a_2203": {
+    "message": "लाइब्रेरी सिंक सेट होने के बाद वॉइस मेमो यहाँ चलेंगे।"
   }
 }

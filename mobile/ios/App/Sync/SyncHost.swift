@@ -67,6 +67,7 @@ final class SyncHost: @unchecked Sendable {
     private let folder: PlaceFolder?
     /// Where books taken down from the library are put; nil where none are.
     private let books: URL?
+    private let memos: URL?
     /// Reading waits for the file system and iCloud: not on the sync's own queue.
     private let files = DispatchQueue(label: "kaivo.sync.files", qos: .utility, attributes: .concurrent)
     private let queue = DispatchQueue(label: "kaivo.sync", qos: .utility)
@@ -81,10 +82,11 @@ final class SyncHost: @unchecked Sendable {
 
     /// Without `writeBack` runs only fetch; nothing on the server changes.
     init(storage: SyncStoring, writeBack: Bool = false, folder: PlaceFolder? = nil, bundle: Bundle = .main, network: URLSessionConfiguration = .ephemeral,
-         session account: @escaping @Sendable () -> String? = { nil }, cloudAPI: URL? = nil, books: URL? = nil) throws {
+         session account: @escaping @Sendable () -> String? = { nil }, cloudAPI: URL? = nil, books: URL? = nil, memos: URL? = nil) throws {
         self.storage = storage
         self.folder = folder
         self.books = books
+        self.memos = memos
         self.account = account
         guard let context = home.context() else { throw Failure(description: "JavaScript is not available.") }
         self.context = context
@@ -301,6 +303,21 @@ final class SyncHost: @unchecked Sendable {
             }
         }
         offer("bookWrite", bookWrite)
+
+        // voice memos (plugin/formats/memo-v1.md): the JS puts a sound up and takes one down; the files are Swift's
+        let memoRead: @convention(block) (String) -> JSValue = { [unowned self] id in
+            guard let memos, let file = MemoFiles.url(id: id, in: memos), let data = try? Data(contentsOf: file) else { return JSValue(nullIn: context) }
+            return Self.array(data, in: context)
+        }
+        offer("memoRead", memoRead)
+        let memoWrite: @convention(block) (String, JSValue) -> Bool = { [unowned self] id, bytes in
+            guard let memos, let data = Self.data(bytes) else { return false }
+            do { try MemoFiles.write(data, id: id, in: memos); return true } catch {
+                Self.logger.error("\(String(describing: error), privacy: .public)")
+                return false
+            }
+        }
+        offer("memoWrite", memoWrite)
 
         let folderRead: @convention(block) (String, JSValue) -> Void = { [unowned self] path, answer in
             inFiles(answer, { try $0.read(path) }) { [unowned self] file in

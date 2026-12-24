@@ -8914,5 +8914,23 @@
   },
   "f_where_you_meet_again_what_yo_0bf5": {
     "message": "ที่ที่คุณได้พบสิ่งที่เคยอ่านอีกครั้ง"
+  },
+  "f_not_uploaded_yet_the_phone_t_1a25": {
+    "message": "ยังไม่ได้อัปโหลด: โทรศัพท์ที่บันทึกไว้จะส่งในการซิงค์ครั้งถัดไป"
+  },
+  "f_play_voice_memo_5071": {
+    "message": "เล่นบันทึกเสียง"
+  },
+  "f_the_voice_memo_could_not_be__a8dc": {
+    "message": "โหลดบันทึกเสียงไม่ได้"
+  },
+  "f_voice_memo_3a75": {
+    "message": "บันทึกเสียง"
+  },
+  "f_voice_memo_deleted_04b8": {
+    "message": "ลบบันทึกเสียงแล้ว"
+  },
+  "f_voice_memos_play_here_once_a_2203": {
+    "message": "บันทึกเสียงจะเล่นที่นี่เมื่อตั้งค่าการซิงค์คลังแล้ว"
   }
 }

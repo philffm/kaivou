@@ -16,12 +16,12 @@ final class Dictation {
     @ObservationIgnored private var session = 0
 
     /// The recognizer for the reader's language, if it works offline on this device.
-    static func recognizer(_ locale: Locale = .current) -> SFSpeechRecognizer? {
+    nonisolated static func recognizer(_ locale: Locale = .current) -> SFSpeechRecognizer? {
         guard let r = SFSpeechRecognizer(locale: locale), r.supportsOnDeviceRecognition else { return nil }
         return r
     }
 
-    static var isSupported: Bool { recognizer() != nil }
+    nonisolated static var isSupported: Bool { recognizer() != nil }
 
     /// What the field holds while speaking: what was written before, then what is said, with one space between.
     nonisolated static func join(_ base: String, _ spoken: String) -> String {

@@ -5,6 +5,7 @@
 import { createStampStore } from '../../../plugin/src/modules/syncStampStore.js';
 import { createSyncService, cleanPlace, cleanConnection } from '../../../plugin/src/modules/syncService.js';
 import { createBookCloud } from '../../../plugin/src/modules/bookCloud.js';
+import { createMemoCloud } from '../../../plugin/src/modules/memoCloud.js';
 import { BOOK_HOST } from '../../../plugin/src/modules/pageKey.js';
 import { makeStore } from '../../../plugin/src/modules/syncStores.js';
 import { createCloudStore, CLOUD_CONNECTION } from '../../../plugin/src/modules/syncCloud.js';
@@ -258,7 +259,32 @@ function createSync({ storage, log = () => {}, writeBack = false, engine = {}, f
         return place ? library.waiting() : { articles: 0, summaries: 0 };
     }
 
-    return { service, writing, stampStore, highlights: createHighlightStore({ storage }), join, joinFolder, joinCloud, createCloudLibrary, cloudLibrary, deleteCloud, suggestWords: () => suggest(), run, stop, state, leave, look, setWriteBack, waiting, library, books };
+    // the sounds of voice memos lie beside the records (plugin/formats/memo-v1.md); Swift keeps the files and reads them out
+    const memoCloud = createMemoCloud({ open: () => service.openLibrary() });
+    const memos = {
+        /** Puts a memo recorded here up. → { uploaded, reason? }; reason 'wait' keeps it queued (no library, or only read). */
+        async upload({ id }) {
+            if (!(await library.hasNote(id))) return { uploaded: false, reason: 'gone' };
+            if (!(await service.openLibrary()) || !(await writes())) return { uploaded: false, reason: 'wait' };
+            const bytes = __host.memoRead(id);
+            if (!bytes) return { uploaded: false, reason: 'missing' };
+            return memoCloud.put(id, bytes);
+        },
+        /** Takes a memo's sound down into a file of its own. → { size }; error kind 'notYet' when it is not up yet. */
+        async fetch({ id }) {
+            const bytes = await memoCloud.fetch(id);
+            if (!__host.memoWrite(id, bytes)) throw new Error('The voice memo could not be stored on this device.');
+            return { size: bytes.length };
+        },
+        /** The sound of a memo deleted here leaves the library too, where this device writes to it. */
+        async remove({ id }) {
+            if (!(await service.openLibrary()) || !(await writes())) return { removed: false };
+            await memoCloud.remove(id);
+            return { removed: true };
+        },
+    };
+
+    return { service, writing, stampStore, highlights: createHighlightStore({ storage }), join, joinFolder, joinCloud, createCloudLibrary, cloudLibrary, deleteCloud, suggestWords: () => suggest(), run, stop, state, leave, look, setWriteBack, waiting, library, books, memos };
 }
 
 /** The extension's storage under names of its own, which none of its modules reads. */
@@ -874,6 +900,12 @@ function createLibrary({ storage, stampStore, writes = async () => false }) {
         return (await areaOfNote(id)).notes.update(id, { text: parts.text || text, tags: parts.tags });
     }
     async function removeNote({ id }) { return (await areaOfNote(id)).notes.remove(id); }
+    /** A voice memo: a note with `audio`; its text is the placeholder or what the phone recognised. → the record */
+    async function memo({ text, dur, size }) {
+        await shared.prepare();
+        return shared.notes.add({ text, audio: { dur, size } });
+    }
+    async function hasNote(id) { return !!(await (await areaOfNote(id)).notes.get(id)); }
     /** The comment on a highlight; empty words remove it. It is kept where its highlight is. */
     async function comment({ highlightId, text, url = '' }) {
         const parts = splitTags(text);
@@ -897,7 +929,7 @@ function createLibrary({ storage, stampStore, writes = async () => false }) {
             const here = connected && area === own;
             for (const r of await area.noteRecords()) {
                 if (r.kind !== 'note') continue;
-                out.push({ kind: 'note', id: r.id, text: r.text, tags: r.tags || [], when: r.created, url: r.url || '', quote: r.quote || '', here, ...from(r.url), ...(isBookPage(r.url) && r.title ? { title: r.title, book: true } : {}) });
+                out.push({ kind: 'note', id: r.id, text: r.text || '', tags: r.tags || [], when: r.created, url: r.url || '', quote: r.quote || '', here, ...(r.audio ? { audio: r.audio } : {}), ...from(r.url), ...(isBookPage(r.url) && r.title ? { title: r.title, book: true } : {}) });
             }
             for (const h of await area.highlights.all()) {
                 if (!h.id || !h.text) continue;
@@ -1029,7 +1061,7 @@ function createLibrary({ storage, stampStore, writes = async () => false }) {
         }));
     }
 
-    return { bookMarks, bookMark, marks, take, change, mark, hide, enter, settle, tidy, note, editNote, removeNote, comment, stream, askPrompt, answer, quick, setSuggestions, setQuestion, disown, waiting, promote };
+    return { bookMarks, bookMark, marks, take, change, mark, hide, enter, settle, tidy, note, editNote, removeNote, memo, hasNote, comment, stream, askPrompt, answer, quick, setSuggestions, setQuestion, disown, waiting, promote };
 }
 
 export const API = {

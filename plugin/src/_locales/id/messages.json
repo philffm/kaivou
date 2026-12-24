@@ -8914,5 +8914,23 @@
   },
   "f_where_you_meet_again_what_yo_0bf5": {
     "message": "Tempat Anda bertemu lagi dengan yang Anda baca."
+  },
+  "f_not_uploaded_yet_the_phone_t_1a25": {
+    "message": "Belum diunggah: ponsel yang merekamnya akan mengirimnya saat sinkronisasi berikutnya."
+  },
+  "f_play_voice_memo_5071": {
+    "message": "Putar memo suara"
+  },
+  "f_the_voice_memo_could_not_be__a8dc": {
+    "message": "Memo suara tidak dapat dimuat."
+  },
+  "f_voice_memo_3a75": {
+    "message": "Memo suara"
+  },
+  "f_voice_memo_deleted_04b8": {
+    "message": "Memo suara dihapus"
+  },
+  "f_voice_memos_play_here_once_a_2203": {
+    "message": "Memo suara bisa diputar di sini setelah sinkronisasi pustaka disiapkan."
   }
 }

@@ -8614,5 +8614,23 @@
   },
   "f_where_you_meet_again_what_yo_0bf5": {
     "message": "읽은 것을 다시 만나는 곳."
+  },
+  "f_not_uploaded_yet_the_phone_t_1a25": {
+    "message": "아직 업로드되지 않음: 녹음한 휴대폰이 다음 동기화 때 보냅니다."
+  },
+  "f_play_voice_memo_5071": {
+    "message": "음성 메모 재생"
+  },
+  "f_the_voice_memo_could_not_be__a8dc": {
+    "message": "음성 메모를 불러올 수 없습니다."
+  },
+  "f_voice_memo_3a75": {
+    "message": "음성 메모"
+  },
+  "f_voice_memo_deleted_04b8": {
+    "message": "음성 메모를 삭제했습니다"
+  },
+  "f_voice_memos_play_here_once_a_2203": {
+    "message": "라이브러리 동기화를 설정하면 여기서 음성 메모를 재생할 수 있습니다."
   }
 }

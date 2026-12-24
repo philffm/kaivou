@@ -11,6 +11,8 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <!-- speaking a note (Dictation.kt): recognised on the phone only -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- a locked voice memo goes on recording in the background (MemoRecorder.kt) -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
     <!-- Setting an alarm-clock alarm needs one of these. USE_EXACT_ALARM (Android 13+) is granted automatically to alarm-clock apps;
          Android 12 uses SCHEDULE_EXACT_ALARM, which the user can switch off in system settings. -->
     <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
@@ -109,6 +111,7 @@
         </receiver>
         <service android:name=".PodcastService" android:exported="false" android:foregroundServiceType="mediaPlayback" />
         <service android:name=".AlarmService" android:exported="false" android:foregroundServiceType="mediaPlayback" />
+        <service android:name=".MemoService" android:exported="false" android:foregroundServiceType="microphone" />
         <activity
             android:name=".RingActivity"
             android:exported="false"

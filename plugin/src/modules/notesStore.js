@@ -2,7 +2,8 @@
 // Your own notes, and the comments on highlights. Runs in extension pages and the worker only (they share one Web Lock);
 // content scripts send a message instead of writing here.
 //
-//   notes:rec:<id>   { id, kind: 'note' | 'comment', text, tags[], url?, title?, quote?, highlightId?, created, updated }
+//   notes:rec:<id>   { id, kind: 'note' | 'comment', text, tags[], url?, title?, quote?, highlightId?, audio?, created, updated }
+//   audio: { mime, dur, size } on a voice memo, whose sound lies beside the records (plugin/formats/memo-v1.md)
 //   notes:index      [{ id, kind, created, updated, hl? }]   lean list, so nothing reads every record to list them
 //
 // A comment belongs to a highlight by its id and is its own record (id `c_<highlightId>`): the highlight array is rewritten
@@ -10,6 +11,7 @@
 import { SK, noteRecKey } from './storageKeys.js';
 import { withLock } from './articleLock.js';
 import { markDeleted } from './syncStampClient.js';
+import { cleanAudio } from './memoCloud.js';
 
 export const MAX_TEXT = 200000, MAX_TAGS = 12;   // drafts written on a reader are long; the reader's limit is the same (drafts.lua)
 const clip = (v, n) => String(v == null ? '' : v).trim().slice(0, n);
@@ -40,10 +42,10 @@ export function createNotesStore({ storage = chrome.storage.local, now = () => n
 
     return {
         /** A free note. `url`/`quote` link it to an article and a passage. → the record, or null for empty text. */
-        add: ({ text, tags, url, title, quote } = {}) => run(async () => {
+        add: ({ text, tags, url, title, quote, audio } = {}) => run(async () => {
             const t = clip(text, MAX_TEXT); if (!t) return null;
-            const at = now();
-            return save({ id: newId(), kind: 'note', text: t, tags: cleanTags(tags), ...(url ? { url: clip(url, 2048) } : {}), ...(title ? { title: clip(title, 300) } : {}), ...(quote ? { quote: clip(quote, 2000) } : {}), created: at, updated: at });
+            const at = now(), sound = cleanAudio(audio);
+            return save({ id: newId(), kind: 'note', text: t, tags: cleanTags(tags), ...(sound ? { audio: sound } : {}), ...(url ? { url: clip(url, 2048) } : {}), ...(title ? { title: clip(title, 300) } : {}), ...(quote ? { quote: clip(quote, 2000) } : {}), created: at, updated: at });
         }),
 
         /** Edits text, tags or the article link of a note or comment. */

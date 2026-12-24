@@ -8914,5 +8914,23 @@
   },
   "f_where_you_meet_again_what_yo_0bf5": {
     "message": "Tu znów spotykasz to, co czytasz."
+  },
+  "f_not_uploaded_yet_the_phone_t_1a25": {
+    "message": "Jeszcze nie przesłano: telefon, który ją nagrał, wyśle ją przy następnej synchronizacji."
+  },
+  "f_play_voice_memo_5071": {
+    "message": "Odtwórz notatkę głosową"
+  },
+  "f_the_voice_memo_could_not_be__a8dc": {
+    "message": "Nie udało się wczytać notatki głosowej."
+  },
+  "f_voice_memo_3a75": {
+    "message": "Notatka głosowa"
+  },
+  "f_voice_memo_deleted_04b8": {
+    "message": "Usunięto notatkę głosową"
+  },
+  "f_voice_memos_play_here_once_a_2203": {
+    "message": "Notatki głosowe można tu odtwarzać po skonfigurowaniu synchronizacji biblioteki."
   }
 }

@@ -70,7 +70,8 @@ struct LibrarySync {
         storage = try SyncStorage(url: folder.appending(path: "library.sqlite"))
         place = PlaceFolder(bookmark: folder.appending(path: "place.bookmark"))
         host = try SyncHost(storage: try GuardedStorage(storage, vault: vault), writeBack: writeBack, folder: place, network: network,
-                            session: session, cloudAPI: cloudAPI, books: folder.appending(path: "books", directoryHint: .isDirectory))
+                            session: session, cloudAPI: cloudAPI, books: folder.appending(path: "books", directoryHint: .isDirectory),
+                            memos: folder.appending(path: "memos", directoryHint: .isDirectory))
     }
 
     /// The EPUBs taken down so far.
@@ -171,6 +172,24 @@ struct LibrarySync {
     func leave() async throws {
         _ = try await host.run("return sync.leave();")
         try? FileManager.default.removeItem(at: booksFolder)
+    }
+
+    // MARK: - Voice memos
+
+    struct MemoPut: Decodable { let uploaded: Bool; let reason: String? }
+
+    /// Puts the sound of a memo recorded here up; see `MemoPut.reason` for why not.
+    func uploadMemo(_ id: String) async throws -> MemoPut {
+        try JSONDecoder().decode(MemoPut.self, from: try await host.run("return sync.memos.upload(input);", input: ["id": id]))
+    }
+
+    /// Takes a memo's sound down into `MemoFiles.folder`.
+    func fetchMemo(_ id: String) async throws {
+        _ = try await host.run("return sync.memos.fetch(input);", input: ["id": id])
+    }
+
+    func removeMemo(_ id: String) async throws {
+        _ = try await host.run("return sync.memos.remove(input);", input: ["id": id])
     }
 
     // MARK: - Books

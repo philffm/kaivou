@@ -9087,5 +9087,23 @@
   },
   "f_where_you_meet_again_what_yo_0bf5": {
     "message": "Where you meet again what you read."
+  },
+  "f_not_uploaded_yet_the_phone_t_1a25": {
+    "message": "Not uploaded yet: the phone that recorded it sends it with its next sync."
+  },
+  "f_play_voice_memo_5071": {
+    "message": "Play voice memo"
+  },
+  "f_the_voice_memo_could_not_be__a8dc": {
+    "message": "The voice memo could not be loaded."
+  },
+  "f_voice_memo_3a75": {
+    "message": "Voice memo"
+  },
+  "f_voice_memo_deleted_04b8": {
+    "message": "Voice memo deleted"
+  },
+  "f_voice_memos_play_here_once_a_2203": {
+    "message": "Voice memos play here once a library sync is set up."
   }
 }

@@ -192,6 +192,68 @@ final class Library {
                         url: Self.address(of: article), article: id, title: article.title)
     }
 
+    // MARK: - Voice memos
+
+    /// A recording becomes a note with its sound; the sound waits on this device until it can be put up.
+    func addMemo(_ recording: URL, seconds: Double) {
+        guard let store else { try? FileManager.default.removeItem(at: recording); return }
+        let size = (try? recording.resourceValues(forKeys: [.fileSizeKey]).fileSize) ?? 0
+        let placeholder = MemoFiles.placeholder(seconds)
+        changes += 1
+        Task { @MainActor [weak self] in
+            do {
+                let id = try await store.memo(text: placeholder, seconds: (seconds * 10).rounded() / 10, size: size)
+                try MemoFiles.keep(recording, as: id)
+                MemoFiles.pending.insert(id)
+                self?.reloadNotes()
+                await self?.transcribe(id, placeholder: placeholder)
+                await self?.uploadMemos()
+            } catch {
+                Self.logger.error("memo: \(String(describing: error), privacy: .public)")
+            }
+        }
+    }
+
+    /// Where the phone recognises speech on the device itself, what was said becomes the memo's text (only while it is
+    /// still the placeholder: words written in the meantime stay).
+    private func transcribe(_ id: String, placeholder: String) async {
+        guard let store, let file = MemoFiles.url(id: id), let text = await MemoTranscriber.text(of: file), !text.isEmpty else { return }
+        guard let now = try? await store.stream().first(where: { $0.id == id }), now.text == placeholder else { return }
+        changed { try await $0.editNote(id, text: text) }
+        reloadNotes()
+    }
+
+    /// Puts up the memos recorded here, after every sync; drops the sounds of memos deleted elsewhere.
+    func uploadMemos() async {
+        guard let store else { return }
+        for id in MemoFiles.pending {
+            guard let put = try? await store.sync.uploadMemo(id) else { continue }
+            switch put.reason {
+            case nil: MemoFiles.pending.remove(id)
+            case "gone": MemoFiles.remove(id)
+            case "missing", "tooBig": MemoFiles.pending.remove(id)   // too big: it stays on this device only
+            default: break   // "wait": no library to write to yet
+            }
+        }
+        // a sound kept here whose note is gone (deleted on another device) goes too
+        guard let notes = try? await store.stream() else { return }
+        let ids = Set(notes.filter { $0.audio != nil }.map(\.id)), waiting = MemoFiles.pending
+        let files = (try? FileManager.default.contentsOfDirectory(atPath: MemoFiles.folder.path)) ?? []
+        for name in files where name.hasPrefix("n_") && name.hasSuffix(".m4a") {
+            let id = String(name.dropLast(4))
+            if !ids.contains(id), !waiting.contains(id) { MemoFiles.remove(id) }
+        }
+    }
+
+    /// The memo's sound on this device, taken down from the library first where needed.
+    func memoFile(_ id: String) async throws -> URL {
+        guard let file = MemoFiles.url(id: id) else { throw CocoaError(.fileNoSuchFile) }
+        if FileManager.default.fileExists(atPath: file.path) { return file }
+        guard let store else { throw CocoaError(.fileNoSuchFile) }
+        try await store.sync.fetchMemo(id)
+        return file
+    }
+
     /// A suggestion of the AI becomes the reader's own.
     func keep(_ item: NoteItem) { resolve(item, keep: true) }
 
@@ -200,7 +262,16 @@ final class Library {
         if item.kind == .note {
             if store == nil { sampleNotes.removeAll { $0.id == item.id }; return }
             stored.removeAll { $0.id == item.id }
-            changed { try await $0.removeNote(item.id) }
+            if item.audio != nil {
+                let id = item.id
+                MemoFiles.remove(id)
+                changed { store in
+                    try await store.removeNote(id)
+                    try? await store.sync.removeMemo(id)
+                }
+            } else {
+                changed { try await $0.removeNote(item.id) }
+            }
             reloadNotes()
         } else if item.isHighlight {
             resolve(item, keep: false)

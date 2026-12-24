@@ -1,33 +1,33 @@
 # Feeds UI translations — coverage & length report
 
-Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; longer → 1.3× (CJK/emoji count 2 columns).
+Strings: 2417. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; longer → 1.3× (CJK/emoji count 2 columns).
 
 | locale | translated | missing | placeholder errors | too long |
 |---|---|---|---|---|
-| ar | 2411 | 0 | 0 | 67 |
-| da | 2411 | 0 | 0 | 72 |
-| de | 2411 | 0 | 0 | 325 |
-| es | 2411 | 0 | 0 | 282 |
-| fi | 2411 | 0 | 0 | 243 |
-| fr | 2411 | 0 | 0 | 361 |
-| hi | 2411 | 0 | 0 | 127 |
-| id | 2411 | 0 | 0 | 116 |
-| it | 2411 | 0 | 0 | 267 |
-| ja | 2411 | 0 | 0 | 140 |
-| ko | 2411 | 0 | 0 | 42 |
-| nl | 2411 | 0 | 0 | 179 |
-| no | 2411 | 0 | 0 | 75 |
-| pl | 2411 | 0 | 0 | 175 |
-| pt_BR | 2411 | 0 | 0 | 230 |
-| pt_PT | 2411 | 0 | 0 | 265 |
-| ru | 2411 | 0 | 0 | 188 |
-| sv | 2411 | 0 | 0 | 119 |
-| th | 2411 | 0 | 0 | 45 |
-| tr | 2411 | 0 | 0 | 175 |
-| uk | 2411 | 0 | 0 | 138 |
-| zh_CN | 2411 | 0 | 0 | 2 |
-| zh_HK | 2411 | 0 | 0 | 2 |
-| zh_TW | 2411 | 0 | 0 | 2 |
+| ar | 2417 | 0 | 0 | 67 |
+| da | 2417 | 0 | 0 | 73 |
+| de | 2417 | 0 | 0 | 326 |
+| es | 2417 | 0 | 0 | 284 |
+| fi | 2417 | 0 | 0 | 244 |
+| fr | 2417 | 0 | 0 | 362 |
+| hi | 2417 | 0 | 0 | 127 |
+| id | 2417 | 0 | 0 | 117 |
+| it | 2417 | 0 | 0 | 269 |
+| ja | 2417 | 0 | 0 | 140 |
+| ko | 2417 | 0 | 0 | 42 |
+| nl | 2417 | 0 | 0 | 180 |
+| no | 2417 | 0 | 0 | 76 |
+| pl | 2417 | 0 | 0 | 177 |
+| pt_BR | 2417 | 0 | 0 | 232 |
+| pt_PT | 2417 | 0 | 0 | 267 |
+| ru | 2417 | 0 | 0 | 191 |
+| sv | 2417 | 0 | 0 | 120 |
+| th | 2417 | 0 | 0 | 45 |
+| tr | 2417 | 0 | 0 | 175 |
+| uk | 2417 | 0 | 0 | 141 |
+| zh_CN | 2417 | 0 | 0 | 2 |
+| zh_HK | 2417 | 0 | 0 | 2 |
+| zh_TW | 2417 | 0 | 0 | 2 |
 
 ## Over-long translations (check these in the UI)
 
@@ -166,6 +166,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | Drag to reorder, or use the arrow keys | Træk for at ændre rækkefølgen, eller brug piletasterne | 54 vs 38 | 1.42× |
 | Switch on feed sync | Slå feed-synkronisering til | 27 vs 19 | 1.42× |
 | Resize the window | Skift vinduets størrelse | 24 vs 17 | 1.41× |
+| Voice memos play here once a library sync is set up. | Talememoer kan afspilles her, når en biblioteksynkronisering er sat op. | 71 vs 52 | 1.37× |
 | Paste it in Firefox Settings › Home › Homepage and new windows › Custom URLs. | Indsæt den i Firefox Indstillinger › Startside › Startside og nye vinduer › Brugerdefinerede webadresser. | 105 vs 77 | 1.36× |
 | Tip: press {key} on any page to summarize it. | Tip: tryk på {key} på en vilkårlig side for at resumere den. | 57 vs 42 | 1.36× |
 | Pick a way to run your summaries. Change it any time in settings. | Vælg, hvordan dine resuméer skal køre. Du kan ændre det når som helst i indstillingerne. | 88 vs 65 | 1.35× |
@@ -399,6 +400,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | No tags found. Add tags to your summaries! | Keine Tags gefunden. Füge deinen Zusammenfassungen Tags hinzu! | 62 vs 42 | 1.48× |
 | Set your Kindle email in Settings first. | Hinterlege zuerst deine Kindle-E-Mail in den Einstellungen. | 59 vs 40 | 1.48× |
 | Used whenever you summarize a page or article. | Wird verwendet, wenn du eine Seite oder einen Artikel zusammenfasst. | 68 vs 46 | 1.48× |
+| Voice memos play here once a library sync is set up. | Sprachmemos spielen hier, sobald du einen Bibliotheks-Sync eingerichtet hast. | 77 vs 52 | 1.48× |
 | AI request failed | KI-Anfrage fehlgeschlagen | 25 vs 17 | 1.47× |
 | Not published yet | Noch nicht veröffentlicht | 25 vs 17 | 1.47× |
 | Open in sidebar | In Seitenleiste öffnen | 22 vs 15 | 1.47× |
@@ -621,6 +623,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | Open in sidebar | Abrir en la barra lateral | 25 vs 15 | 1.67× |
 | Pair a phone | Vincular un teléfono | 20 vs 12 | 1.67× |
 | Save options | Opciones de guardado | 20 vs 12 | 1.67× |
+| Voice memos play here once a library sync is set up. | Las notas de voz se reproducen aquí cuando configures una sincronización de biblioteca. | 87 vs 52 | 1.67× |
 | Worksheet | Hoja de trabajo | 15 vs 9 | 1.67× |
 | {old} is now {new} | {old} ahora se llama {new} | 20 vs 12 | 1.67× |
 | Showing top tags (archive is large) | Mostrando las etiquetas principales (el archivo es grande) | 58 vs 35 | 1.66× |
@@ -728,6 +731,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | Model Identifiers | Identificadores de modelo | 25 vs 17 | 1.47× |
 | Nothing old enough. | Nada es lo bastante antiguo. | 28 vs 19 | 1.47× |
 | Open Command Prompt | Abrir el símbolo del sistema | 28 vs 19 | 1.47× |
+| Play voice memo | Reproducir nota de voz | 22 vs 15 | 1.47× |
 | Queue a question… | Pon una pregunta en cola… | 25 vs 17 | 1.47× |
 | Remind me later | Recordármelo más tarde | 22 vs 15 | 1.47× |
 | Storage & cleanup | Almacenamiento y limpieza | 25 vs 17 | 1.47× |
@@ -953,6 +957,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | No devices added yet. | Laitteita ei ole vielä lisätty. | 31 vs 21 | 1.48× |
 | Open source by Phil Wornath | Avointa lähdekoodia, tekijä Phil Wornath | 40 vs 27 | 1.48× |
 | Previous day with items | Edellinen päivä, jolla on kohteita | 34 vs 23 | 1.48× |
+| Voice memos play here once a library sync is set up. | Äänimuistiot toistuvat täällä, kun kirjaston synkronointi on otettu käyttöön. | 77 vs 52 | 1.48× |
 | AI request failed | Tekoälypyyntö epäonnistui | 25 vs 17 | 1.47× |
 | Delete history? | Poistetaanko historia? | 22 vs 15 | 1.47× |
 | Feed sync is on. Scan the new code in the phone app once. | Syötteiden synkronointi on käytössä. Skannaa uusi koodi puhelinsovelluksessa kerran. | 84 vs 57 | 1.47× |
@@ -1153,6 +1158,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | Sign in to use it. | Connectez-vous pour l’utiliser. | 31 vs 18 | 1.72× |
 | {n} place needs you | {n} emplacement a besoin de vous | 31 vs 18 | 1.72× |
 | Prefer EU servers | Préférer les serveurs de l’UE | 29 vs 17 | 1.71× |
+| Voice memos play here once a library sync is set up. | Les mémos vocaux se lisent ici dès qu’une synchronisation de bibliothèque est configurée. | 89 vs 52 | 1.71× |
 | Why it matters | Pourquoi c’est important | 24 vs 14 | 1.71× |
 | Opened too | Aussi les ouverts | 17 vs 10 | 1.7× |
 | Read aloud | Lire à voix haute | 17 vs 10 | 1.7× |
@@ -1642,6 +1648,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | Found device at {ip} — click Add to save it ✓ | Perangkat ditemukan di {ip} — klik Tambah untuk menyimpannya ✓ | 60 vs 43 | 1.4× |
 | A task sheet to check each source by hand | Lembar tugas untuk memeriksa setiap sumber secara manual | 56 vs 41 | 1.37× |
 | Do any of my saved articles on a topic disagree? Show both sides with sources. | Apakah artikel tersimpanku tentang suatu topik saling bertentangan? Tunjukkan kedua sisi beserta sumbernya. | 107 vs 78 | 1.37× |
+| Voice memos play here once a library sync is set up. | Memo suara bisa diputar di sini setelah sinkronisasi pustaka disiapkan. | 71 vs 52 | 1.37× |
 | French for “you”: it is your own knowledge. | Bahasa Prancis untuk “Anda”: ini pengetahuan Anda sendiri. | 58 vs 43 | 1.35× |
 | More cloud models, no daily cap, Kindle delivery. Keeps AISH independent. | Lebih banyak model cloud, tanpa batas harian, pengiriman ke Kindle. Menjaga AISH tetap independen. | 98 vs 73 | 1.34× |
 | Nothing large, unopened or duplicated to remove. | Tidak ada yang besar, belum dibuka, atau duplikat untuk dihapus. | 64 vs 48 | 1.33× |
@@ -1746,6 +1753,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | Add your phone | Aggiungi il tuo telefono | 24 vs 14 | 1.71× |
 | Feed refresh interval | Intervallo di aggiornamento dei feed | 36 vs 21 | 1.71× |
 | Full article text | Testo completo degli articoli | 29 vs 17 | 1.71× |
+| Voice memos play here once a library sync is set up. | I memo vocali si ascoltano qui dopo aver configurato una sincronizzazione della libreria. | 89 vs 52 | 1.71× |
 | last opened {d} | aperto l’ultima volta {d} | 24 vs 14 | 1.71× |
 | Feed sync is on. Scan the new code in the phone app once. | La sincronizzazione dei feed è attiva. Scansiona il nuovo codice una volta nell'app del telefono. | 97 vs 57 | 1.7× |
 | Mood index | Indice dell’umore | 17 vs 10 | 1.7× |
@@ -1926,6 +1934,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | Server rejects the key — check it in Settings | Il server rifiuta la chiave: controllala nelle Impostazioni | 59 vs 45 | 1.31× |
 | The synced feed list could not be read. Unpair and pair again. | Impossibile leggere l'elenco dei feed sincronizzato. Scollega e associa di nuovo. | 81 vs 62 | 1.31× |
 | e.g. Prefer European news and keep it upbeat. | es. Preferisci notizie europee e mantieni un tono positivo. | 59 vs 45 | 1.31× |
+| Not uploaded yet: the phone that recorded it sends it with its next sync. | Non ancora caricato: il telefono che l’ha registrato lo invierà alla prossima sincronizzazione. | 95 vs 73 | 1.3× |
 
 ### ja
 | English | Translation | width | ratio |
@@ -2228,6 +2237,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | Mark {n} summaries as… | {n} samenvattingen markeren als… | 31 vs 21 | 1.48× |
 | Remove images from saved articles | Afbeeldingen uit opgeslagen artikelen verwijderen | 49 vs 33 | 1.48× |
 | Summary length in words | Lengte van samenvatting in woorden | 34 vs 23 | 1.48× |
+| Voice memos play here once a library sync is set up. | Spraakmemo’s spelen hier af zodra een bibliotheeksynchronisatie is ingesteld. | 77 vs 52 | 1.48× |
 | {n} steps, then merged | {n} stappen, daarna samengevoegd | 31 vs 21 | 1.48× |
 | Add Kindle device | Kindle-apparaat toevoegen | 25 vs 17 | 1.47× |
 | Last used vault | Laatst gebruikte vault | 22 vs 15 | 1.47× |
@@ -2366,6 +2376,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | Add your question | Legg til spørsmålet ditt | 24 vs 17 | 1.41× |
 | Updates & storage | Oppdateringer og lagring | 24 vs 17 | 1.41× |
 | No tags found. Add tags to your summaries! | Ingen tagger funnet. Legg til tagger på sammendragene dine! | 59 vs 42 | 1.4× |
+| Voice memos play here once a library sync is set up. | Talememoer kan spilles av her når en biblioteksynkronisering er satt opp. | 73 vs 52 | 1.4× |
 | e.g. Prefer European news and keep it upbeat. | f.eks. Foretrekk europeiske nyheter og hold tonen oppløftende. | 62 vs 45 | 1.38× |
 | Send to phone is on: use ⋯ → Send to phone on any article to read it on the go. | Send til telefon er på: bruk ⋯ → Send til telefon på en hvilken som helst artikkel for å lese den på farten. | 108 vs 79 | 1.37× |
 | Paste it in Firefox Settings › Home › Homepage and new windows › Custom URLs. | Lim den inn i Firefox Innstillinger › Startside › Startside og nye vinduer › Egendefinerte nettadresser. | 104 vs 77 | 1.35× |
@@ -2480,6 +2491,8 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | New summary | Nowe podsumowanie | 17 vs 11 | 1.55× |
 | No reminder | Bez przypomnienia | 17 vs 11 | 1.55× |
 | Phone inbox | Skrzynka telefonu | 17 vs 11 | 1.55× |
+| Voice memos play here once a library sync is set up. | Notatki głosowe można tu odtwarzać po skonfigurowaniu synchronizacji biblioteki. | 80 vs 52 | 1.54× |
+| Play voice memo | Odtwórz notatkę głosową | 23 vs 15 | 1.53× |
 | Security policy | Polityka bezpieczeństwa | 23 vs 15 | 1.53× |
 | Updating feeds… | Aktualizowanie kanałów… | 23 vs 15 | 1.53× |
 | Click again to unpair | Kliknij ponownie, aby rozparować | 32 vs 21 | 1.52× |
@@ -2660,6 +2673,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | No Kindle email set. | Nenhum e-mail do Kindle definido. | 33 vs 20 | 1.65× |
 | Unpair and delete inbox | Desparear e excluir a caixa de entrada | 38 vs 23 | 1.65× |
 | Updates & storage | Atualizações e armazenamento | 28 vs 17 | 1.65× |
+| Voice memos play here once a library sync is set up. | Os memos de voz tocam aqui depois que uma sincronização da biblioteca for configurada. | 86 vs 52 | 1.65× |
 | Privacy policy | Política de privacidade | 23 vs 14 | 1.64× |
 | Unsubscribe | Cancelar inscrição | 18 vs 11 | 1.64× |
 | waiting {s}s | aguardando há {s} s | 18 vs 11 | 1.64× |
@@ -2727,6 +2741,7 @@ Strings: 2411. Length budget: ≤14 cols → max(1.5×, +5); ≤40 → 1.4×; lo
 | Model is writing… | O modelo está escrevendo… | 25 vs 17 | 1.47× |
 | No sources match. | Nenhuma fonte encontrada. | 25 vs 17 | 1.47× |
 | Open in sidebar | Abrir na barra lateral | 22 vs 15 | 1.47× |
+| Play voice memo | Reproduzir memo de voz | 22 vs 15 | 1.47× |
 | Prefer EU servers | Preferir servidores na UE | 25 vs 17 | 1.47× |
 | Queue a question… | Colocar pergunta na fila… | 25 vs 17 | 1.47× |
 | Used up — local models still work. | Esgotada: os modelos locais continuam funcionando. | 50 vs 34 | 1.47× |
@@ -2984,6 +2999,7 @@ Enviar este artigo para o Kindle? | 226 vs 171 | 1.32× |
 | Can't reach byPhil Cloud right now. | Não é possível contactar o byPhil Cloud neste momento. | 54 vs 35 | 1.54× |
 | Not enough rated items yet | Ainda não há itens avaliados suficientes | 40 vs 26 | 1.54× |
 | Showing top tags (archive is large) | A mostrar as etiquetas principais (o arquivo é grande) | 54 vs 35 | 1.54× |
+| Voice memos play here once a library sync is set up. | Os memos de voz tocam aqui depois de configurar uma sincronização da biblioteca. | 80 vs 52 | 1.54× |
 | ☁️ Word Cloud | ☁️ Nuvem de palavras | 20 vs 13 | 1.54× |
 | Delete all data | Eliminar todos os dados | 23 vs 15 | 1.53× |
 | Full article text | Texto integral dos artigos | 26 vs 17 | 1.53× |
@@ -3016,6 +3032,7 @@ Enviar este artigo para o Kindle? | 226 vs 171 | 1.32× |
 | Nothing old enough. | Nada suficientemente antigo. | 28 vs 19 | 1.47× |
 | Once, as a file | Uma vez, como ficheiro | 22 vs 15 | 1.47× |
 | Open in sidebar | Abrir na barra lateral | 22 vs 15 | 1.47× |
+| Play voice memo | Reproduzir memo de voz | 22 vs 15 | 1.47× |
 | Prefer EU servers | Preferir servidores na UE | 25 vs 17 | 1.47× |
 | Queue a question… | Colocar pergunta em fila… | 25 vs 17 | 1.47× |
 | Saved as a file | Guardada como ficheiro | 22 vs 15 | 1.47× |
@@ -3138,6 +3155,7 @@ Enviar este artigo para o Kindle? | 226 vs 171 | 1.32× |
 | Next week | На следующей неделе | 19 vs 9 | 2.11× |
 | Save image | Сохранить изображение | 21 vs 10 | 2.1× |
 | Sort: Unread | Сортировка: непрочитанные | 25 vs 12 | 2.08× |
+| Play voice memo | Воспроизвести голосовую заметку | 31 vs 15 | 2.07× |
 | Balanced | Сбалансированный | 16 vs 8 | 2× |
 | Close app | Закрыть приложение | 18 vs 9 | 2× |
 | Copy references | Копировать ссылки на источники | 30 vs 15 | 2× |
@@ -3187,6 +3205,7 @@ Enviar este artigo para o Kindle? | 226 vs 171 | 1.32× |
 | last opened {d} | последний раз открыто {d} | 24 vs 14 | 1.71× |
 | Mood index | Индекс настроения | 17 vs 10 | 1.7× |
 | Serif font | Шрифт с засечками | 17 vs 10 | 1.7× |
+| Voice memo | Голосовая заметка | 17 vs 10 | 1.7× |
 | Close tab | Закрыть вкладку | 15 vs 9 | 1.67× |
 | Line spacing | Межстрочный интервал | 20 vs 12 | 1.67× |
 | Save options | Параметры сохранения | 20 vs 12 | 1.67× |
@@ -3223,6 +3242,7 @@ Enviar este artigo para o Kindle? | 226 vs 171 | 1.32× |
 | Sign in to use it. | Войдите, чтобы пользоваться. | 28 vs 18 | 1.56× |
 | Type {word} to confirm | Введите {word} для подтверждения | 28 vs 18 | 1.56× |
 | Use Ollama again | Снова использовать Ollama | 25 vs 16 | 1.56× |
+| Voice memos play here once a library sync is set up. | Голосовые заметки воспроизводятся здесь после настройки синхронизации библиотеки. | 81 vs 52 | 1.56× |
 | {n} place needs you | {n} месту нужно ваше внимание | 28 vs 18 | 1.56× |
 | {n} places need you | Мест, требующих внимания: {n} | 28 vs 18 | 1.56× |
 | Copy config | Копировать конфиг | 17 vs 11 | 1.55× |
@@ -3425,6 +3445,7 @@ Enviar este artigo para o Kindle? | 226 vs 171 | 1.32× |
 | Not set up yet — add your Kindle in Settings | Inte konfigurerad än – lägg till din Kindle i Inställningar | 59 vs 44 | 1.34× |
 | Deleting removes the summary and the saved page text. Export a backup first if unsure. | Raderingen tar bort sammanfattningen och den sparade sidtexten. Exportera en säkerhetskopia först om du är osäker. | 114 vs 86 | 1.33× |
 | Save a file or add a place that keeps a copy. | Spara en fil eller lägg till en plats som behåller en kopia. | 60 vs 45 | 1.33× |
+| Voice memos play here once a library sync is set up. | Röstmemon spelas upp här när en bibliotekssynkronisering är inställd. | 69 vs 52 | 1.33× |
 | Style for AI briefings and week & month recaps. | Stil för AI-briefingar samt vecko- och månadssammanfattningar. | 62 vs 47 | 1.32× |
 | {n} older items are not in this recap (limit: {max} per recap). | {n} äldre inlägg ingår inte i sammanfattningen (gräns: {max} per sammanfattning). | 77 vs 59 | 1.31× |
 
@@ -3687,6 +3708,7 @@ Enviar este artigo para o Kindle? | 226 vs 171 | 1.32× |
 | {eta} left | залишилось {eta} | 13 vs 7 | 1.86× |
 | Prefer EU servers | Надавати перевагу серверам у ЄС | 31 vs 17 | 1.82× |
 | Last used vault | Останнє використане сховище | 27 vs 15 | 1.8× |
+| Play voice memo | Відтворити голосову нотатку | 27 vs 15 | 1.8× |
 | Serif font | Шрифт із засічками | 18 vs 10 | 1.8× |
 | Last synced {when} | Остання синхронізація: {when} | 25 vs 14 | 1.79× |
 | Move “{name}” | Перемістити «{name}» | 16 vs 9 | 1.78× |
@@ -3715,6 +3737,7 @@ Enviar este artigo para o Kindle? | 226 vs 171 | 1.32× |
 | Apply ({n}) | Застосувати ({n}) | 16 vs 10 | 1.6× |
 | No answer. | Немає відповіді. | 16 vs 10 | 1.6× |
 | Resize the app panel | Змінити розмір панелі застосунку | 32 vs 20 | 1.6× |
+| Voice memo | Голосова нотатка | 16 vs 10 | 1.6× |
 | e.g. Prefer European news and keep it upbeat. | напр. Віддавай перевагу європейським новинам і тримай оптимістичний тон. | 72 vs 45 | 1.6× |
 | {n} tag lists to name | Списків тегів для іменування: {n} | 32 vs 20 | 1.6× |
 | 🎓 Likely paper | 🎓 Імовірно, дослідження | 24 vs 15 | 1.6× |
@@ -3738,6 +3761,7 @@ Enviar este artigo para o Kindle? | 226 vs 171 | 1.32× |
 | {n} files sent | Надіслано файлів: {n} | 20 vs 13 | 1.54× |
 | Queue a question… | Додайте запитання в чергу… | 26 vs 17 | 1.53× |
 | Remove saved page text? | Видалити збережений текст сторінок? | 35 vs 23 | 1.52× |
+| Voice memos play here once a library sync is set up. | Голосові нотатки відтворюються тут після налаштування синхронізації бібліотеки. | 79 vs 52 | 1.52× |
 | Last run: {t} ago | Останній запуск: {t} тому | 24 vs 16 | 1.5× |
 | No key facts found | Ключових фактів не знайдено | 27 vs 18 | 1.5× |
 | Nothing synced yet | Ще нічого не синхронізовано | 27 vs 18 | 1.5× |

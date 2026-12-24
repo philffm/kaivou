@@ -16,8 +16,20 @@ import { createNotesStore } from './notesStore.js';
 import { pageKeyForUrl, isBookPage, BOOK_HOST } from './pageKey.js';
 import { splitTags } from './noteText.js';
 import { syncTabbar } from './tabbar.js';
+import { createMemoCloud, memoTime } from './memoCloud.js';
 
 const store = createNotesStore();
+// voice memos: the sound is fetched from the library when Play is pressed (plugin/formats/memo-v1.md); nothing is kept
+let memoCloud = null;
+async function memos() {
+    if (!memoCloud) {
+        const [{ createSyncService }, { makeStore }] = await Promise.all([import('./syncService.js'), import('./syncStores.js')]);
+        const svc = createSyncService({ storage: chrome.storage.local, makeStore });
+        memoCloud = createMemoCloud({ open: () => svc.openLibrary() });
+    }
+    return memoCloud;
+}
+const memoUrls = new Map();   // note id → blob: URL, while the page is open
 const WIDE = 720;
 export const FREE = '__free';   // the "no article" group in the By article pane
 const BOOK = 'book:';           // the source id of a book on an e-reader: no article, no page to open
@@ -50,7 +62,7 @@ export function buildStream({ notes, comments, highlights, articles, questions }
     for (const h of highlights || []) { const s = h && !h.dismissed ? fromBook(h.book) : null; if (s) books.set(h.url, s); }
     // a note about a book carries its title, so it stays with the book also when none of its highlights is left
     const ofBook = (n) => (isBookPage(n.url) ? books.get(n.url) || fromBook({ id: n.url.slice(BOOK_HOST.length), title: n.title || n.url }) : null);
-    for (const n of notes || []) out.push({ kind: 'note', id: n.id, text: n.text, tags: n.tags || [], when: n.created, url: n.url || '', quote: n.quote || '', source: ofBook(n) || source(n.url) });
+    for (const n of notes || []) out.push({ kind: 'note', id: n.id, text: n.text, tags: n.tags || [], when: n.created, url: n.url || '', quote: n.quote || '', ...(n.audio ? { audio: n.audio } : {}), source: ofBook(n) || source(n.url) });
     for (const h of highlights || []) {
         if (!h || !h.id || !h.text || h.dismissed) continue;
         const c = comments && comments[h.id];
@@ -94,6 +106,7 @@ const KIND = () => ({ user: { icon: 'pencil', label: T('Highlight') }, ghost: { 
 function kindOf(item) {
     if (item.kind === 'user' && isBook(item)) return { icon: 'book-open', label: T('From the book') };
     if (item.kind === 'note' && isBook(item)) return { icon: 'sticky-note', label: T('Your note on the book') };
+    if (item.kind === 'note' && item.audio) return { icon: 'mic', label: T('Voice memo') };
     return KIND()[item.kind];
 }
 
@@ -106,6 +119,7 @@ function sticky(item, inst, { grouped = false } = {}) {
     card.append(head);
     card.append(el('p', item.kind === 'note' ? 'st-note-text' : item.kind === 'qa' ? 'st-ask' : 'st-q', item.text));
     if (item.kind === 'qa') { const answer = el('div', 'st-answer'); renderAnswer(answer, cleanAnswer(item.answer)); card.append(answer); }
+    if (item.kind === 'note' && item.audio) card.append(memoPlayer(item));
     if (item.kind === 'note' && item.quote) card.append(el('p', 'st-quote', '“' + item.quote + '”'));
     const editing = inst.editing === item.id;
     if (item.comment && !editing) {
@@ -130,7 +144,10 @@ function sticky(item, inst, { grouped = false } = {}) {
             actions.append(button(T('Remove from notes'), 'st-act st-del', () => removeWithUndo(item, T('Removed from notes'), () => leaveNotes(item))));
         } else if (item.kind === 'note') {
             actions.append(button(T('Edit'), 'st-act', () => { inst.editing = item.id; render(inst); }));
-            actions.append(button(T('Delete'), 'st-act st-del', () => removeWithUndo(item, T('Note deleted'), () => store.remove(item.id))));
+            actions.append(button(T('Delete'), 'st-act st-del', () => removeWithUndo(item, item.audio ? T('Voice memo deleted') : T('Note deleted'), async () => {
+                await store.remove(item.id);
+                if (item.audio) { try { await (await memos()).remove(item.id); } catch (_) { /* the sound stays in the library; see memo-v1.md */ } }
+            })));
         } else {
             actions.append(button(item.comment ? T('Edit comment') : T('Comment'), 'st-act', () => { inst.editing = item.id; render(inst); }));
             actions.append(button(T('Remove'), 'st-act st-del', () => removeWithUndo(item, T('Highlight removed'), () => removeHighlight(item))));
@@ -147,6 +164,32 @@ function sticky(item, inst, { grouped = false } = {}) {
  */
 // Delete without asking first: the card disappears at once, the delete runs when the Undo toast runs out.
 const hiddenItems = new Set();
+/** A voice memo: Play fetches the sound from the library, then the browser's own player takes over. */
+function memoPlayer(item) {
+    const box = el('div', 'st-memo');
+    const show = (url) => { const a = document.createElement('audio'); a.className = 'st-memo-audio'; a.controls = true; a.preload = 'auto'; a.src = url; box.replaceChildren(a); return a; };
+    if (memoUrls.has(item.id)) { show(memoUrls.get(item.id)); return box; }
+    const play = button('', 'st-memo-play', async () => {
+        play.disabled = true; note.textContent = T('Loading…');
+        try {
+            const bytes = await (await memos()).fetch(item.id);
+            const url = URL.createObjectURL(new Blob([bytes], { type: item.audio.mime || 'audio/mp4' }));
+            memoUrls.set(item.id, url);
+            show(url).play().catch(() => {});
+        } catch (e) {
+            play.disabled = false;
+            note.textContent = e && e.kind === 'notYet' ? T('Not uploaded yet: the phone that recorded it sends it with its next sync.')
+                : e && e.kind === 'noLibrary' ? T('Voice memos play here once a library sync is set up.')
+                : T('The voice memo could not be loaded.');
+        }
+    });
+    play.append(iconEl('play'), document.createTextNode(' ' + T('Play voice memo')), el('span', 'st-memo-dur', memoTime(item.audio.dur)));
+    play.setAttribute('aria-label', T('Play voice memo') + ', ' + memoTime(item.audio.dur));
+    const note = el('span', 'st-memo-note'); note.setAttribute('role', 'status');
+    box.append(play, note);
+    return box;
+}
+
 function removeWithUndo(item, message, commit) {
     hiddenItems.add(item.id); renderAll();
     undoToast(message, {

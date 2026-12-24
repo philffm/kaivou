@@ -49,6 +49,7 @@ import androidx.core.content.ContextCompat
 import android.Manifest
 import android.content.pm.PackageManager
 import android.os.Build
+import eu.byphil.aishcompanion.sync.MemoAudio
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -117,7 +118,18 @@ fun NotesScreen(model: AppModel, onOpenArticle: (String) -> Unit = {}) {
     val micPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         if (granted) dictate() else android.widget.Toast.makeText(context, "Allow the microphone to speak notes.", android.widget.Toast.LENGTH_LONG).show()
     }
-    DisposableEffect(Unit) { onDispose { dictation?.cancel() } }
+    DisposableEffect(Unit) { onDispose { dictation?.cancel() } }   // only dictation: a locked memo goes on
+    // the question about the microphone ends a hold: asked first, the next hold records
+    val memoPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        if (!granted) android.widget.Toast.makeText(context, "Allow the microphone to record voice memos.", android.widget.Toast.LENGTH_LONG).show()
+    }
+    val memoFiles = remember { MemoFiles(context) }
+    /** The memo's sound on this phone, taken down from the library first where needed; null when it is not up yet. */
+    suspend fun loadMemo(id: String): java.io.File? = withContext(Dispatchers.IO) {
+        memoFiles.file(id)?.takeIf { it.exists() } ?: model.library.open()?.let { (store, keys) ->
+            eu.byphil.aishcompanion.sync.MemoCloud(store, keys).fetch(id)?.let { memoFiles.write(id, it); memoFiles.file(id) }
+        }
+    }
     var editing by remember { mutableStateOf("") }
     var editText by remember { mutableStateOf("") }
     var deleting by remember { mutableStateOf("") }
@@ -193,8 +205,15 @@ fun NotesScreen(model: AppModel, onOpenArticle: (String) -> Unit = {}) {
                     onEdit = { editing = n.id; editText = (listOf(n.text) + n.tags.map { "#$it" }).joinToString(" ") },
                     onSave = { if (model.notes.update(n.id, editText)) { editing = ""; reload(); syncQuietly() } },
                     onCancel = { editing = "" },
-                    onDelete = { if (deleting == n.id) { Haptic.removed(view); model.notes.delete(n.id); deleting = ""; reload(); syncQuietly() } else deleting = n.id },
-                    onKeep = { deleting = "" })
+                    onDelete = { if (deleting == n.id) {
+                        Haptic.removed(view); model.notes.delete(n.id); deleting = ""; reload(); syncQuietly()
+                        if (n.audio != null) {
+                            if (MemoPlayer.playing == n.id) MemoPlayer.stop()
+                            memoFiles.remove(n.id)
+                            scope.launch(Dispatchers.IO) { runCatching { model.library.open()?.let { (store, keys) -> eu.byphil.aishcompanion.sync.MemoCloud(store, keys).remove(n.id) } } }
+                        }
+                    } else deleting = n.id },
+                    onKeep = { deleting = "" }, loadMemo = { loadMemo(it) })
             }
             if (!bySource) items(shown, key = { it.kind.name + it.id }) { card(it, false) }
             else NoteStream.sources(shown).forEachIndexed { i, source ->
@@ -213,18 +232,26 @@ fun NotesScreen(model: AppModel, onOpenArticle: (String) -> Unit = {}) {
         }
         Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             OutlinedTextField(draft, { draft = it }, Modifier.weight(1f), placeholder = { Text("Write a note… end with #tags") }, maxLines = 5)
-            if (canDictate) IconButton(onClick = {
-                val running = dictation
-                when {
-                    running != null -> running.stop()
-                    ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED -> dictate()
-                    else -> micPermission.launch(Manifest.permission.RECORD_AUDIO)
-                }
-            }) {
-                Icon(if (dictation != null) Icons.Outlined.StopCircle else Icons.Outlined.Mic,
-                    contentDescription = if (dictation != null) "Stop dictating" else "Dictate",
-                    tint = if (dictation != null) MaterialTheme.colorScheme.primary else LocalContentColor.current)
-            }
+            // tap: dictation where the phone can; hold: a voice memo (slide up to lock, left to throw away)
+            MemoMicButton(dictating = dictation != null, canDictate = canDictate,
+                onTap = {
+                    val running = dictation
+                    when {
+                        running != null -> running.stop()
+                        ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED -> dictate()
+                        else -> micPermission.launch(Manifest.permission.RECORD_AUDIO)
+                    }
+                },
+                ensureMic = {
+                    val ok = ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED
+                    if (!ok) memoPermission.launch(Manifest.permission.RECORD_AUDIO)
+                    ok
+                },
+                onMemo = { file, seconds ->
+                    val note = model.notes.addMemo(MemoFiles.placeholder(seconds), MemoAudio(seconds, file.length()))
+                    if (note != null) { memoFiles.keep(file, note.id); if (filter != NoteFilter.ALL && filter != NoteFilter.NOTES) filter = NoteFilter.NOTES; reload(); syncQuietly() }
+                    else file.delete()
+                })
             Button(onClick = { dictation?.cancel(); if (model.notes.add(draft) != null) { Haptic.done(view); draft = ""; if (filter != NoteFilter.ALL && filter != NoteFilter.NOTES) filter = NoteFilter.NOTES; reload(); syncQuietly() } }, enabled = draft.isNotBlank()) { Text("Add") }
         }
     }
@@ -311,6 +338,7 @@ private fun stickyColors(): Sticky {
 private fun NoteCard(
     n: Note, book: Boolean, grouped: Boolean, editing: Boolean, editText: String, confirmDelete: Boolean, onEditText: (String) -> Unit,
     onEdit: () -> Unit, onSave: () -> Unit, onCancel: () -> Unit, onDelete: () -> Unit, onKeep: () -> Unit,
+    loadMemo: suspend (String) -> java.io.File? = { null },
 ) {
     val c = stickyColors()
     val text = ButtonDefaults.textButtonColors(contentColor = c.fg)
@@ -322,8 +350,9 @@ private fun NoteCard(
                     OutlinedTextField(editText, onEditText, Modifier.fillMaxWidth(), maxLines = 8)
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { Button(onClick = onSave, enabled = editText.isNotBlank()) { Text("Save") }; OutlinedButton(onClick = onCancel) { Text("Cancel") } }
                 } else {
-                    Text(if (book) "Your note on the book" else "Your note", style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
+                    Text(if (n.audio != null) "Voice memo" else if (book) "Your note on the book" else "Your note", style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
                     Text(n.text, style = MaterialTheme.typography.bodyLarge)
+                    n.audio?.let { MemoLine(n.id, it) { loadMemo(n.id) } }
                     if (n.quote.isNotBlank()) Text("“${n.quote}”", style = MaterialTheme.typography.bodyMedium.copy(fontStyle = androidx.compose.ui.text.font.FontStyle.Italic), color = c.fg.copy(alpha = 0.85f))
                     if (n.title.isNotBlank() && !grouped) Text(n.title, style = MaterialTheme.typography.bodySmall, color = c.fg.copy(alpha = 0.85f))
                     if (n.tags.isNotEmpty()) Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {

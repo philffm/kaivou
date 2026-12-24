@@ -25,6 +25,8 @@ class LibrarySync(
     private val afterPull: (SyncClock) -> Set<String> = { emptySet() },
     /** Joins the library's feed list (the place's id, its entries) with the phone's own; returns what the library should hold, or null. */
     private val joinFeeds: (String, List<FeedEntry>) -> List<FeedEntry>? = { _, _ -> null },
+    /** Runs after every run, with the place and its keys: the voice memos recorded here go up (MemoFiles). */
+    private val afterRun: (LibrarySync, SyncStore, SyncCrypto.Keys) -> Unit = { _, _, _ -> },
 ) {
     /** Where the library lives. kind: "webdav" (Nextcloud, ownCloud, most NAS) or "s3". */
     data class Config(
@@ -131,6 +133,8 @@ class LibrarySync(
             }
             // the feed list lies beside the records; where it cannot be read or written, the rest stands
             runCatching { syncFeeds(store, keys, placeId) }
+            // so do the sounds of voice memos (plugin/formats/memo-v1.md)
+            runCatching { afterRun(this, store, keys) }
             // disconnected while it ran: nothing about the place is noted any more
             if (!isConnected() || (kv.get(PLACE) ?: "p_phone") != placeId) return@synchronized Summary(r.pulled, r.pushed, r.applied, r.needsConfirm, false, r.errors.toList())
             kv.put(CLOCK, clock.t.toString())

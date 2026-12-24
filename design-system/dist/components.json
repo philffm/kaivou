@@ -1511,7 +1511,7 @@
     {
       "name": "Note card",
       "status": "stable",
-      "purpose": "A note, a highlight, an AI highlight or a saved question with its answer in Notes (sticky), with comment, source, tags and actions.",
+      "purpose": "A note, a voice memo, a highlight, an AI highlight or a saved question with its answer in Notes (sticky), with comment, source, tags and actions.",
       "selectors": [
         ".st",
         ".st-user",
@@ -1521,7 +1521,10 @@
         ".st-ask",
         ".st-answer",
         ".st-c",
-        ".st-act"
+        ".st-act",
+        ".st-memo",
+        ".st-memo-play",
+        ".st-memo-audio"
       ],
       "source": [
         "plugin/src/modules/notesView.js"
@@ -1535,6 +1538,7 @@
           "Highlight",
           "AI highlight",
           "Note",
+          "Voice memo",
           "Question"
         ],
         "State": [
@@ -1565,15 +1569,21 @@
       "a11y": [
         "<article> labelled with its kind",
         "Actions are buttons; Remove asks first",
-        "Remove text --saved-note-danger ≥ 5.5:1 on every sticky"
+        "Remove text --saved-note-danger ≥ 5.5:1 on every sticky",
+        "Voice memo: Play is a button named with the length; loading and errors are a status line; then the browser's own player"
       ],
       "do": [],
       "dont": [],
       "tokens": [
+        "--focus-ring",
+        "--focus-ring-offset",
+        "--focus-ring-width",
         "--fs-md",
+        "--fs-sm",
         "--fs-xs",
         "--glass-card",
         "--outline",
+        "--radius-full",
         "--saved-note-ghost-bg",
         "--saved-note-ghost-fg",
         "--saved-note-note-bg",

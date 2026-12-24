@@ -191,27 +191,23 @@ struct NotesView: View {
             }
     }
 
-    /// Speak instead of typing; what is said lands in the field, after what is there.
-    private var dictateButton: some View {
-        Button {
+    /// Tap to speak instead of typing (where the phone recognises speech offline), hold for a voice memo.
+    private var micButton: some View {
+        MemoMicButton(canDictate: canDictate, dictating: dictation.listening, onTap: {
             if dictation.listening { dictation.stop(); return }
             speaker.remotePause()
             if AudioPlayer.shared.playing { AudioPlayer.shared.pause() }
             Task { await dictation.start(base: draft) { draft = $0 } }
-        } label: {
-            Image(systemName: dictation.listening ? "stop.circle.fill" : "mic")
-                .font(.title2)
-                .symbolEffect(.pulse, isActive: dictation.listening)
-        }
-        .frame(minWidth: 44, minHeight: 44)
-        .accessibilityLabel(dictation.listening ? Text("Stop dictating") : Text("Dictate"))
-        .accessibilityIdentifier("dictate")
+        }, onMemo: { url, seconds in
+            library.addMemo(url, seconds: seconds)
+            if filter != .all && filter != .notes { filter = .notes }
+        })
         .alert(Text("Dictation"), isPresented: Binding(get: { dictation.problem != nil }, set: { if !$0 { dictation.clearProblem() } })) {
             Button("OK", role: .cancel) {}
         } message: {
             Text(verbatim: dictation.problem ?? "")
         }
-        .onDisappear { dictation.cancel() }
+        .onDisappear { dictation.cancel() }   // only dictation: a locked memo goes on
     }
 
     /// Writing a note, where the thumb is.
@@ -222,7 +218,7 @@ struct NotesView: View {
                 .focused($writing)
                 .padding(.vertical, 8)
                 .accessibilityIdentifier("composer")
-            if canDictate { dictateButton }
+            micButton
             Button {
                 dictation.cancel()
                 library.addNote(draft)
@@ -295,6 +291,7 @@ struct NoteRow: View {
             } else {
                 Text(verbatim: item.text).font(item.kind == .question ? .headline : .body)
             }
+            if let audio = item.audio { MemoPlayerView(id: item.id, seconds: audio.dur) }
             if let answer = item.answer { Text(Self.marked(answer)).font(.callout) }
             if let quote = item.quote, !quote.isEmpty {
                 Text(verbatim: quote).font(.system(.footnote, design: .serif)).foregroundStyle(.secondary)
@@ -341,6 +338,7 @@ struct NoteRow: View {
     private var kind: Label<Text, Image> {
         let book = item.book == true
         return switch item.kind {
+        case .note where item.audio != nil: Label("Voice memo", systemImage: "waveform")
         case .note: book ? Label("Your note on the book", systemImage: "note.text") : Label("Your own note", systemImage: "note.text")
         case .user: book ? Label("From the book", systemImage: "book.closed") : Label("Your highlight", systemImage: "highlighter")
         case .ghost: Label("AI highlight", systemImage: "sparkles")

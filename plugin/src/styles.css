@@ -6220,6 +6220,15 @@ html[data-motion="reduce"] .detail-split-more .icon { transition: none; }
 .st-q::before { content: '\201C'; display: block; font-size: 34px; line-height: .6; height: 14px; color: var(--text-muted); opacity: .6; }
 .st-note-text { white-space: pre-wrap; }
 .st-quote { font-style: italic; opacity: .8; }
+/* a voice memo: Play fetches the sound, then the browser's player takes the line */
+.st-memo { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.st-memo-play { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 0; border-radius: var(--radius-full); background: color-mix(in srgb, currentColor 12%, transparent); color: inherit; font: inherit; font-size: var(--fs-sm); font-weight: 600; cursor: pointer; }
+.st-memo-play:hover { background: color-mix(in srgb, currentColor 18%, transparent); }
+.st-memo-play:focus-visible { outline: var(--focus-ring-width) solid var(--focus-ring); outline-offset: var(--focus-ring-offset); }
+.st-memo-play:disabled { cursor: progress; opacity: .7; }
+.st-memo-dur { font-weight: 500; font-variant-numeric: tabular-nums; opacity: .75; }
+.st-memo-note { font-size: var(--fs-xs); opacity: .8; }
+.st-memo-audio { width: 100%; height: 36px; }
 .st-c { border-top: 1px dotted color-mix(in srgb, currentColor 30%, transparent); padding-top: 7px; white-space: pre-wrap; }
 .st-c.st-reader { border-top: 0; border-left: 2px solid currentColor; padding: 0 0 0 8px; }
 .st-from { display: block; font-size: var(--fs-xs); }

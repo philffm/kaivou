@@ -8632,5 +8632,23 @@
   },
   "f_where_you_meet_again_what_yo_0bf5": {
     "message": "與讀過的內容再次相遇的地方。"
+  },
+  "f_not_uploaded_yet_the_phone_t_1a25": {
+    "message": "尚未上載：錄製它的手機會在下次同步時傳送。"
+  },
+  "f_play_voice_memo_5071": {
+    "message": "播放語音備忘錄"
+  },
+  "f_the_voice_memo_could_not_be__a8dc": {
+    "message": "無法載入語音備忘錄。"
+  },
+  "f_voice_memo_3a75": {
+    "message": "語音備忘錄"
+  },
+  "f_voice_memo_deleted_04b8": {
+    "message": "已刪除語音備忘錄"
+  },
+  "f_voice_memos_play_here_once_a_2203": {
+    "message": "設定資料庫同步後，即可在這裏播放語音備忘錄。"
   }
 }

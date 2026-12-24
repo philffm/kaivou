@@ -31,6 +31,15 @@ struct NoteItem: Identifiable, Hashable, Decodable {
     var chapter: String?
     /// The comment is still the words typed on the e-reader.
     var fromReader: Bool?
+    /// A voice memo: its sound lies beside the library's records (plugin/formats/memo-v1.md).
+    var audio: Audio?
+
+    struct Audio: Hashable, Decodable {
+        var mime: String?
+        /// Seconds.
+        var dur: Double
+        var size: Int?
+    }
 
     var date: Date { FeedParser.parseDate(when) ?? .distantPast }
     var isHighlight: Bool { kind == .user || kind == .ghost }
