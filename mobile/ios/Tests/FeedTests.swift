@@ -180,3 +180,27 @@ final class OPMLTests: XCTestCase {
         XCTAssertNil(model.feeds.first { $0.url == urls[0] })
     }
 }
+
+final class RelativeAgeTests: XCTestCase {
+    private let now = Date(timeIntervalSince1970: 1_800_000_000)
+    private var en: Calendar { var c = Calendar(identifier: .gregorian); c.locale = Locale(identifier: "en_US"); return c }
+
+    func testMinutesThenHoursThenDays() {
+        let minutes = Dates.relativeAge(now.addingTimeInterval(-12 * 60), now: now, calendar: en)
+        let hours = Dates.relativeAge(now.addingTimeInterval(-3 * 3600 - 100), now: now, calendar: en)
+        let days = Dates.relativeAge(now.addingTimeInterval(-3 * 86400), now: now, calendar: en)
+        XCTAssertTrue(minutes.contains("12"), minutes)
+        XCTAssertTrue(hours.contains("3"), hours)
+        XCTAssertEqual(days, Dates.relativeDay(now.addingTimeInterval(-3 * 86400), now: now, calendar: en))
+        XCTAssertNotEqual(minutes, hours)
+    }
+}
+
+final class DictationJoinTests: XCTestCase {
+    func testSpokenTextFollowsWhatWasWritten() {
+        XCTAssertEqual(Dictation.join("", "Hello there"), "Hello there")
+        XCTAssertEqual(Dictation.join("Idea:", " buy milk "), "Idea: buy milk")
+        XCTAssertEqual(Dictation.join("Line\n", "next"), "Line\nnext")
+        XCTAssertEqual(Dictation.join("Keep", "   "), "Keep")
+    }
+}

@@ -8,6 +8,10 @@ struct NotesView: View {
     @State private var filter = NoteItem.Filter.all
     @State private var draft = ""
     @State private var editing: NoteItem?
+    @Environment(Speaker.self) private var speaker
+    /// Speaking a note: only on devices that recognise the reader's language offline.
+    @State private var dictation = Dictation()
+    @State private var canDictate = Dictation.isSupported
     @AppStorage("notesBySource") private var bySource = false
     /// The sources opened or closed by hand, and those shown whole. The first one is open by itself.
     @State private var opened: [String: Bool] = [:]
@@ -187,6 +191,29 @@ struct NotesView: View {
             }
     }
 
+    /// Speak instead of typing; what is said lands in the field, after what is there.
+    private var dictateButton: some View {
+        Button {
+            if dictation.listening { dictation.stop(); return }
+            speaker.remotePause()
+            if AudioPlayer.shared.playing { AudioPlayer.shared.pause() }
+            Task { await dictation.start(base: draft) { draft = $0 } }
+        } label: {
+            Image(systemName: dictation.listening ? "stop.circle.fill" : "mic")
+                .font(.title2)
+                .symbolEffect(.pulse, isActive: dictation.listening)
+        }
+        .frame(minWidth: 44, minHeight: 44)
+        .accessibilityLabel(dictation.listening ? Text("Stop dictating") : Text("Dictate"))
+        .accessibilityIdentifier("dictate")
+        .alert(Text("Dictation"), isPresented: Binding(get: { dictation.problem != nil }, set: { if !$0 { dictation.clearProblem() } })) {
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text(verbatim: dictation.problem ?? "")
+        }
+        .onDisappear { dictation.cancel() }
+    }
+
     /// Writing a note, where the thumb is.
     private var composer: some View {
         HStack(alignment: .bottom, spacing: 8) {
@@ -195,7 +222,9 @@ struct NotesView: View {
                 .focused($writing)
                 .padding(.vertical, 8)
                 .accessibilityIdentifier("composer")
+            if canDictate { dictateButton }
             Button {
+                dictation.cancel()
                 library.addNote(draft)
                 draft = ""
                 writing = false

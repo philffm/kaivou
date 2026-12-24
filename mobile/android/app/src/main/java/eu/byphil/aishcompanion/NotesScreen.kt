@@ -40,6 +40,15 @@ import androidx.compose.foundation.lazy.staggeredgrid.StaggeredGridItemSpan
 import androidx.compose.foundation.lazy.staggeredgrid.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Sync
+import androidx.compose.material.icons.outlined.Mic
+import androidx.compose.material.icons.outlined.StopCircle
+import androidx.compose.runtime.DisposableEffect
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.content.ContextCompat
+import android.Manifest
+import android.content.pm.PackageManager
+import android.os.Build
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -93,6 +102,22 @@ fun NotesScreen(model: AppModel, onOpenArticle: (String) -> Unit = {}) {
     val scope = rememberCoroutineScope()
     var notes by remember { mutableStateOf(model.notes.list()) }
     var draft by remember { mutableStateOf("") }
+    // speaking a note: only where the phone recognises speech on the device itself (Android 12+)
+    val canDictate = remember { Dictation.isSupported(context) }
+    var dictation by remember { mutableStateOf<DictationSession?>(null) }
+    fun dictate() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return
+        if (PodcastPlayer.playing) PodcastPlayer.pause()
+        val session = DictationSession(context, draft, onText = { draft = it }, onEnd = { problem ->
+            dictation = null
+            if (problem != null) android.widget.Toast.makeText(context, problem, android.widget.Toast.LENGTH_LONG).show()
+        })
+        dictation = session; session.start()
+    }
+    val micPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        if (granted) dictate() else android.widget.Toast.makeText(context, "Allow the microphone to speak notes.", android.widget.Toast.LENGTH_LONG).show()
+    }
+    DisposableEffect(Unit) { onDispose { dictation?.cancel() } }
     var editing by remember { mutableStateOf("") }
     var editText by remember { mutableStateOf("") }
     var deleting by remember { mutableStateOf("") }
@@ -188,7 +213,19 @@ fun NotesScreen(model: AppModel, onOpenArticle: (String) -> Unit = {}) {
         }
         Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             OutlinedTextField(draft, { draft = it }, Modifier.weight(1f), placeholder = { Text("Write a note… end with #tags") }, maxLines = 5)
-            Button(onClick = { if (model.notes.add(draft) != null) { Haptic.done(view); draft = ""; if (filter != NoteFilter.ALL && filter != NoteFilter.NOTES) filter = NoteFilter.NOTES; reload(); syncQuietly() } }, enabled = draft.isNotBlank()) { Text("Add") }
+            if (canDictate) IconButton(onClick = {
+                val running = dictation
+                when {
+                    running != null -> running.stop()
+                    ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED -> dictate()
+                    else -> micPermission.launch(Manifest.permission.RECORD_AUDIO)
+                }
+            }) {
+                Icon(if (dictation != null) Icons.Outlined.StopCircle else Icons.Outlined.Mic,
+                    contentDescription = if (dictation != null) "Stop dictating" else "Dictate",
+                    tint = if (dictation != null) MaterialTheme.colorScheme.primary else LocalContentColor.current)
+            }
+            Button(onClick = { dictation?.cancel(); if (model.notes.add(draft) != null) { Haptic.done(view); draft = ""; if (filter != NoteFilter.ALL && filter != NoteFilter.NOTES) filter = NoteFilter.NOTES; reload(); syncQuietly() } }, enabled = draft.isNotBlank()) { Text("Add") }
         }
     }
 }
