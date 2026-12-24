@@ -35,7 +35,7 @@ struct FeedItemView: View {
         let look = stored.look
         return ScrollView {
             VStack(alignment: .leading, spacing: 18) {
-                Text(verbatim: [entry.feed.name, item.published.map { Dates.relativeDay($0) }].compactMap { $0 }.joined(separator: " · "))
+                Text(verbatim: [entry.feed.name, item.published.map { Dates.relativeAge($0) }].compactMap { $0 }.joined(separator: " · "))
                     .font(.footnote).foregroundStyle(.secondary)
                 Text(verbatim: item.title).readerText(look, title: true).accessibilityAddTraits(.isHeader)
                 if let sound = item.audio.flatMap(URL.init(string:)) {

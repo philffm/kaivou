@@ -231,4 +231,17 @@ enum Dates {
         formatter.dateTimeStyle = .named
         return formatter.localizedString(from: DateComponents(day: -max(0, days)))
     }
+
+    /// For feed items: "now", "12 min. ago", "3 hr. ago" within the last day, then "yesterday", "3 days ago".
+    static func relativeAge(_ date: Date, now: Date = .now, calendar: Calendar = .current) -> String {
+        let seconds = now.timeIntervalSince(date)
+        guard seconds < 24 * 3600 else { return relativeDay(date, now: now, calendar: calendar) }
+        let formatter = RelativeDateTimeFormatter()
+        formatter.dateTimeStyle = .named
+        formatter.unitsStyle = .abbreviated
+        let minutes = max(0, Int(seconds / 60))
+        if minutes < 1 { return formatter.localizedString(from: DateComponents(second: 0)) }
+        if minutes < 60 { return formatter.localizedString(from: DateComponents(minute: -minutes)) }
+        return formatter.localizedString(from: DateComponents(hour: -(minutes / 60)))
+    }
 }
