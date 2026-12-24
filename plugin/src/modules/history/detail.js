@@ -267,7 +267,7 @@ async function paintSourceSummary(article, box, row) {
         const l2 = document.createElement('div'); l2.className = 'source-line2' + (line ? '' : ' is-empty'); l2.textContent = line || T('No source details yet');
         if (kind || paperState(article)) {
             const ty = document.createElement('strong'); ty.className = 'source-type';
-            ty.textContent = (paperState(article) ? '🎓 ' : '🔎 ') + (kind || T('Source'));
+            setLabel(ty, (paperState(article) ? '🎓 ' : '🔎 ') + (kind || T('Source')));
             l1.append(ty);
         } else l1.append(l2);   // the row is called Source already: without a type, the details lead
         if (hints.includes('preprint')) { const h = document.createElement('span'); h.className = 'source-hint'; h.textContent = CV.hintLabel('preprint'); l1.append(h); }
@@ -347,7 +347,7 @@ function renderPaperRow(article, row) {
             body.append(box);
         } else {
             const f = document.createElement('button');
-            f.type = 'button'; f.className = 'button-secondary paper-facts-btn'; f.textContent = T('🔎 Key facts');
+            f.type = 'button'; f.className = 'button-secondary paper-facts-btn'; setLabel(f, T('🔎 Key facts'));
             f.addEventListener('click', async (e) => {
                 e.stopPropagation();
                 f.disabled = true; f.textContent = T('Thinking…');
@@ -502,7 +502,7 @@ export async function showArticleDetail(article, { open = [] } = {}) {
     const safeContent = detailDoc.body.innerHTML || escapeHtml(T('No content available.'));
     const domain = article.url ? (() => { try { return new URL(article.url).hostname; } catch { return ''; } })() : '';
     const modelInfo = article.modelId ? `<span class="detail-model">${modelIcon(article)} ${escapeHtml(article.modelId)}</span>` : '';
-    const lengthInfo = article.summaryLength ? `<span class="detail-length">📏 ${escapeHtml(article.summaryLength)}w</span>` : '';
+    const lengthInfo = article.summaryLength ? `<span class="detail-length">${icon('ruler')} ${escapeHtml(article.summaryLength)}w</span>` : '';
     
     // Decision metadata
     const decisionBadge = article.isDecision ? `

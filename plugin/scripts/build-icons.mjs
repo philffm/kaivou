@@ -15,6 +15,7 @@ export const ICONS = [
   'smartphone', 'smile', 'sparkles', 'square-check-big', 'star', 'sticky-note', 'tag', 'trash-2', 'undo-2', 'upload', 'user',
   'volume-2', 'volume-x', 'x', 'zap',
   'a-large-small', 'highlighter', 'panel-right-close', 'panel-right-open', 'printer', 'sun-moon',
+  'alarm-clock', 'bell', 'flag', 'frown', 'hash', 'house', 'key', 'layout-grid', 'list', 'meh', 'mic', 'monitor', 'quote', 'square', 'sun', 'trending-up',
 ];
 
 const src = process.argv[2];

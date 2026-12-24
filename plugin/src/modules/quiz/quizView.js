@@ -4,6 +4,7 @@
 import { bindSegKeys } from '../segmented.js';
 import { T, TN } from '../feedI18n.js';
 import { el } from '../dom.js';
+import { iconEl, setLabel } from '../icons.js';
 import { trapFocus } from '../sheet.js';
 import { QUIZ_MIN_ARTICLES, QUIZ_MAX_ARTICLES, QUIZ_SIZES, createQuiz, quizPlan } from './quizGen.js';
 import { saveQuiz, getQuiz, saveResult, remindLater, REMIND_DAYS } from './quizStore.js';
@@ -14,7 +15,7 @@ const title = (a) => (a && (a.title || a.url)) || T('Untitled');
 const short = (s, n = 34) => { s = String(s || ''); return s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s; };
 
 function btn(label, cls, onClick) {
-    const b = el('button', cls, label); b.type = 'button';
+    const b = setLabel(el('button', cls), label); b.type = 'button';
     if (onClick) b.addEventListener('click', onClick);
     return b;
 }
@@ -102,7 +103,8 @@ function viewSetup(ctx) {
     };
     body.append(plan);
     const note = el('div', 'quiz-note');
-    note.append(el('span', 'quiz-note-ic', 'ℹ'), el('span', '', T('Questions come from the full text and check understanding. Each one shows the sentence that backs its answer; questions the text does not support are dropped.')));
+    const noteIc = el('span', 'quiz-note-ic'); noteIc.append(iconEl('info'));
+    note.append(noteIc, el('span', '', T('Questions come from the full text and check understanding. Each one shows the sentence that backs its answer; questions the text does not support are dropped.')));
     body.append(note);
     const go = btn('✨ ' + T('Create quiz'), 'button-primary quiz-wide', () => viewWriting(ctx));
     const req = el('p', 'quiz-meta');
@@ -296,7 +298,7 @@ function viewExport(run) {
     const paint = () => {
         [...list.children].forEach(b => { const on = b.dataset.f === settings.format; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); });
         timeWrap.hidden = settings.format !== 'kahoot';
-        dl.textContent = '⬇ ' + T('Download {file}', { file: fileName() });
+        setLabel(dl, '⬇ ' + T('Download {file}', { file: fileName() }));
         hint.textContent = settings.format === 'kahoot' ? T('In Kahoot: Create → Import → Spreadsheet. Kahoot has no column for sources; they stay here.')
             : settings.format === 'anki' ? T('In Anki: File → Import. Importing again updates the cards.') : T('In Moodle: Question bank → Import → GIFT format.');
     };

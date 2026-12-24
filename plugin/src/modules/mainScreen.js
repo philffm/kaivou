@@ -407,7 +407,7 @@ export function initMainScreen(ui) {
         chip.id = 'pageCard'; chip.className = 'page-chip page-chip--attach';
         chip.dataset.title = attached ? attached.name : attaching; chip.dataset.host = 'PDF';
         const txt = document.createElement('div'); txt.className = 'page-chip-txt';
-        const title = document.createElement('div'); title.className = 'page-chip-title'; title.textContent = '📎 ' + clip(chip.dataset.title, 80);
+        const title = document.createElement('div'); title.className = 'page-chip-title'; title.append(iconEl('paperclip'), document.createTextNode(' ' + clip(chip.dataset.title, 80)));
         const meta = document.createElement('div'); meta.className = 'page-chip-meta';
         meta.textContent = attachError || (attaching ? T('Reading PDF…') : T('PDF · {n} words', { n: (attached.text.match(/\S+/g) || []).length }));
         txt.append(title, meta); chip.appendChild(txt);
@@ -764,7 +764,7 @@ export function initMainScreen(ui) {
         more.className = 'chat-more'; more.setAttribute('role', 'status');
         more.innerHTML = `<span class="chat-more-label">${escapeHtml(T('Thinking more…'))}</span><i></i><i></i><i></i><button type="button" class="chat-more-stop"></button>`;
         const stopBtn = more.querySelector('.chat-more-stop');
-        stopBtn.textContent = T('■ Stop');
+        setLabel(stopBtn, T('■ Stop'));
         const ctrl = new AbortController();
         let stopped = false;
         // Local Ollama models are slow but free: start the full answer straight away so it is (partly) ready when the short one is read.
@@ -1479,7 +1479,7 @@ export function initMainScreen(ui) {
 // no-account choices (own API key, Ollama), which open the model settings
 // with the matching tab selected.
 function setupOnboardingExtras(ui) {
-    const set = (id, text) => { const n = document.getElementById(id); if (n) n.textContent = text; };
+    const set = (id, text) => { const n = document.getElementById(id); if (n) setLabel(n, text); };
     set('onboardingIntro', T('Pick a way to run your summaries. Change it any time in settings.'));
     set('onboardingOwnKeyTitle', '🔑 ' + T('My own API key'));
     set('onboardingOwnKeyHint', T('No account. Your key stays on this device.'));

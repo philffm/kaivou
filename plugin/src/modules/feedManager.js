@@ -1941,7 +1941,7 @@ async function openRecap(dayStart, label, source = ui.source, autoRefresh = fals
     const draw = (r, stale) => {
         body.replaceChildren();
         const chip = { pos: T('😊 Mostly positive'), neu: T('😐 Mixed'), neg: T('😟 Mostly heavy') }[r.mood] || T('😐 Mixed');
-        body.append(el('span', 'feed-recap-mood', chip));
+        body.append(setLabel(el('span', 'feed-recap-mood'), chip));
         if (r.overview) { const ov = el('div', 'feed-recap-overview md-body'); renderAnswer(ov, r.overview); body.append(ov); }
         if (r.themes.length) {
             const ul = el('ul', 'feed-recap-themes');
@@ -2242,7 +2242,7 @@ function subRow(s) {
 function toggleRow(id, title, hint, key) {
     const row = el('div', 'setting-group flex justify-between align-center mb-3');
     const left = el('div', 'setting-text');
-    const lab = el('label', null, title); lab.htmlFor = id; lab.className = 'setting-label';
+    const lab = setLabel(el('label'), title); lab.htmlFor = id; lab.className = 'setting-label';
     const p = el('p', 'setting-desc', hint);
     left.append(lab, p);
     const sw = el('label', 'switch setting-switch');
@@ -2291,7 +2291,7 @@ function moodToggleRow() {
 
 function selectRow(id, title, key, opts) {
     const row = el('div', 'setting-group flex justify-between align-center mb-3');
-    const lab = el('label', null, title); lab.htmlFor = id; lab.className = 'setting-label-grow';
+    const lab = setLabel(el('label'), title); lab.htmlFor = id; lab.className = 'setting-label-grow';
     const sel = el('select'); sel.id = id; sel.className = 'setting-select';
     opts.forEach(([v, t]) => { const o = el('option', null, t); o.value = String(v); if (Number(settings[key]) === v) o.selected = true; sel.append(o); });
     sel.addEventListener('change', () => setSetting(key, Number(sel.value)));
@@ -2547,7 +2547,7 @@ function performanceBlock(setup, rerender) {
     const cur = presetOf(settings);
 
     const row = el('div', 'setting-group flex justify-between align-center mb-3');
-    const lab = el('label', null, T('⚡ Performance profile')); lab.htmlFor = 'feedSetPreset'; lab.className = 'setting-label-grow';
+    const lab = setLabel(el('label'), T('⚡ Performance profile')); lab.htmlFor = 'feedSetPreset'; lab.className = 'setting-label-grow';
     const sel = el('select'); sel.id = 'feedSetPreset'; sel.className = 'setting-select';
     [...PRESET_IDS, ...(cur === 'custom' ? ['custom'] : [])].forEach((id) => { const o = el('option', null, names[id]); o.value = id; if (id === cur) o.selected = true; sel.append(o); });
     sel.addEventListener('change', async () => {

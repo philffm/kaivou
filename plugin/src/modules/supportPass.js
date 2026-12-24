@@ -5,6 +5,7 @@
 // Stripe redirects to the thank-you page, where the extension claims the payment (bg/checkoutClaim.js). Signed in and active:
 // a short “active” line. Signed out: hidden (the sign-in form above says it all). Built from existing classes only.
 import { T } from './feedI18n.js';
+import { setLabel } from './icons.js';
 import { storeBuild } from './storeBuild.js';
 
 // Buying goes through the API, which redirects to the current payment provider (byphilapi src/routes/billing.js):
@@ -36,7 +37,7 @@ export function renderSupportPass(doc, user, { open = (url) => window.open(url, 
     box.hidden = false;
     const el = (tag, cls, text) => { const n = doc.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
     const head = el('div', 'flex-label-row');
-    head.append(el('label', 'type-badge', T('⭐ Support Pass')));
+    head.append(setLabel(el('label', 'type-badge'), T('⭐ Support Pass')));
     const badge = el('span', 'status-badge', isPassActive(user) ? T('Active') : T('Free'));
     badge.classList.toggle('signed-in', isPassActive(user));
     head.append(badge);

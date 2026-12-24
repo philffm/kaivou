@@ -7,7 +7,7 @@
 import { T } from './feedI18n.js';
 import { t } from './i18n.js';
 import { isMac } from './shortcuts.js';
-import { setIconLabel } from './icons.js';
+import { setIconLabel, setLabel } from './icons.js';
 
 export const COMPOSER_STATES = ['fetch', 'working', 'followup'];
 
@@ -78,7 +78,7 @@ export function createComposer(bar, { onChange } = {}) {
         bar.dataset.state = state;
         if (button) {
             button.dataset.state = state; button.disabled = false;
-            if (state === 'fetch') setIconLabel(button, 'sparkles', copy[state]()); else button.textContent = copy[state]();
+            if (state === 'fetch') setIconLabel(button, 'sparkles', copy[state]()); else setLabel(button, copy[state]());
             // Shortcut keycap on the button (drawn by CSS from data-kbd; Stop has none).
             if (state === 'working') { delete button.dataset.kbd; button.removeAttribute('aria-keyshortcuts'); }
             else { const mac = isMac(); button.dataset.kbd = (mac ? '⌘' : 'Ctrl') + ' ↵'; button.setAttribute('aria-keyshortcuts', mac ? 'Meta+Enter' : 'Control+Enter'); }

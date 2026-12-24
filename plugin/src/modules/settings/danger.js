@@ -2,6 +2,7 @@
 import { confirmDestructive } from '../confirmDialog.js';
 import { deleteData, describeData } from '../dataReset.js';
 import { T, TN } from '../feedI18n.js';
+import { setLabel } from '../icons.js';
 import { openSettingsPanel } from '../settingsNav.js';
 
 // ── Section: Danger Zone ─────────────────────────────────────────────
@@ -30,7 +31,7 @@ export function initDangerZone() {
             row.className = 'delete-row';
             const cb = document.createElement('input');
             cb.type = 'checkbox'; cb.checked = preselect.includes(id); cb.dataset.cat = id;
-            const name = document.createElement('span'); name.className = 'delete-name'; name.textContent = label;
+            const name = document.createElement('span'); name.className = 'delete-name'; setLabel(name, label);
             const n = document.createElement('span'); n.className = 'delete-count'; n.textContent = note;
             row.append(cb, name, n);
             list.appendChild(row);

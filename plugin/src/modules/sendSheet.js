@@ -16,7 +16,7 @@ import { generateDigestIntro } from './feedAi.js';
 import { createRecapStatus } from './recapStatus.js';
 import { fetchAnnotationsForArticle } from './annotationExporter.js';
 import { el } from './dom.js';
-import { setLabel } from './icons.js';
+import { iconEl, leadingIconName, setLabel } from './icons.js';
 import { paperState, paperDoi } from './paperInfo.js';
 import { CITE_STYLES, loadCiteStyle, setCiteStyle, ensureCsl, formatList, citeFileName, copyText, downloadText } from './citation.js';
 
@@ -157,7 +157,8 @@ function row(icon, title, sub, onClick, trail = '›') {
     const tx = el('span', 'sendsheet-row-tx');
     tx.append(el('span', 'sendsheet-row-t', title));
     if (sub) tx.append(el('span', 'sendsheet-row-s', sub));
-    r.append(el('span', 'sendsheet-row-ic', icon), tx, el('span', 'sendsheet-row-go', trail));
+    const ic = el('span', 'sendsheet-row-ic'); const name = leadingIconName(icon); if (name) ic.append(iconEl(name)); else ic.textContent = icon;
+    r.append(ic, tx, el('span', 'sendsheet-row-go', trail));
     r.addEventListener('click', onClick);
     return r;
 }

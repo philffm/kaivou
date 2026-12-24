@@ -5,6 +5,7 @@ import { topicLabel } from './topicConcepts.js';
 import { isoWeek, moodBar } from './feedRollup.js';
 import { buildBuckets, movers, pct } from './feedMood.js';
 import { el as h, arSection as section } from './dom.js';
+import { setLabel } from './icons.js';
 
 
 // ── Mood over time ─────────────────────────────────────────────────────────
@@ -23,7 +24,7 @@ function shortLabel(scope, ts) {
 const signed = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n);
 
 export function moodSection(ctx) {
-    const sec = section(T('📈 Mood over time')); sec.classList.add('feed-mt-sec');
+    const sec = section(''); setLabel(sec.firstChild, T('📈 Mood over time')); sec.classList.add('feed-mt-sec');
     const head = h('div', 'ar-section-head'); head.append(sec.firstChild);
     const tg = h('div', 'ar-view-toggle'); tg.setAttribute('role', 'tablist');
     const body = h('div', 'feed-mt');

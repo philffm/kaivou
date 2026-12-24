@@ -3,6 +3,7 @@
 
 import { moodEnabled } from './moodSetting.js';
 import { T, uiLocale } from './feedI18n.js';
+import { setLabel } from './icons.js';
 import { conceptKey, isKnownTopic, labelOfKey } from './topicConcepts.js';
 
 const NS = 'http://www.w3.org/2000/svg';
@@ -244,7 +245,7 @@ export function renderTopicsSection(articles, container) {
       <div class="tp-chart"><div class="tp-tip" hidden></div></div>
       <div class="tp-legend"></div>
       <details class="tp-details"><summary></summary></details>`;
-    sec.querySelector('.ar-section-title').textContent = T('📈 Topics over time');
+    setLabel(sec.querySelector('.ar-section-title'), T('📈 Topics over time'));
     const [wk, mo] = sec.querySelectorAll('.ar-view-toggle:not(.tp-type) .ar-view-btn');
     const [mMood, mVol] = sec.querySelectorAll('.tp-metric .ar-view-btn');
     const [tBars, tLines] = sec.querySelectorAll('.tp-type .ar-view-btn');

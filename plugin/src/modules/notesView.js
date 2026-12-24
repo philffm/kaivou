@@ -10,7 +10,7 @@ import { SK, isNoteRecKey, isHlPageKey, articleRecKey } from './storageKeys.js';
 import { renderAnswer } from './qaView.js';
 import { cleanAnswer } from './conversation.js';
 import { createHighlightStore } from './highlightStore.js';
-import { iconEl } from './icons.js';
+import { iconEl, setIcon } from './icons.js';
 import { isMac } from './shortcuts.js';
 import { createNotesStore } from './notesStore.js';
 import { pageKeyForUrl, isBookPage, BOOK_HOST } from './pageKey.js';
@@ -473,8 +473,8 @@ export function createNotesPane(root, { mode = 'stream', primary = false, compos
         }
         head.append(arrange); inst.arrange = arrange;
         const toggle = withId(el('div', 'a11y-seg notes-toggle'), id('notesViewToggle')); toggle.setAttribute('role', 'radiogroup'); toggle.setAttribute('aria-label', T('View'));
-        for (const [v, sign, label] of [['list', '☰', T('List')], ['grid', '▦', T('Grid')]]) {
-            const b = button(sign, '', () => { state.view = v; lsSet('aish.notesView', v); renderAll(); }); b.dataset.view = v; b.setAttribute('role', 'radio'); b.setAttribute('aria-label', label); b.title = label; toggle.append(b);
+        for (const [v, sign, label] of [['list', 'list', T('List')], ['grid', 'layout-grid', T('Grid')]]) {
+            const b = setIcon(button('', '', () => { state.view = v; lsSet('aish.notesView', v); renderAll(); }), sign); b.dataset.view = v; b.setAttribute('role', 'radio'); b.setAttribute('aria-label', label); b.title = label; toggle.append(b);
         }
         head.append(toggle); inst.toggle = toggle;
         const bar = el('div', 'notes-bar');

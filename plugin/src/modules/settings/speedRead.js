@@ -1,6 +1,7 @@
 // settings/speedRead.js — Settings › Reading › Speed-Read (Figma AISH-036.4). Saved at once in chrome.storage.sync
 // `speedRead` (shape: modules/speedReadSettings.js); the reader on the page, the popup menu and the right-click menu read it.
 import { T } from '../feedI18n.js';
+import { setLabel } from '../icons.js';
 import { SPEED_READ_KEY, speedReadNormalize } from '../speedReadSettings.js';
 import { RSVP_MIN_WPM, RSVP_MAX_WPM, RSVP_STEP_WPM } from '../rsvp.js';
 import { flashSaveIndicator } from './autosave.js';
@@ -42,7 +43,7 @@ export async function initSpeedReadSettings(root = document.getElementById('spee
 
     root.replaceChildren();
     const head = el('div', 'settings-card-head');
-    head.append(el('h3', null, '⚡ ' + T('Speed-Read')), el('p', null, T('Speed-Read writes the summary, then shows it word by word with the sentence above. Pause any time to see the paragraph. It helps you get through a summary in about a minute; for careful reading, show it as text.')));
+    head.append(setLabel(el('h3'), '⚡ ' + T('Speed-Read')), el('p', null, T('Speed-Read writes the summary, then shows it word by word with the sentence above. Pause any time to see the paragraph. It helps you get through a summary in about a minute; for careful reading, show it as text.')));
     root.append(head);
 
     const enabled = toggleRow('speedReadEnabled', T('Show Speed-Read in the menus'), T('In the popup next to “Summarize” and when you right-click a page'), s.enabled);

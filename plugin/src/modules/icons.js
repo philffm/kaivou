@@ -16,7 +16,9 @@ export const ICON_EMOJI = {
     newspaper: '📰', palette: '🎨', paperclip: '📎', pause: '⏸', pencil: '✏️', pin: '📌', play: '▶', plus: '＋', 'radio': '📡', 'refresh-cw': '↻',
     ruler: '📏', save: '💾', search: '🔍', send: '📤', server: '🦙', settings: '⚙️', 'share-2': '🔗', 'sliders-horizontal': '🎚️',
     smartphone: '📱', smile: '😊', sparkles: '✨', 'square-check-big': '☑️', star: ['☆', '★'], 'sticky-note': '🗒️', tag: '🏷️', 'trash-2': '🗑️', zap: '⚡', minus: '−', maximize: '⤢', route: '↝',
-    'undo-2': '↩', upload: '📤', user: '👤', 'volume-2': '🔊', 'volume-x': '🔇', x: '✕'
+    'undo-2': '↩', upload: '📤', user: '👤', 'volume-2': '🔊', 'volume-x': '🔇', x: '✕',
+    'alarm-clock': '⏰', bell: '🔔', flag: '⚑', frown: '😟', hash: '🔢', house: '🏠', key: '🔑', 'layout-grid': '▦', list: '☰', meh: '😐',
+    mic: '🎙️', monitor: '🖥️', quote: '❝', square: '■', sun: '☀️', 'trending-up': '📈'
 };
 
 const emojiHtml = (name) => {
@@ -51,8 +53,8 @@ export function iconEl(name, cls = '') {
 }
 
 // Leading pictographs/arrows/flags (+ variation selectors, ZWJ, spaces) that translated labels still carry.
-const LEAD = /^(?:[\p{Extended_Pictographic}\p{Regional_Indicator}←-⇿★☆✓✕️‍]|\s)+/u;
-const TRAIL = /(?:[\p{Extended_Pictographic}\p{Regional_Indicator}\u2190-\u21FF\u2713\u2715\u2605\u2606\uFE0F\u200D]|\s)+$/u;
+const LEAD = /^(?:[\p{Extended_Pictographic}\p{Regional_Indicator}←-⇿★☆✓✕■❝⚑️‍]|\s)+/u;
+const TRAIL = /(?:[\p{Extended_Pictographic}\p{Regional_Indicator}\u2190-\u21FF\u2713\u2715\u2605\u2606\u25A0\u275D\u2691\uFE0F\u200D]|\s)+$/u;
 export function stripLeadingEmoji(s) { return String(s == null ? '' : s).replace(LEAD, ''); }
 /** Strips pictographs from both ends ('Copy 📋' → 'Copy'): labels whose translations carry the old emoji. */
 export function stripEmoji(s) { return stripLeadingEmoji(s).replace(TRAIL, ''); }
@@ -90,10 +92,14 @@ const BY_EMOJI = {
     '💻': 'laptop', '🦙': 'server', '🔍': 'search', '🧠': 'brain', '💬': 'message-square', '❌': 'circle-x',
     '💡': 'lightbulb', '💙': 'heart', '📌': 'pin', '🗑': 'trash-2', '🗂': 'folders', '🕸': 'network', '📊': 'chart-column',
     '☑': 'square-check-big', '👤': 'user', '🎨': 'palette', '📤️': 'upload', '🔊': 'volume-2', '🔇': 'volume-x', '👀': 'eye', '↩': 'undo-2', '🆕': 'circle-plus', '✅': 'circle-check', '📡': 'radio', '🗄': 'archive', '🎓': 'graduation-cap', '🗒': 'sticky-note', '📖': 'book-open',
+    '⚡': 'zap', '📏': 'ruler', '🖍': 'highlighter', '📎': 'paperclip', '♿': 'accessibility', '💠': 'info', 'ℹ': 'info',
+    '🧙': 'sparkles', '🔎': 'search', '🙂': 'smile', '📍': 'pin', '⭐': 'star', '⬇': 'download', '👓': 'book-open',
+    '🔔': 'bell', '🔢': 'hash', '📈': 'trending-up', '☀': 'sun', '🏠': 'house', '🏡': 'house', '🔑': 'key', '🎙': 'mic', '🎤': 'mic',
+    '🖥': 'monitor', '❝': 'quote', '⚑': 'flag', '⏰': 'alarm-clock', '😐': 'meh', '😟': 'frown', '🙁': 'frown', '■': 'square',
 };
-const LEAD_MAPPED = /^([\u2190-\u21FF\u23F3\u23F8\u25B6\u2600-\u27BF\u{1F000}-\u{1FFFF}])\uFE0F?\s*/u;
+const LEAD_MAPPED = /^([\u2139\u2190-\u21FF\u23F0\u23F3\u23F8\u25A0\u25B6\u2600-\u27BF\u2B07\u2B50\u{1F000}-\u{1FFFF}])\uFE0F?\s*/u;
 
-const TRAIL_MAPPED = /\s([\u2190-\u21FF\u23F3\u23F8\u25B6\u2600-\u27BF\u{1F000}-\u{1FFFF}])\uFE0F?$/u;
+const TRAIL_MAPPED = /\s([\u2139\u2190-\u21FF\u23F0\u23F3\u23F8\u25A0\u25B6\u2600-\u27BF\u2B07\u2B50\u{1F000}-\u{1FFFF}])\uFE0F?$/u;
 
 /** Icon name for a label's leading emoji, or '' when it has none (or one we do not map). */
 export function leadingIconName(text) {
