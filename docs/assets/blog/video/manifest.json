@@ -1024,77 +1024,77 @@
   "duration": 18.2,
   "bytes": 804320,
   "uploaded": "2026-10-20",
-  "transcript": "Datenschutz? Eine Abwägung. Wer das Risiko kennt, teilt weniger. Also wählst du: deinen eigenen API-Key, ein lokales Modell mit Ollama oder byPhil Cloud ohne Einrichtung. Deine Bibliothek bleibt im Browser.",
+  "transcript": "Datenschutz? Eine Abwägung. Wer das Risiko kennt, teilt weniger. Also wählst du: deinen eigenen API-Key, ein lokales Modell mit Ollama oder byphil Cloud ohne Einrichtung. Deine Bibliothek bleibt im Browser.",
   "vtt": true
  },
  "privat-en": {
   "duration": 15.2,
   "bytes": 709955,
   "uploaded": "2026-10-20",
-  "transcript": "Privacy is a trade-off. When the risk is clear, people share less. So you choose: your own API key, a local model with Ollama, or byPhil Cloud with no setup. Your library stays in the browser.",
+  "transcript": "Privacy is a trade-off. When the risk is clear, people share less. So you choose: your own API key, a local model with Ollama, or byphil Cloud with no setup. Your library stays in the browser.",
   "vtt": true
  },
  "privat-es": {
   "duration": 20.2,
   "bytes": 831782,
   "uploaded": "2026-10-20",
-  "transcript": "La privacidad es un equilibrio. Cuando el riesgo es claro, compartimos menos. Así que eliges: tu propia clave de API, un modelo local con Ollama o byPhil Cloud sin configuración. Tu biblioteca se queda en el navegador.",
+  "transcript": "La privacidad es un equilibrio. Cuando el riesgo es claro, compartimos menos. Así que eliges: tu propia clave de API, un modelo local con Ollama o byphil Cloud sin configuración. Tu biblioteca se queda en el navegador.",
   "vtt": true
  },
  "privat-fr": {
   "duration": 20.7,
   "bytes": 837007,
   "uploaded": "2026-10-21",
-  "transcript": "La confidentialité est un compromis. Quand le risque est clair, on partage moins. Alors vous choisissez : votre propre clé API, un modèle local avec Ollama, ou byPhil Cloud sans configuration. Votre bibliothèque reste dans le navigateur.",
+  "transcript": "La confidentialité est un compromis. Quand le risque est clair, on partage moins. Alors vous choisissez : votre propre clé API, un modèle local avec Ollama, ou byphil Cloud sans configuration. Votre bibliothèque reste dans le navigateur.",
   "vtt": true
  },
  "privat-ja": {
   "duration": 23.3,
   "bytes": 855407,
   "uploaded": "2026-10-20",
-  "transcript": "プライバシーはトレードオフ。リスクが見えると、人は共有を控えます。だから選べます。自分のAPIキー、Ollamaのローカルモデル、または設定不要のbyPhil Cloud。ライブラリはブラウザの中に残ります。",
+  "transcript": "プライバシーはトレードオフ。リスクが見えると、人は共有を控えます。だから選べます。自分のAPIキー、Ollamaのローカルモデル、または設定不要のbyphil Cloud。ライブラリはブラウザの中に残ります。",
   "vtt": true
  },
  "privat-ko": {
   "duration": 20.9,
   "bytes": 791745,
   "uploaded": "2026-10-20",
-  "transcript": "프라이버시는 저울질입니다. 위험을 알면 사람은 덜 공유합니다. 그래서 선택할 수 있어요. 내 API 키, Ollama로 돌리는 로컬 모델, 또는 설정 없는 byPhil Cloud. 라이브러리는 브라우저 안에 남습니다.",
+  "transcript": "프라이버시는 저울질입니다. 위험을 알면 사람은 덜 공유합니다. 그래서 선택할 수 있어요. 내 API 키, Ollama로 돌리는 로컬 모델, 또는 설정 없는 byphil Cloud. 라이브러리는 브라우저 안에 남습니다.",
   "vtt": true
  },
  "privat-nl": {
   "duration": 18.3,
   "bytes": 776953,
   "uploaded": "2026-10-21",
-  "transcript": "Privacy is een afweging. Wie het risico kent, deelt minder. Dus jij kiest: je eigen API-sleutel, een lokaal model met Ollama, of byPhil Cloud zonder installatie. Je bibliotheek blijft in de browser.",
+  "transcript": "Privacy is een afweging. Wie het risico kent, deelt minder. Dus jij kiest: je eigen API-sleutel, een lokaal model met Ollama, of byphil Cloud zonder installatie. Je bibliotheek blijft in de browser.",
   "vtt": true
  },
  "privat-pt": {
   "duration": 20.1,
   "bytes": 836937,
   "uploaded": "2026-10-21",
-  "transcript": "Privacidade é uma troca. Quando o risco é claro, as pessoas compartilham menos. Então você escolhe: sua própria chave de API, um modelo local com Ollama ou o byPhil Cloud, sem configuração. Sua biblioteca fica no navegador.",
+  "transcript": "Privacidade é uma troca. Quando o risco é claro, as pessoas compartilham menos. Então você escolhe: sua própria chave de API, um modelo local com Ollama ou o byphil Cloud, sem configuração. Sua biblioteca fica no navegador.",
   "vtt": true
  },
  "privat-sv": {
   "duration": 20.7,
   "bytes": 816942,
   "uploaded": "2026-10-21",
-  "transcript": "Integritet är en avvägning. När risken är tydlig delar folk mindre. Så du väljer: din egen API-nyckel, en lokal modell med Ollama eller byPhil Cloud utan installation. Ditt bibliotek stannar i webbläsaren.",
+  "transcript": "Integritet är en avvägning. När risken är tydlig delar folk mindre. Så du väljer: din egen API-nyckel, en lokal modell med Ollama eller byphil Cloud utan installation. Ditt bibliotek stannar i webbläsaren.",
   "vtt": true
  },
  "privat-zh-tw": {
   "duration": 21.4,
   "bytes": 779051,
   "uploaded": "2026-10-21",
-  "transcript": "隱私是一種權衡。風險一清楚，人們就會少分享。所以由你來選：用自己的 API 密鑰，用 Ollama 跑本地模型，或者免設置的 byPhil Cloud。你的資料庫留在瀏覽器裡。",
+  "transcript": "隱私是一種權衡。風險一清楚，人們就會少分享。所以由你來選：用自己的 API 密鑰，用 Ollama 跑本地模型，或者免設置的 byphil Cloud。你的資料庫留在瀏覽器裡。",
   "vtt": true
  },
  "privat-zh": {
   "duration": 21.4,
   "bytes": 772780,
   "uploaded": "2026-10-21",
-  "transcript": "隐私是一种权衡。风险一清楚，人们就会少分享。所以由你来选：用自己的 API 密钥，用 Ollama 跑本地模型，或者免设置的 byPhil Cloud。你的资料库留在浏览器里。",
+  "transcript": "隐私是一种权衡。风险一清楚，人们就会少分享。所以由你来选：用自己的 API 密钥，用 Ollama 跑本地模型，或者免设置的 byphil Cloud。你的资料库留在浏览器里。",
   "vtt": true
  },
  "quellen-de": {

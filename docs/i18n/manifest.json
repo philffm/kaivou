@@ -256984,6 +256984,726 @@
           "model": "claude-sonnet-5-5"
         }
       }
+    },
+    "f7edae1f68570ad9b8cc06c0b2a7533312ac6a73ef257ff9ec5f380cb9e1eb1d": {
+      "en": "Kaivou Cloud",
+      "translations": {
+        "de": {
+          "text": "Kaivou Cloud",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Kaivou Cloud",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "d4caafe752997692640800ec44aaf8f6323144cdacccae55ed867d2dfb9e30f8": {
+      "en": "An account is only needed for the hosted services: byphil Cloud (summaries without your own key), Kaivou Cloud (encrypted storage for your library) and Send to Kindle. Signing in works with your email address and a one-time code, or in the app with Sign in with Apple. We store that email address, your plan or license status and basic usage counters (for example the number of requests and Kindle sends) so we can apply plan limits. Asking for a code creates an account entry for the address; one that is never confirmed may be removed.",
+      "translations": {
+        "de": {
+          "text": "Ein Konto ist nur für die gehosteten Dienste nötig: byphil Cloud (Zusammenfassungen ohne eigenen Schlüssel), Kaivou Cloud (verschlüsselter Speicher für deine Bibliothek) und An Kindle senden. Die Anmeldung erfolgt mit deiner E-Mail-Adresse und einem Einmalcode oder in der App mit „Mit Apple anmelden“. Wir speichern diese E-Mail-Adresse, deinen Tarif- oder Lizenzstatus und grundlegende Nutzungszähler (zum Beispiel die Zahl der Anfragen und Kindle-Sendungen), um Tarifgrenzen anwenden zu können. Wird ein Code angefordert, entsteht ein Kontoeintrag für die Adresse; ein nie bestätigter Eintrag kann entfernt werden.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Kailangan lang ang account para sa mga hosted na serbisyo: byphil Cloud (mga summary nang walang sariling key), Kaivou Cloud (naka-encrypt na storage para sa iyong library) at Send to Kindle. Gumagana ang pag-sign in gamit ang iyong email address at isang one-time code, o sa app gamit ang Sign in with Apple. Iniimbak namin ang email address na iyon, ang status ng iyong plan o license at mga pangunahing usage counter (halimbawa ang bilang ng mga request at Kindle send) para mailapat namin ang mga limitasyon ng plan. Ang paghingi ng code ay lumilikha ng account entry para sa address; maaaring alisin ang isang hindi kailanman nakumpirma.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "f80ee48913c4345c1497e0682202940a1dd90185b1df8ba4ab6fec26d9191d35": {
+      "en": "Off until you add a place in Settings → Backup & sync. A place is a folder on a server you choose (Nextcloud or another WebDAV server, or an S3-compatible bucket such as AWS S3, Cloudflare R2 or Backblaze B2) or a folder on your own computer. We do not run these servers, we are not involved, and we never see what you put there. The one exception is Kaivou Cloud, described next, which we run.",
+      "translations": {
+        "de": {
+          "text": "Aus, bis du unter Einstellungen → Sichern & Synchronisieren einen Ort hinzufügst. Ein Ort ist ein Ordner auf einem Server deiner Wahl (Nextcloud oder ein anderer WebDAV-Server oder ein S3-kompatibler Bucket wie AWS S3, Cloudflare R2 oder Backblaze B2) oder ein Ordner auf deinem eigenen Computer. Wir betreiben diese Server nicht, sind nicht beteiligt und sehen nie, was du dort ablegst. Die einzige Ausnahme ist die im Folgenden beschriebene Kaivou Cloud, die wir betreiben.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Naka-off hangga't hindi ka nagdadagdag ng lugar sa Settings → Backup & sync. Ang lugar ay isang folder sa server na pinili mo (Nextcloud o ibang WebDAV server, o isang S3-compatible na bucket gaya ng AWS S3, Cloudflare R2 o Backblaze B2) o isang folder sa sarili mong computer. Hindi namin pinapatakbo ang mga server na ito, hindi kami kasangkot, at hindi namin kailanman nakikita ang inilalagay mo roon. Ang tanging eksepsiyon ay ang Kaivou Cloud, na ipinaliliwanag sa susunod, na kami ang nagpapatakbo.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "0fe4ee5bb59384ce527c6699169d36c4d55f276bac3c995f290b2eed0e3a14ac": {
+      "en": "Kaivou Cloud (optional, part of the Support Pass)",
+      "translations": {
+        "de": {
+          "text": "Kaivou Cloud (optional, Teil des Support Pass)",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Kaivou Cloud (opsyonal, bahagi ng Support Pass)",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "0c23d210bc06b71a9dde33e4a4db03286cfc4a121975b5e241c761d8111b1747": {
+      "en": "Off until you add it as a place. Kaivou Cloud is an encrypted place that we keep for you, so that you need no server of your own. It holds the same library as any encrypted place: articles, summaries, full texts, highlights, notes, collections, tags and your feed list.",
+      "translations": {
+        "de": {
+          "text": "Aus, bis du sie als Ort hinzufügst. Die Kaivou Cloud ist ein verschlüsselter Ort, den wir für dich vorhalten, sodass du keinen eigenen Server brauchst. Sie enthält dieselbe Bibliothek wie jeder verschlüsselte Ort: Artikel, Zusammenfassungen, Volltexte, Markierungen, Notizen, Sammlungen, Tags und deine Feedliste.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Naka-off hangga't hindi mo ito idinadagdag bilang lugar. Ang Kaivou Cloud ay isang naka-encrypt na lugar na iniingatan namin para sa iyo, para hindi mo kailangan ng sariling server. Hawak nito ang parehong library gaya ng anumang naka-encrypt na lugar: mga artikulo, summary, buong text, highlights, notes, collections, tags at ang listahan ng iyong feeds.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "854924043bce8d0b5ffbfe5a6c67595fe7a206932906636cb739cc8ee662c357": {
+      "en": "use the model you chose: the one set in Kaivou in Safari, a model server in your own network, the model on your device where the system offers one, or byphil Cloud with the Support Pass. Before the first text goes to a service on the internet, the app names the recipient and asks you.",
+      "translations": {
+        "de": {
+          "text": "nutzen das von dir gewählte Modell: das in Kaivou in Safari eingestellte, einen Modellserver in deinem eigenen Netzwerk, das Modell auf deinem Gerät, wo das System eines anbietet, oder byphil Cloud mit dem Support Pass. Bevor der erste Text an einen Dienst im Internet geht, nennt die App den Empfänger und fragt dich.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "ay gumagamit ng model na pinili mo: ang nakatakda sa Kaivou sa Safari, isang model server sa sarili mong network, ang model sa iyong device kung may iniaalok ang system, o byphil Cloud kasama ang Support Pass. Bago mapunta ang unang text sa isang serbisyo sa internet, pinapangalanan ng app ang tatanggap at tinatanong ka.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "2359a546f638023f1a11bec2921427db9d7238e8325174fd9b2c2f9f27b4e429": {
+      "en": "reaches only the place you connect: your own server, S3-compatible storage, a folder in Files or iCloud Drive (read only), or Kaivou Cloud. If you let the app remember the six words of your cloud library, they are stored in your iCloud Keychain, which Apple encrypts end to end.",
+      "translations": {
+        "de": {
+          "text": "erreicht nur den Ort, den du verbindest: deinen eigenen Server, S3-kompatiblen Speicher, einen Ordner in „Dateien“ oder iCloud Drive (nur lesend) oder die Kaivou Cloud. Lässt du die App die sechs Wörter deiner Cloud-Bibliothek merken, werden sie in deinem iCloud-Schlüsselbund gespeichert, den Apple Ende-zu-Ende verschlüsselt.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "ay umaabot lang sa lugar na ikinonekta mo: sarili mong server, S3-compatible na storage, isang folder sa Files o iCloud Drive (read only), o Kaivou Cloud. Kung hahayaan mong tandaan ng app ang anim na salita ng iyong cloud library, iniimbak ang mga ito sa iyong iCloud Keychain, na end-to-end na ine-encrypt ng Apple.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "749f4f116e25cacf89f3f7da30cb244a29d9ed7d201103bd779b67e60dfe1815": {
+      "en": "Its only network requests go to the AI provider you configured, the feeds you subscribed to, the pages you ask it to fetch, the servers you set up for library sync, backup or publishing, and (if you use them) the byphil backend for byphil Cloud, Kaivou Cloud, sign-in, license checks and Send to Kindle. The feedback form, if you open it, is hosted by Formbricks.",
+      "translations": {
+        "de": {
+          "text": "Die einzigen Netzwerkanfragen der Erweiterung gehen an den von dir eingerichteten KI-Anbieter, die abonnierten Feeds, die Seiten, die du abrufen lässt, die Server, die du für Bibliotheks-Sync, Sicherung oder Veröffentlichung eingerichtet hast, und (falls genutzt) das byphil-Backend für byphil Cloud, Kaivou Cloud, Anmeldung, Lizenzprüfung und An Kindle senden. Das Feedback-Formular wird, wenn du es öffnest, von Formbricks bereitgestellt.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Ang tanging network request nito ay napupunta sa AI provider na na-configure mo, sa feeds na naka-subscribe ka, sa mga page na pinakukuha mo rito, sa mga server na in-set up mo para sa library sync, backup o pag-publish, at (kung ginagamit mo) sa byphil backend para sa byphil Cloud, Kaivou Cloud, sign-in, license check at Send to Kindle. Ang feedback form, kung bubuksan mo ito, ay naka-host sa Formbricks.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "2889f40a194951a02b25c5b63adb99675aab0b4c2cf37423213ac6d45f50d986": {
+      "en": "Our byphil backend, its database and the Kaivou Cloud storage, hosted by IONOS SE in Germany — only if you sign in, use byphil Cloud, Kaivou Cloud or Send to Kindle.",
+      "translations": {
+        "de": {
+          "text": "Unser byphil-Backend, seine Datenbank und der Speicher der Kaivou Cloud, gehostet von der IONOS SE in Deutschland — nur wenn du dich anmeldest oder byphil Cloud, Kaivou Cloud oder An Kindle senden nutzt.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Ang aming byphil backend, ang database nito at ang Kaivou Cloud storage, na naka-host sa IONOS SE sa Germany — kung mag-sign in ka lang, o gagamit ng byphil Cloud, Kaivou Cloud o Send to Kindle.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "cd499afcb4f5484dc189ff8e7dfe551419f477268efa97edf9cee76c2a7a29e8": {
+      "en": "Since almost all of your data is stored locally on your own device, you already have direct control over it — you can view, export, or delete it at any time via the extension's Settings, or by uninstalling the extension. For any data we do hold on our servers (account and subscription data, usage counters and your encrypted Kaivou Cloud files), you can manage and export your account data, and delete your account (in the app under Settings, or at",
+      "translations": {
+        "de": {
+          "text": "Da fast alle deine Daten lokal auf deinem Gerät liegen, hast du unmittelbar die Kontrolle darüber — du kannst sie jederzeit über die Einstellungen der Erweiterung ansehen, exportieren oder löschen oder die Erweiterung deinstallieren. Die Daten, die auf unseren Servern liegen (Konto- und Abonnementdaten, Nutzungszähler und deine verschlüsselten Dateien in der Kaivou Cloud): Deine Kontodaten kannst du verwalten und exportieren und dein Konto löschen (in der App unter Einstellungen oder unter",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Dahil halos lahat ng iyong data ay lokal na naka-store sa sarili mong device, may direkta ka nang kontrol dito — maaari mo itong tingnan, i-export o burahin anumang oras sa Settings ng extension, o sa pag-uninstall ng extension. Para sa anumang data na hawak namin sa aming mga server (data ng account at subscription, usage counters at ang iyong naka-encrypt na Kaivou Cloud files), maaari mong pamahalaan at i-export ang data ng iyong account, at burahin ang iyong account (sa app sa ilalim ng Settings, o sa",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "186352a881d0550e2da1f74e5c317770702bc2a0f9c3da69a10e27c14a217bac": {
+      "en": "Microphone",
+      "translations": {
+        "de": {
+          "text": "Mikrofon",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Mikropono",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "7957e1ac921b1b17fdd341be95100262ed2ddb9f03ee0c0c3f2943336fced9f7": {
+      "en": "(only while you speak a note or record a voice memo): spoken notes are turned into text on your device; the sound is not kept. A voice memo is stored on your device. If you connected a library and let the app write to it, the memo is encrypted on your device and uploaded there with your notes. No recording is sent to an AI service, and we cannot listen to it.",
+      "translations": {
+        "de": {
+          "text": "(nur während du eine Notiz sprichst oder ein Sprachmemo aufnimmst): Gesprochene Notizen werden auf deinem Gerät in Text umgewandelt; der Ton wird nicht aufbewahrt. Ein Sprachmemo wird auf deinem Gerät gespeichert. Hast du eine Bibliothek verbunden und erlaubst der App, in sie zu schreiben, wird das Memo auf deinem Gerät verschlüsselt und mit deinen Notizen dorthin hochgeladen. Keine Aufnahme geht an einen KI-Dienst, und wir können sie nicht anhören.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "(habang nagsasalita ka lang ng note o nagre-record ng voice memo): ginagawang text sa iyong device ang mga sinabing note; hindi itinatago ang tunog. Naka-store sa iyong device ang voice memo. Kung may ikinonekta kang library at hinayaan mong magsulat dito ang app, ine-encrypt ang memo sa iyong device at ina-upload doon kasama ng iyong mga note. Walang recording na ipinapadala sa AI service, at hindi namin ito mapapakinggan.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "1355f3bab6c04277deb4e694b0c92d6ade6a8bdb8cfee1bc72aa91928adda260": {
+      "en": "(only while you speak a note or record a voice memo): spoken notes are turned into text on your device, on phones that can do this offline; the sound is not kept. A voice memo is stored on your phone; a recording you lock goes on while the app is in the background, and a notification shows it. If you connected a library, the memo is encrypted on your phone and uploaded there with your notes. No recording is sent to an AI service, and we cannot listen to it.",
+      "translations": {
+        "de": {
+          "text": "(nur während du eine Notiz sprichst oder ein Sprachmemo aufnimmst): Gesprochene Notizen werden auf deinem Gerät in Text umgewandelt, sofern dein Smartphone das offline kann; der Ton wird nicht aufbewahrt. Ein Sprachmemo wird auf deinem Smartphone gespeichert; eine eingerastete Aufnahme läuft weiter, während die App im Hintergrund ist, und eine Benachrichtigung zeigt das an. Hast du eine Bibliothek verbunden, wird das Memo auf deinem Smartphone verschlüsselt und mit deinen Notizen dorthin hochgeladen. Keine Aufnahme geht an einen KI-Dienst, und wir können sie nicht anhören.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "(habang nagsasalita ka lang ng note o nagre-record ng voice memo): ginagawang text sa iyong device ang mga sinabing note, sa mga phone na kayang gawin ito offline; hindi itinatago ang tunog. Naka-store sa iyong phone ang voice memo; ang recording na ni-lock mo ay nagpapatuloy habang nasa background ang app, at may notification na nagpapakita nito. Kung may ikinonekta kang library, ine-encrypt ang memo sa iyong phone at ina-upload doon kasama ng iyong mga note. Walang recording na ipinapadala sa AI service, at hindi namin ito mapapakinggan.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "b87d0d060c94a7975ed478ccf2a545295a7fdd01ed4621b3d8c93a6a6dec3872": {
+      "en": "The app for Android",
+      "translations": {
+        "de": {
+          "text": "Die App für Android",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Ang app para sa Android",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "be58765186f99299240030c2eb858ac171f3c01167e6f5ec37ba7e922a6d7978": {
+      "en": "Scanning a code",
+      "translations": {
+        "de": {
+          "text": "Einen Code scannen",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Pag-scan ng code",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "5e01f3551e46738a728f85821177665177681f9b8c234702486e7fab312de580": {
+      "en": "(only when you scan the code of your library): the app uses the Google code scanner, part of Google Play services, and needs no camera permission. The picture is processed on your device; we receive neither the picture nor any data about the scan. Google's scanning component sends Google technical data for diagnostics and usage analytics: device information (maker, model, system version), the app's name and version, installation identifiers and performance figures. See",
+      "translations": {
+        "de": {
+          "text": "(nur wenn du den Code deiner Bibliothek scannst): Die App nutzt den Google-Codescanner, einen Teil der Google Play-Dienste, und braucht keine Kameraberechtigung. Das Bild wird auf deinem Gerät verarbeitet; wir erhalten weder das Bild noch Daten über den Scan. Die Scan-Komponente von Google sendet technische Daten für Diagnose und Nutzungsanalyse an Google: Geräteinformationen (Hersteller, Modell, Systemversion), Name und Version der App, Installationskennungen und Leistungswerte. Siehe",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "(kapag ini-scan mo lang ang code ng iyong library): ginagamit ng app ang Google code scanner, na bahagi ng Google Play services, at hindi nito kailangan ng pahintulot sa camera. Pinoproseso ang larawan sa iyong device; hindi namin natatanggap ang larawan o anumang data tungkol sa pag-scan. Nagpapadala ang scanning component ng Google ng teknikal na data sa Google para sa diagnostics at usage analytics: impormasyon ng device (gumawa, modelo, bersyon ng system), pangalan at bersyon ng app, mga installation identifier at performance figures. Tingnan ang",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "807247304dcbf1abd58b785144241760339037154a5d3ae0c39d0c469e15abbc": {
+      "en": "Google's description",
+      "translations": {
+        "de": {
+          "text": "die Beschreibung von Google",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "paglalarawan ng Google",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "c3f716bf097ad7a2222c1155e176aa65263a63b48af74b5c210df4855dd6d0d5": {
+      "en": "Extra in your morning briefing",
+      "translations": {
+        "de": {
+          "text": "Extra in deinem Morgen-Briefing",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Dagdag sa iyong morning briefing",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "99d5fdc281e0aae43042e0c23e22d3d2ae2d8ede4442d915a3ad30351857b6a6": {
+      "en": "(off unless you set it up, needs byphil Cloud): the app sends the text you entered (or a default request for a fun fact), today's date and the language of the briefing to our backend, which relays them via OpenRouter to a model provider and returns the answer. For this extra our server's default model is used. Your feeds, article titles and reading list are not sent. The text is only relayed and not stored by us; we record the same usage figures as for any byphil Cloud request.",
+      "translations": {
+        "de": {
+          "text": "(aus, solange du es nicht einrichtest; braucht byphil Cloud): Die App sendet den von dir eingegebenen Text (oder eine Standardanfrage nach einer interessanten Tatsache), das heutige Datum und die Sprache des Briefings an unser Backend, das sie über OpenRouter an einen Modellanbieter weiterleitet und die Antwort zurückgibt. Für dieses Extra wird das Standardmodell unseres Servers verwendet. Deine Feeds, Artikeltitel und Leseliste werden nicht gesendet. Der Text wird nur weitergeleitet und von uns nicht gespeichert; wir erfassen dieselben Nutzungszahlen wie bei jeder Anfrage an byphil Cloud.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "(naka-off maliban kung i-set up mo, kailangan ng byphil Cloud): ipinapadala ng app ang text na inilagay mo (o isang default na hiling para sa isang nakakatuwang kaalaman), ang petsa ngayon at ang wika ng briefing sa aming backend, na nagpapasa ng mga ito sa pamamagitan ng OpenRouter sa isang model provider at nagbabalik ng sagot. Ginagamit para sa dagdag na ito ang default model ng aming server. Hindi ipinapadala ang iyong feeds, mga pamagat ng artikulo at reading list. Ipinapasa lang ang text at hindi namin ini-store; itinatala namin ang parehong usage figures gaya ng sa anumang byphil Cloud request.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "e751e161761a17915c0a13a0645423e9f72bcb27897b1fea32af3e09f1197b67": {
+      "en": "Model on your phone",
+      "translations": {
+        "de": {
+          "text": "Modell auf deinem Smartphone",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Model sa iyong phone",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "b265cb44fca0a11647147516a21f607a346fe3923ba52e29de09a7a43a292db2": {
+      "en": "(only if you download one): the model file is loaded from Hugging Face (huggingface.co), which receives your IP address and the technical data of the download. Your text is then processed on your phone.",
+      "translations": {
+        "de": {
+          "text": "(nur wenn du eines herunterlädst): Die Modelldatei wird von Hugging Face (huggingface.co) geladen, das dabei deine IP-Adresse und die technischen Daten des Downloads erhält. Dein Text wird danach auf deinem Smartphone verarbeitet.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "(kung magda-download ka lang nito): nilo-load ang model file mula sa Hugging Face (huggingface.co), na nakakatanggap ng iyong IP address at ng teknikal na data ng download. Pagkatapos ay sa iyong phone na pinoproseso ang iyong text.",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "151f8368fcf4c147ae8a4e8a85ff45074259dfbb5cdf0c3feb6dcdbfdea181e5": {
+      "en": "declarativeNetRequestWithHostAccess",
+      "translations": {
+        "de": {
+          "text": "declarativeNetRequestWithHostAccess",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "declarativeNetRequestWithHostAccess",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "a89d820945004239493ad1973e73f309ca66f62af50b93ce3944f610c262f9c7": {
+      "en": "Reach a model server on your own computer (for example Ollama): sets the origin header of the extension's own requests to localhost. Web pages are not affected",
+      "translations": {
+        "de": {
+          "text": "Einen Modellserver auf deinem eigenen Computer erreichen (zum Beispiel Ollama): setzt den Origin-Header der eigenen Anfragen der Erweiterung an localhost. Webseiten sind nicht betroffen",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Maabot ang isang model server sa sarili mong computer (halimbawa Ollama): itinatakda ang origin header ng sariling mga request ng extension papunta sa localhost. Hindi apektado ang mga web page",
+          "translatedAt": "2026-12-27T04:45:37.145Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "a46d30a40f61ff2d85b24213760fe7a1034a513a7e86e315c603645d4c45721b": {
+      "en": "Get the iPhone and iPad app",
+      "translations": {
+        "de": {
+          "text": "Die App für iPhone und iPad holen",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "fr": {
+          "text": "Obtenir l’app pour iPhone et iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "es": {
+          "text": "Obtener la app para iPhone y iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "pt": {
+          "text": "Baixar o app para iPhone e iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "it": {
+          "text": "Scarica l’app per iPhone e iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "nl": {
+          "text": "Download de app voor iPhone en iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "ja": {
+          "text": "iPhone・iPad アプリを入手",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "zh": {
+          "text": "获取 iPhone 和 iPad 应用",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "zh-TW": {
+          "text": "取得 iPhone 和 iPad App",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "ko": {
+          "text": "iPhone·iPad 앱 받기",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "hi": {
+          "text": "iPhone और iPad ऐप पाएँ",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "vi": {
+          "text": "Tải ứng dụng cho iPhone và iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "ru": {
+          "text": "Скачать приложение для iPhone и iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "uk": {
+          "text": "Завантажити застосунок для iPhone та iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "tr": {
+          "text": "iPhone ve iPad uygulamasını edin",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "id": {
+          "text": "Dapatkan aplikasi untuk iPhone dan iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "pl": {
+          "text": "Pobierz aplikację na iPhone’a i iPada",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "th": {
+          "text": "รับแอปสำหรับ iPhone และ iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "ar": {
+          "text": "احصل على تطبيق iPhone وiPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "sv": {
+          "text": "Hämta appen för iPhone och iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "da": {
+          "text": "Hent appen til iPhone og iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "no": {
+          "text": "Hent appen for iPhone og iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "fi": {
+          "text": "Hanki iPhone- ja iPad-sovellus",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Kunin ang app para sa iPhone at iPad",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "7a646a9704319417d0174478b380660b923d1867476851cb5edddd6c72aeb4c0": {
+      "en": "Android 8 or newer · free and open source · needs the browser extension · iPhone and iPad: App Store, not yet in the EU",
+      "translations": {
+        "de": {
+          "text": "Android 8 oder neuer · kostenlos und Open Source · braucht die Browser-Erweiterung · iPhone und iPad: App Store, in der EU noch nicht verfügbar",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "fr": {
+          "text": "Android 8 ou plus récent · gratuit et open source · nécessite l’extension de navigateur · iPhone et iPad : App Store, pas encore dans l’UE",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "es": {
+          "text": "Android 8 o posterior · gratis y de código abierto · requiere la extensión del navegador · iPhone y iPad: App Store, aún no disponible en la UE",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "pt": {
+          "text": "Android 8 ou mais recente · grátis e de código aberto · requer a extensão do navegador · iPhone e iPad: App Store, ainda não disponível na UE",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "it": {
+          "text": "Android 8 o successivo · gratuita e open source · richiede l’estensione del browser · iPhone e iPad: App Store, non ancora disponibile nell’UE",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "nl": {
+          "text": "Android 8 of nieuwer · gratis en open source · vereist de browserextensie · iPhone en iPad: App Store, nog niet in de EU",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "ja": {
+          "text": "Android 8 以降 · 無料でオープンソース · ブラウザ拡張機能が必要 · iPhone・iPad：App Store で配信中（EU ではまだ未提供）",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "zh": {
+          "text": "Android 8 或更高版本 · 免费且开源 · 需要浏览器扩展 · iPhone 和 iPad：App Store，欧盟地区暂未上架",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "zh-TW": {
+          "text": "Android 8 或更新版本 · 免費且開源 · 需要瀏覽器擴充功能 · iPhone 和 iPad：App Store，歐盟地區尚未上架",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "ko": {
+          "text": "Android 8 이상 · 무료 오픈소스 · 브라우저 확장 프로그램 필요 · iPhone·iPad: App Store, EU에서는 아직 이용할 수 없음",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "hi": {
+          "text": "Android 8 या नया · मुफ़्त और ओपन सोर्स · ब्राउज़र एक्सटेंशन ज़रूरी · iPhone और iPad: App Store, EU में अभी उपलब्ध नहीं",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "vi": {
+          "text": "Android 8 trở lên · miễn phí và mã nguồn mở · cần tiện ích mở rộng trình duyệt · iPhone và iPad: App Store, chưa có tại EU",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "ru": {
+          "text": "Android 8 или новее · бесплатно, с открытым кодом · нужно расширение для браузера · iPhone и iPad: App Store, в ЕС пока недоступно",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "uk": {
+          "text": "Android 8 або новіший · безплатно, з відкритим кодом · потрібне розширення для браузера · iPhone та iPad: App Store, у ЄС поки недоступно",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "tr": {
+          "text": "Android 8 veya üzeri · ücretsiz ve açık kaynak · tarayıcı uzantısı gerekir · iPhone ve iPad: App Store, AB’de henüz yok",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "id": {
+          "text": "Android 8 atau lebih baru · gratis dan open source · memerlukan ekstensi browser · iPhone dan iPad: App Store, belum tersedia di UE",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "pl": {
+          "text": "Android 8 lub nowszy · bezpłatnie i open source · wymaga rozszerzenia przeglądarki · iPhone i iPad: App Store, w UE jeszcze niedostępne",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "th": {
+          "text": "Android 8 ขึ้นไป · ฟรีและโอเพนซอร์ส · ต้องใช้ส่วนขยายเบราว์เซอร์ · iPhone และ iPad: App Store (ยังไม่เปิดให้บริการใน EU)",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "ar": {
+          "text": "Android 8 أو أحدث · مجاني ومفتوح المصدر · يتطلب إضافة المتصفح · iPhone وiPad: App Store، غير متاح في الاتحاد الأوروبي بعد",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "sv": {
+          "text": "Android 8 eller senare · gratis och öppen källkod · kräver webbläsartillägget · iPhone och iPad: App Store, ännu inte i EU",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "da": {
+          "text": "Android 8 eller nyere · gratis og open source · kræver browserudvidelsen · iPhone og iPad: App Store, endnu ikke i EU",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "no": {
+          "text": "Android 8 eller nyere · gratis og åpen kildekode · krever nettleserutvidelsen · iPhone og iPad: App Store, ikke i EU ennå",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "fi": {
+          "text": "Android 8 tai uudempi · ilmainen ja avoin lähdekoodi · vaatii selainlaajennuksen · iPhone ja iPad: App Store, ei vielä EU:ssa",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Android 8 o mas bago · libre at open source · kailangan ang browser extension · iPhone at iPad: App Store, wala pa sa EU",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        }
+      }
+    },
+    "6b8627895ebd9c013a90f040e68ac0e801147c128cdc4e10cf92c73915c7d967": {
+      "en": "Use the browser extension, native side panel or bookmarklet. An Android companion adds links from your phone; the iPhone and iPad app is in the App Store (not yet in the EU).",
+      "translations": {
+        "de": {
+          "text": "Nutze die Browser-Erweiterung, die native Seitenleiste oder das Bookmarklet. Eine Android-Companion-App legt Links von deinem Handy ab; die App für iPhone und iPad gibt es im App Store (in der EU noch nicht).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "fr": {
+          "text": "Utilisez l’extension de navigateur, le panneau latéral natif ou le bookmarklet. Une application compagnon Android ajoute des liens depuis votre téléphone ; l’app pour iPhone et iPad est sur l’App Store (pas encore dans l’UE).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "es": {
+          "text": "Usa la extensión del navegador, el panel lateral nativo o el bookmarklet. Una app complementaria para Android añade enlaces desde tu teléfono; la app para iPhone y iPad está en el App Store (aún no en la UE).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "pt": {
+          "text": "Use a extensão do navegador, o painel lateral nativo ou o bookmarklet. Um app complementar para Android adiciona links do seu celular; o app para iPhone e iPad está na App Store (ainda não na UE).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "it": {
+          "text": "Usa l’estensione del browser, il pannello laterale nativo o il bookmarklet. Un’app companion per Android aggiunge link dal telefono; l’app per iPhone e iPad è sull’App Store (non ancora nell’UE).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "nl": {
+          "text": "Gebruik de browserextensie, het native zijpaneel of de bookmarklet. Een Android-companionapp voegt links vanaf je telefoon toe; de app voor iPhone en iPad staat in de App Store (nog niet in de EU).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "ja": {
+          "text": "ブラウザ拡張機能、ネイティブのサイドパネル、またはブックマークレットをお使いください。Android 用コンパニオンアプリはスマートフォンからリンクを追加できます。iPhone・iPad 用アプリは App Store にあります（EU ではまだ未提供）。",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "zh": {
+          "text": "使用浏览器扩展、原生侧边栏或书签小工具。Android 配套应用可从手机添加链接；iPhone 和 iPad 应用已在 App Store 上架（欧盟地区暂未上架）。",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "zh-TW": {
+          "text": "使用瀏覽器擴充功能、原生側邊欄或書籤小工具。Android 配套 App 可從手機加入連結；iPhone 和 iPad App 已在 App Store 上架（歐盟地區尚未上架）。",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "ko": {
+          "text": "브라우저 확장 프로그램, 기본 사이드 패널 또는 북마클릿을 사용하세요. Android 컴패니언 앱은 휴대폰에서 링크를 추가해 줍니다. iPhone·iPad 앱은 App Store에서 받을 수 있습니다(EU에서는 아직 불가).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "hi": {
+          "text": "ब्राउज़र एक्सटेंशन, नेटिव साइड पैनल या बुकमार्कलेट का उपयोग करें। Android कंपेनियन ऐप आपके फ़ोन से लिंक जोड़ता है; iPhone और iPad ऐप App Store पर है (EU में अभी नहीं)।",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "vi": {
+          "text": "Dùng tiện ích mở rộng trình duyệt, bảng bên gốc hoặc bookmarklet. Ứng dụng đồng hành Android thêm liên kết từ điện thoại của bạn; ứng dụng cho iPhone và iPad có trên App Store (chưa có tại EU).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "ru": {
+          "text": "Используйте расширение для браузера, встроенную боковую панель или букмарклет. Приложение-компаньон для Android добавляет ссылки с телефона; приложение для iPhone и iPad есть в App Store (в ЕС пока нет).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "uk": {
+          "text": "Використовуйте розширення для браузера, вбудовану бічну панель або букмарклет. Застосунок-компаньйон для Android додає посилання з телефона; застосунок для iPhone та iPad є в App Store (у ЄС поки немає).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "tr": {
+          "text": "Tarayıcı uzantısını, yerel yan paneli veya yer imi aracını kullanın. Android yardımcı uygulaması telefonunuzdan bağlantı ekler; iPhone ve iPad uygulaması App Store’da (AB’de henüz yok).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "id": {
+          "text": "Gunakan ekstensi browser, panel samping bawaan, atau bookmarklet. Aplikasi pendamping Android menambahkan tautan dari ponsel Anda; aplikasi untuk iPhone dan iPad ada di App Store (belum di UE).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "pl": {
+          "text": "Użyj rozszerzenia przeglądarki, natywnego panelu bocznego lub bookmarkletu. Aplikacja towarzysząca na Androida dodaje linki z telefonu; aplikacja na iPhone’a i iPada jest w App Store (w UE jeszcze nie).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "th": {
+          "text": "ใช้ส่วนขยายเบราว์เซอร์ แผงด้านข้างแบบเนทีฟ หรือบุ๊กมาร์กเล็ต แอปเสริมบน Android จะเพิ่มลิงก์จากโทรศัพท์ของคุณ ส่วนแอปสำหรับ iPhone และ iPad มีบน App Store (ยังไม่มีใน EU)",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "ar": {
+          "text": "استخدم إضافة المتصفح أو اللوحة الجانبية الأصلية أو البوكماركلت. يضيف تطبيق Android المرافق الروابط من هاتفك، وتطبيق iPhone وiPad متوفر على App Store (غير متاح في الاتحاد الأوروبي بعد).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "sv": {
+          "text": "Använd webbläsartillägget, den inbyggda sidopanelen eller bokmärkeslänken. En Android-följeslagare lägger till länkar från din telefon; appen för iPhone och iPad finns i App Store (ännu inte i EU).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "da": {
+          "text": "Brug browserudvidelsen, det indbyggede sidepanel eller bookmarkletten. En Android-ledsagerapp tilføjer links fra din telefon; appen til iPhone og iPad findes i App Store (endnu ikke i EU).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "no": {
+          "text": "Bruk nettleserutvidelsen, det innebygde sidepanelet eller bokmerkeletten. En Android-følgeapp legger til lenker fra telefonen din; appen for iPhone og iPad finnes i App Store (ikke i EU ennå).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "fi": {
+          "text": "Käytä selainlaajennusta, natiivia sivupaneelia tai kirjanmerkkiä. Androidin kumppanisovellus lisää linkkejä puhelimestasi; iPhone- ja iPad-sovellus löytyy App Storesta (ei vielä EU:ssa).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        },
+        "fil": {
+          "text": "Gamitin ang browser extension, ang native na side panel, o ang bookmarklet. Nagdaragdag ang Android companion app ng mga link mula sa telepono mo; nasa App Store ang app para sa iPhone at iPad (wala pa sa EU).",
+          "translatedAt": "2026-12-27T04:48:22.062Z",
+          "model": "claude-opus-5-6"
+        }
+      }
     }
   }
 }

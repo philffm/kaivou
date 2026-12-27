@@ -216,7 +216,7 @@ function setBilling(period) {
   requestAnimationFrame(function () { setTimeout(function () { banner.classList.add('is-in'); }, 400); });
 })();
 
-/* ── Bookmarklet generator (BYOK + byPhil Cloud) ────────────────── */
+/* ── Bookmarklet generator (BYOK + byphil Cloud) ────────────────── */
 (function () {
   var card = document.getElementById('bookmarkletCard');
   if (!card) return;
@@ -324,7 +324,7 @@ function setBilling(period) {
     els.output.hidden = true;
     // The generation form (prompt, share options, generate) shows
     // immediately in BYOK mode, but only after the user connects via
-    // byPhil Cloud.
+    // byphil Cloud.
     els.config.hidden = next === 'cloud' && !getToken();
   }
 
@@ -356,7 +356,7 @@ function setBilling(period) {
     els.cloudStatus.style.color = isError ? 'var(--danger)' : '';
   }
 
-  // Fetch the available byPhil Cloud models and populate the dropdown.
+  // Fetch the available byphil Cloud models and populate the dropdown.
   // Mirrors the extension's settingsManager: GET /v1/projects/ai_summary_helper/models
   // returns { success, models: [{ id, name, context }] }.
   function loadCloudModels() {
@@ -393,7 +393,7 @@ function setBilling(period) {
       els.cloudConnected.hidden = false;
       els.cloudEmailLabel.textContent = email;
       loadCloudModels();
-      // Reveal the generation form once connected via byPhil Cloud.
+      // Reveal the generation form once connected via byphil Cloud.
       if (mode === 'cloud') els.config.hidden = false;
     } else {
       els.cloudAuth.hidden = false;
@@ -427,7 +427,7 @@ function setBilling(period) {
     } catch (e) {}
   })();
 
-  // ── byPhil Cloud OTP flow ───────────────────────────────────────
+  // ── byphil Cloud OTP flow ───────────────────────────────────────
   els.cloudSendCode.addEventListener('click', async function () {
     var email = els.cloudEmail.value.trim();
     if (!email) { setCloudStatus('Enter your email first.', true); return; }
@@ -568,7 +568,7 @@ function setBilling(period) {
     } catch (e) {}
   })();
 
-  // Initialize the default mode (byPhil Cloud) and its panel visibility.
+  // Initialize the default mode (byphil Cloud) and its panel visibility.
   setMode('cloud');
 
   refreshCloudAuth();
@@ -588,7 +588,7 @@ function setBilling(period) {
 
     if (mode === 'cloud') {
       var token = getToken();
-      if (!token) { alert('Connect your byPhil account first.'); return null; }
+      if (!token) { alert('Connect your byphil account first.'); return null; }
       isCloud = true;
       apiUrl = API_BASE + '/v1/projects/ai_summary_helper/chat';
       modelIdentifier = els.cloudModel.value || 'google/gemini-3.8-flash';
@@ -618,7 +618,7 @@ function setBilling(period) {
     var kindleEmail = els.kindleEmail.value.trim();
     var localSendIp = els.localSendIp.value.trim();
     if (shareKindle) {
-      if (!isCloud) { alert('Send to Kindle requires a byPhil Cloud connection.'); return null; }
+      if (!isCloud) { alert('Send to Kindle requires a byphil Cloud connection.'); return null; }
       if (!kindleEmail) { alert('Enter your Kindle email.'); return null; }
     }
     if (shareLocalSend && !localSendIp) { alert('Enter your LocalSend IP.'); return null; }
@@ -631,7 +631,7 @@ function setBilling(period) {
     //   3. Parses the SSE stream from response.text() (works in any browser,
     //      unlike WebExtension-only TextDecoder/getReader()).
     //   4. Always inserts the summary on the page, then optionally shares it
-    //      via the system share sheet, Kindle (byPhil Cloud proxy), or
+    //      via the system share sheet, Kindle (byphil Cloud proxy), or
     //      LocalSend (direct P2P).
     var code = [
       '(function(){',
@@ -764,7 +764,7 @@ function setBilling(period) {
     var href = buildBookmarklet();
     if (!href) return;
     els.link.href = href;
-    els.link.textContent = '🪄 AI Summary (' + (mode === 'cloud' ? 'byPhil Cloud' : els.provider.value) + ')';
+    els.link.textContent = '🪄 AI Summary (' + (mode === 'cloud' ? 'byphil Cloud' : els.provider.value) + ')';
     els.output.hidden = false;
     window.aishTrack && window.aishTrack('Bookmarklet', 'generate', mode === 'cloud' ? 'cloud' : els.provider.value);
   });
