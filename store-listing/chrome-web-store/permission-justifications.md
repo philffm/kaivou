@@ -38,6 +38,9 @@ Paste each text into the matching field. Checked against `plugin/platforms/chrom
 **alarms**
 > Wakes the service worker at the times the user set: reminders for saved articles, the optional background refresh of subscribed RSS feeds (every 15 minutes to 6 hours) and the phone-inbox check. No alarms run for tracking or advertising.
 
+**declarativeNetRequestWithHostAccess**
+> Lets the user summarize with a model that runs on their own computer (Ollama, LM Studio, llama.cpp, Jan). These local servers often answer only requests whose Origin header is a localhost page. The extension sets that header to http://127.0.0.1 for its own requests to 127.0.0.1 and localhost on ports 11434, 1234, 8080 and 1337. The rules are session rules, limited to requests that belong to no tab, so web pages are not affected. Nothing is blocked, redirected or read, and no other address is touched.
+
 **bookmarks (optional permission)**
 > Used only when the user chooses "Save in browser bookmarks" in the reading view. It is an optional permission: the browser asks at that moment, never at install. The extension then adds or updates one bookmark for the article being read, in its own folder named "AI Summary Helper"; that bookmark opens the article in the reading view, at the place the user bookmarked. It only looks for and changes its own folder by name. It does not read, list or send the user's other bookmarks, and nothing leaves the device.
 

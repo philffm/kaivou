@@ -11,7 +11,7 @@ npm ci
 npm run build        # plugin/src → plugin/dev/aish-extension-chrome (also build:firefox, build:android, build:ios)
 npm test             # only the tests your change can reach (import graph), quiet: failures + one summary line
 npm run lint         # eslint plugin/src
-npm run size         # where the package bytes go (see plugin/SIZE_AUDIT.md for the optimisation backlog)
+npm run size         # where the package bytes go
 ```
 
 **Which test command when**
@@ -48,7 +48,7 @@ Scope: what changed for the user, in one line
 - **No framework.** Build DOM with `modules/dom.js` (`el(...)`); anything page-, feed- or model-derived that reaches `innerHTML` goes through `escapeHtml` / `cleanUntrustedHtml` (`modules/textUtils.js`). Prefer `textContent`.
 - **Strings:** wrap user-visible text in `T('English text')` (the English text is the key). Add the new strings to all locales: `node scripts/feed-i18n.mjs extract`, translate, `merge <dir>`. Missing translations do not fail a pull request; `test60` (an audit) and the release gate require every locale to be complete.
 - **Storage keys** are defined once in `modules/storageKeys.js`; after editing run `node plugin/scripts/sync-storage-keys.mjs` (the service worker has a generated copy).
-- **Styles:** use the tokens in `styles.css` (colours, radii, font sizes, spacing); no hard-coded colours in new CSS or inline styles. See `plugin/STYLE_AUDIT.md`.
+- **Styles:** use the tokens in `styles.css` (colours, radii, font sizes, spacing); no hard-coded colours in new CSS or inline styles. See `design-system/README.md`.
 - **Tests:** add a `plugin/tests/testNN.mjs` for new behaviour (first comment line = what it covers). A fix should come with a test that fails without it.
 - **Privacy policy:** edit `site-src/pages/privacy.html`, then `npm run privacy:build` to refresh `privacy.md` and `plugin/src/privacy.md`.
 - Keep pull requests small and focused; describe what changed and how you checked it.

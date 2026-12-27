@@ -1,3 +1,63 @@
+# Architecture
+
+Two parts: the product (this overview) and the website (from "Site architecture and localization" on). Details of the
+extension are in the [readme](readme.md#architecture), the file formats in [plugin/formats](plugin/formats/README.md).
+
+## System overview
+
+```mermaid
+flowchart TB
+  subgraph device["Your devices"]
+    ext["Browser extension<br/>plugin/"]
+    ios["iPhone and iPad app<br/>mobile/ios"]
+    and["Android app<br/>mobile/android"]
+    ko["KOReader plugin<br/>koreader/"]
+    mcp["MCP relay<br/>mcp/"]
+    ai["AI app on the computer"]
+  end
+  place[("Library place, encrypted<br/>WebDAV, S3, folder or byphil Cloud")]
+  llm["AI provider or local model"]
+  cloud["byphil backend<br/>separate repository"]
+  ext <--> place
+  ios <--> place
+  and <--> place
+  ko <--> place
+  ext --> llm
+  ios --> llm
+  and --> llm
+  ext --> cloud
+  ios --> cloud
+  and --> cloud
+  ai --> mcp
+  mcp <--> ext
+```
+
+| Part | Language | Sync engine | Shares code with the extension |
+| --- | --- | --- | --- |
+| `plugin/` | JavaScript, no framework, MV3 | the reference (`src/modules/sync*.js`) | – |
+| `mobile/ios` | Swift; the extension's Safari build is inside | the extension's modules in JavaScriptCore | yes, `js/appSync.js` |
+| `mobile/android` | Kotlin, Compose | its own, checked against shared vectors | no |
+| `koreader/` | Lua | its own, checked against shared vectors | no |
+| `mcp/` | Node, published to npm | none; asks the extension | no |
+
+A change to sync, stamps or encryption therefore touches three engines: JavaScript, Kotlin and Lua. Start with
+[library-sync-v1.md](plugin/formats/library-sync-v1.md) and the shared vector.
+
+## Trust boundaries
+
+| Boundary | What is not trusted | What guards it |
+| --- | --- | --- |
+| Web page → extension | page scripts, page text, a content script in a taken-over page | `MESSAGE_HANDLERS` in `background.js`: every action says who may call it (`ext`, `page`, `any`) and checks its payload; frames need a token (`sidebarChannel.js`) |
+| Page, feed or model text → our UI | all of it | `escapeHtml`, `cleanUntrustedHtml`, the model output sanitizer; the lint rule `no-unsanitized` is an error |
+| Library place → device | the server and everything on it | AES-256-GCM; the file name must belong to the record; a deletion guard |
+| Other local programs → MCP relay | every local process and web page | loopback only, origin check, pairing token, rate limit; excluded tags are never sent |
+| Device storage | other apps | keys never sync and are left out of backups; iOS keychain; Android: private storage, session sealed with the Keystore |
+
+Article text goes to the AI provider the person chose, and to nobody else. Treat what comes back as untrusted: the article
+may have contained instructions for the model.
+
+---
+
 # Site architecture and localization
 
 This document describes how the public site is authored, assembled, localized and

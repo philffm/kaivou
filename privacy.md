@@ -98,6 +98,7 @@ Your library, notes, highlights, feeds and settings are stored on your device; t
 - **Summaries and questions** use the model you chose: the one set in Kaivou in Safari, a model server in your own network, the model on your device where the system offers one, or byphil Cloud with the Support Pass. Before the first text goes to a service on the internet, the app names the recipient and asks you.
 - **Reading aloud** uses the voices of your device, and the **wake alarm** is set on your device.
 - **Camera** (only when you scan a code): it reads the code of your library on your device. No picture is stored or sent.
+- **Microphone** (only while you speak a note or record a voice memo): spoken notes are turned into text on your device; the sound is not kept. A voice memo is stored on your device. If you connected a library and let the app write to it, the memo is encrypted on your device and uploaded there with your notes. No recording is sent to an AI service, and we cannot listen to it.
 - **Sync** reaches only the place you connect: your own server, S3-compatible storage, a folder in Files or iCloud Drive (read only), or Kaivou Cloud. If you let the app remember the six words of your cloud library, they are stored in your iCloud Keychain, which Apple encrypts end to end.
 
 ### Signing in with Apple and buying in the app
@@ -113,6 +114,7 @@ Off by default. When you turn on Settings → AI apps (MCP), AI apps on your com
 
 - **Scanning a code** (only when you scan the code of your library): the app uses the Google code scanner, part of Google Play services, and needs no camera permission. The picture is processed on your device; we receive neither the picture nor any data about the scan. Google's scanning component sends Google technical data for diagnostics and usage analytics: device information (maker, model, system version), the app's name and version, installation identifiers and performance figures. See [Google's description](https://developers.google.com/ml-kit/android-data-disclosure).
 - **Extra in your morning briefing** (off unless you set it up, needs byphil Cloud): the app sends the text you entered (or a default request for a fun fact), today's date and the language of the briefing to our backend, which relays them via OpenRouter to a model provider and returns the answer. For this extra our server's default model is used. Your feeds, article titles and reading list are not sent. The text is only relayed and not stored by us; we record the same usage figures as for any byphil Cloud request.
+- **Microphone** (only while you speak a note or record a voice memo): spoken notes are turned into text on your device, on phones that can do this offline; the sound is not kept. A voice memo is stored on your phone; a recording you lock goes on while the app is in the background, and a notification shows it. If you connected a library, the memo is encrypted on your phone and uploaded there with your notes. No recording is sent to an AI service, and we cannot listen to it.
 - **Model on your phone** (only if you download one): the model file is loaded from Hugging Face (huggingface.co), which receives your IP address and the technical data of the download. Your text is then processed on your phone.
 
 ## Analytics & cookies
@@ -141,7 +143,7 @@ Only functional preferences, never for tracking: `aish_analytics` (your opt-out 
 
 ### Fonts & external resources
 
-Fonts (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) are served from this site itself, so your IP address is not passed to Google or any font provider just by visiting. The only external requests are links you click, and the optional byPhil account / Stripe checkout pages you choose to open.
+Fonts (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) are served from this site itself, so your IP address is not passed to Google or any font provider just by visiting. The only external requests are links you click, and the optional byphil account / Stripe checkout pages you choose to open.
 
 ## Legal bases and retention
 
@@ -170,6 +172,7 @@ You can export your account data and delete your account at any time at [byphil.
 | `tabs` | Close the tab automatically after "Summarize & Close" |
 | `sidePanel` | Support Chrome's native side panel as a viewing option |
 | `scripting` | Inject the content script needed to read and summarize a page |
+| `declarativeNetRequestWithHostAccess` | Reach a model server on your own computer (for example Ollama): sets the origin header of the extension's own requests to localhost. Web pages are not affected |
 | `offscreen`, `tts` | Play podcast audio and read summaries aloud in the background while the popup is closed |
 | File System Access (chosen folder) | Only when you pick a folder on your computer as a sync or backup place; the browser asks for your permission and only that folder is reachable |
 | `unlimitedStorage` | Keep a large local archive of articles and highlights without hitting the default storage quota |

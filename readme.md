@@ -74,7 +74,7 @@ The images (and the same set in 8 more languages) live in [`assets/press/`](asse
 - **Export.** Markdown and Obsidian export alongside Send to Kindle and LocalSend.
 - **On your phone and your e-reader.** The Android companion (APK in the [latest release](https://github.com/philffm/kaivo/releases/latest)) shares links, reads your feeds and the articles you send. The [KOReader plugin](koreader/README.md) puts your library on an e-reader as one EPUB per article, with your highlights and notes in step.
 
-> **How sending works.** *Send to Kindle* goes through the byPhil backend, because Amazon only accepts documents by email from approved senders: add `kindle@byphil.eu` to your approved senders in your Amazon account. The free tier includes 3 Kindle sends; unlimited Kindle sends require the [Support Pass](https://byphil.eu/#pass). *LocalSend* (and the system share sheet, e.g. AirDrop) is direct: the file goes from your browser to the device you pick, works with any device running a LocalSend-compatible app, and never touches our server. See the [privacy policy](privacy.md).
+> **How sending works.** *Send to Kindle* goes through the byphil backend, because Amazon only accepts documents by email from approved senders: add `kindle@byphil.eu` to your approved senders in your Amazon account. The free tier includes 3 Kindle sends; unlimited Kindle sends require the [Support Pass](https://byphil.eu/#pass). *LocalSend* (and the system share sheet, e.g. AirDrop) is direct: the file goes from your browser to the device you pick, works with any device running a LocalSend-compatible app, and never touches our server. See the [privacy policy](privacy.md).
 
 <a href="https://www.producthunt.com/posts/ai-summary-helper?embed=true&utm_source=badge-featured&utm_medium=badge&utm_souce=badge-ai&#0045;summary&#0045;helper" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=461601&theme=dark" alt="Kaivou on Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a>
 
@@ -94,7 +94,7 @@ The images (and the same set in 8 more languages) live in [`assets/press/`](asse
 | DeepSeek | ✅ | ✅ |
 | Gemini | ✅ | ✅ |
 | Ollama (Local) | ✅ | ✅ |
-| byPhil Cloud (no API key) | ✅ | ✅ |
+| byphil Cloud (no API key) | ✅ | ✅ |
 | Custom Prompt | ✅ | ✅ Base + custom prompt per request|
 | Cross Platform | ✅ | ❌|
 | Text Highlighting | ❌ | ✅ |
@@ -117,7 +117,7 @@ npm run lint           # eslint plugin/src
 node scripts/feed-i18n.mjs check   # every UI string translated in every locale
 ```
 
-Pull requests run lint and the affected tests in CI (`main`, tags and a nightly run everything incl. the translation check); see [CONTRIBUTING.md](CONTRIBUTING.md) for conventions and [SECURITY.md](SECURITY.md) to report vulnerabilities. The privacy policy lives in `site-src/pages/privacy.html`; after editing it run `npm run privacy:build` to refresh the Markdown copies. Product and code audits: [`plugin/PRODUCT_AUDIT.md`](plugin/PRODUCT_AUDIT.md), [`plugin/PROJECT_AUDIT.md`](plugin/PROJECT_AUDIT.md), [`plugin/STYLE_AUDIT.md`](plugin/STYLE_AUDIT.md).
+Pull requests run lint and the affected tests in CI (`main`, tags and a nightly run everything incl. the translation check); see [CONTRIBUTING.md](CONTRIBUTING.md) for conventions and [SECURITY.md](SECURITY.md) to report vulnerabilities. The privacy policy lives in `site-src/pages/privacy.html`; after editing it run `npm run privacy:build` to refresh the Markdown copies. Open points on UX, architecture and security: [AUDIT.md](AUDIT.md).
 
 Load `plugin/dev/aish-extension-chrome/` via `chrome://extensions` → **Developer mode** → **Load unpacked**. The extension is vanilla ES modules, no framework and no bundler. The marketing site is plain HTML assembled by `npm run site:build` from `site-src/`.
 
@@ -163,7 +163,7 @@ Checklist (what is known to differ on Safari / iOS):
 
 ### Bookmarklet Generator
 
-The bookmarklet generator lives on its own page: [kaivou.byphil.eu/bookmarklet.html](https://kaivou.byphil.eu/bookmarklet.html) (the landing page only teases it). It supports both **byPhil Cloud** (email magic-code login, no API key) and **bring-your-own-key** providers (OpenAI, DeepSeek, Mistral, Gemini, Ollama). The generated bookmarklet always inserts the summary on the page and can optionally share it via the system share sheet, Send to Kindle (byPhil Cloud proxy), or Send to LocalSend (direct P2P). It also checks `bookmarklet-version.json` on each run and warns when it is outdated.
+The bookmarklet generator lives on its own page: [kaivou.byphil.eu/bookmarklet.html](https://kaivou.byphil.eu/bookmarklet.html) (the landing page only teases it). It supports both **byphil Cloud** (email magic-code login, no API key) and **bring-your-own-key** providers (OpenAI, DeepSeek, Mistral, Gemini, Ollama). The generated bookmarklet always inserts the summary on the page and can optionally share it via the system share sheet, Send to Kindle (byphil Cloud proxy), or Send to LocalSend (direct P2P). It also checks `bookmarklet-version.json` on each run and warns when it is outdated.
 
 The generator's source lives in `site-src/pages/bookmarklet.html` (markup) and `docs/assets/main.js` (the `/* ── Bookmarklet generator */` component). The HTML pages are assembled from `site-src/` into `docs/` by `npm run site:build`, and GitHub Pages serves `docs/`. Do not edit the generated `docs/*.html` or `docs/lang/` by hand; translations are added as described in `docs/i18n/README.md` (the OpenRouter workflow `translate.yml` is optional and does not run on its own).
 
@@ -241,13 +241,13 @@ Settings → Sync & backup. A **place** is a folder on a **server** (Nextcloud o
 
 How it works, in short: every record (article, highlight, collection, note) carries per-field **stamps** (`syncStamps.js`: a hash of the value and a hybrid logical clock time), made from storage events and a catch-up scan. A run pulls the files whose etag changed, merges per field (`syncMerge.js`: later stamp wins, ties on device id, delete markers beat older edits, a newer edit brings a record back), adopts the merged stamps before it writes the data (`syncEngine.js`), then pushes what is newer. The same URL saved on two devices becomes one article (`syncIdentity.js`). Old delete markers expire after 90 days, and a flood of deletions from other devices waits for a yes. The stores (`syncWebdav.js`, `syncS3.js` with AWS Signature V4, `syncFolder.js` on the File System Access API) share one four-call interface, so the engine does not care which one it talks to. Tests run the whole thing between two simulated devices on each store; `plugin/tests/gen-sync-vector.mjs` writes the shared vector that the Android app (`mobile/android/.../sync/`) must reproduce, and `plugin/tests/xsync.mjs` runs the extension's and the phone's engines against one folder.
 
-Notes: Android can already read and write the sync format and run the engine; its screens are not built yet.
+The Android app and the KOReader plugin have their own engines for the same format; the iPhone app runs these modules. The format and its rules are written down in [plugin/formats/library-sync-v1.md](plugin/formats/library-sync-v1.md).
 
 ### UI, i18n, security
 
 - **i18n.** The English text is the key (`T('Send me a code')`, `data-i18n` ids in `popup.html`). `node scripts/feed-i18n.mjs extract | merge <dir> | check` keeps the 13 locales complete.
 - **Rendering.** Anything model- or page-derived that reaches `innerHTML` goes through `escapeHtml` (`modules/textUtils.js`); saved page and summary HTML shown in History goes through `cleanUntrustedHtml`.
-- **Messaging.** The in-page sidebar (`popup.html` in an iframe) accepts `postMessage` only from its parent with the per-iframe token from its `#hash` (`modules/sidebarChannel.js`). Background actions that spend the AI key or fetch for the extension (`EXTENSION_PAGE_ACTIONS` in `background.js`) refuse content scripts.
+- **Messaging.** The in-page sidebar (`popup.html` in an iframe) accepts `postMessage` only from its parent with the per-iframe token from its `#hash` (`modules/sidebarChannel.js`). Background actions that spend the AI key or fetch for the extension (`MESSAGE_HANDLERS` in `background.js`) refuse content scripts.
 - **Shared helpers.** `textUtils` (escape, word count), `dateUtils` (day, week, month), `dom` (element helpers), `suggestions` (follow-up parsing), `typewriter` (human-like typing).
 
 ### Tests
@@ -414,8 +414,8 @@ Bookmarklet generator generally ships faster since it is faster to iterate on.
 - [x] Add status state
 - [x] Support other providers (on-device? What are some local LLMs we could use for this / API through localhost?)
     - [x] Ollama
-- [x] byPhil Cloud login (email magic code, no API key)
-- [x] Dynamic model list from the byPhil Cloud API
+- [x] byphil Cloud login (email magic code, no API key)
+- [x] Dynamic model list from the byphil Cloud API
 - [x] Always insert summary on page + optional share (system share / Kindle / LocalSend)
 - [x] Include update mechanism (bookmarklet checks `bookmarklet-version.json` and warns when outdated) 
 

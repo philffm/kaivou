@@ -31,5 +31,5 @@ encrypted, as books do (`book-v1.md`).
 ## State
 
 1. Done: recording (iOS `App/Notes/MemoRecorder.swift`, Android `MemoRecorder.kt`), `memoCloud.js`, Android `MemoCloud.kt`.
-2. Open: confirm on the byPhil Cloud server that it accepts the `a/` folder (as for `b/`, see `book-v1.md`).
+2. Open: confirm on the byphil Cloud server that it accepts the `a/` folder (as for `b/`, see `book-v1.md`).
 3. Open: sounds left in the library when a note was deleted on a device that could not reach it are not cleaned up yet.
