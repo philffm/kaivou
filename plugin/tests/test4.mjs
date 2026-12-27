@@ -47,7 +47,7 @@ const tinted = $$('.feed-item.has-mood'); assert.equal(tinted.length, 2, 'tint o
   assert.ok(acts.every(b => (b.title || b.getAttribute('aria-label')) && b.querySelector('svg')), 'each button has an icon and a name');
   assert.ok(card.querySelector('.feed-row .article-date .feed-src') && !card.querySelector('.article-header .star-button'));
   const css = (await import('fs')).readFileSync(new URL('../src/styles.css', import.meta.url), 'utf8');
-  assert.ok(/\.article-card\.feed-item:hover:not\(:focus-visible\), \.article-card\.phone-card:hover:not\(:focus-visible\) \{ outline: 1px solid var\(--accent\); outline-offset: -1px; \}/.test(css), 'the hover frame of a joined row goes all around'); }
+  assert.ok(/\.article-card\.feed-item:hover:not\(:has\(\.card-open:focus-visible\)\), \.article-card\.phone-card:hover:not\(:has\(\.card-open:focus-visible\)\) \{ outline: 1px solid var\(--accent\); outline-offset: -1px; \}/.test(css), 'the hover frame of a joined row goes all around'); }
 { const css = (await import('fs')).readFileSync(new URL('../src/styles.css', import.meta.url), 'utf8'); assert.ok(!/\.feed-item\.has-mood[^{]*\{[^}]*(inset [0-9]|border-(left|inline-start))/.test(css), 'no stripe down the side of a card'); }
 console.log('tint', tinted.map(t => t.style.getPropertyValue('--mood-tint')));
 // no double scoring: second run makes no AI call

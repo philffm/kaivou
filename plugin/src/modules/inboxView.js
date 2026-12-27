@@ -1,6 +1,7 @@
 // modules/inboxView.js
 // The phone inbox in the popup: the Settings panel (pair with a QR code, status, unpair) and the "From phone" list at the
 // top of History (Summarize / Dismiss). All state lives in storage (see inboxManager.js); this file only renders it.
+import { cardTitle, ownControl } from './cardTitle.js';
 import qrcode from '../lib/qrcode.js';
 import { T, locale } from './feedI18n.js';
 import { undoToast } from './confirmSheet.js';
@@ -21,7 +22,7 @@ let message = '';
 let confirmUnpair = false;
 
 const ERRORS = () => ({
-    unreachable: T("Can't reach byPhil Cloud right now."),
+    unreachable: T("Can't reach byphil Cloud right now."),
     'pairing-invalid': T('This pairing is no longer valid. Unpair and pair again.'),
     'rate-limited': T('Too many requests. Try again later.'),
     'too-large': T('The feed list is too large to sync.'),
@@ -390,8 +391,7 @@ function phoneCard(entry) {
     const when = got.toLocaleDateString(locale(), { month: 'short', day: 'numeric', ...(thisYear ? {} : { year: 'numeric' }) });
     const head = document.createElement('div'); head.className = 'article-header';
     const col = document.createElement('div');
-    const h4 = document.createElement('h4');
-    h4.textContent = entry.title || linkName(entry.url); h4.title = entry.url;
+    const h4 = cardTitle(entry.title || linkName(entry.url), { link: true }); h4.title = entry.url;
     // one row per link: the title; below it where it is from, and the three things to do with it
     const meta = document.createElement('p'); meta.className = 'article-date';
     if (/^https?:\/\//i.test(entry.url)) {
@@ -417,12 +417,7 @@ function phoneCard(entry) {
     row.append(meta, actions);
     li.append(head, row);
     // Like every other card: clicking the card opens it (here: the page itself; there is no summary to show yet).
-    li.tabIndex = 0; li.setAttribute('role', 'button');
-    li.addEventListener('click', (e) => { if (e.target.closest('button') || e.target.closest('a')) return; openLink(entry); });
-    li.addEventListener('keydown', (e) => {
-        if (e.target !== li || (e.key !== 'Enter' && e.key !== ' ')) return;
-        e.preventDefault(); openLink(entry);
-    });
+    li.addEventListener('click', (e) => { if (!ownControl(e.target)) openLink(entry); });
     if (sumErrors.has(entry.id)) {
         const err = para(sumErrors.get(entry.id), 'phone-inbox-error'); err.dataset.id = entry.id; err.setAttribute('role', 'alert');
         li.append(err);

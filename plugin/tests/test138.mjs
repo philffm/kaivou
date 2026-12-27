@@ -35,7 +35,7 @@ assert(!save('s1').classList.contains('feed-sum-btn'), 'separate from Summarize'
 // Open: clicking the card opens the page in a new tab (like other cards open theirs); the entry stays in the list
 assert(!d.querySelector('#articleList .phone-inbox-open'), 'no separate Open button');
 const card = d.querySelector('#articleList .phone-card');
-assert(card && card.tabIndex === 0 && card.getAttribute('role') === 'button', 'focusable like the other cards');
+assert(card && !card.hasAttribute('role') && card.querySelector('h4 > button.card-open'), 'its title is the control, like on the other cards');
 card.click(); await tick(30);
 assert.deepEqual(openedTabs, ['https://example.com/save-me']);
 {   // a row of the list: title and, in the corner, Dismiss; below where it is from, Save only and (rightmost) Summarize
@@ -53,7 +53,7 @@ assert.deepEqual(openedTabs, ['https://example.com/save-me']);
 const hostLink = card.querySelector('.article-date a'); hostLink.addEventListener('click', (e) => e.preventDefault());
 hostLink.click(); await tick(10);
 assert.equal(openedTabs.length, 1, 'a click on the host link does not also open the page twice');
-card.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Enter', bubbles: true })); await tick(10);
+card.querySelector('.card-open').click(); await tick(10);   // Enter on a button is a click
 assert.equal(openedTabs.length, 2, 'Enter opens it');
 assert.equal(store[SK.inboxPending].length, 2, 'opening does not remove the link');
 const anchor = d.querySelector('#articleList .phone-card .article-date a');

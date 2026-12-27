@@ -225,11 +225,11 @@ Status: stable · Figma node 1258:204
 
 A saved article in History and Feeds: title, meta, status, tags, ⋯ menu.
 
-- CSS: `.article-card`
+- CSS: `.article-card`, `.card-open`
 - Source: `plugin/src/modules/articleManager.js`, `plugin/src/modules/inboxView.js`, `plugin/src/modules/feedManager.js`
 - Variants: State (Default / Focus / Selected / Hover)
 - Properties: Title (text), Meta (text), Show tags (boolean)
-- Tokens: `--accent`, `--duration-base`, `--easing-standard`, `--favorite`, `--glass-card`, `--outline`, `--radius-lg`, `--sel-card-bg`, `--spacing-s-3`, `--spacing-s-4`
+- Tokens: `--accent`, `--duration-base`, `--easing-standard`, `--favorite`, `--focus-ring`, `--focus-ring-inset`, `--focus-ring-offset`, `--focus-ring-width`, `--glass-card`, `--outline`, `--radius-lg`, `--sel-card-bg`, `--spacing-s-3`, `--spacing-s-4`
 - Accessibility:
   - The card is one link/button named by its title
   - ⋯ is a separate button (aria-haspopup=menu)
@@ -690,7 +690,7 @@ Feeds list: a day's items as one list; title, two lines of text, the source with
 - Tokens: `--accent`, `--accent-a12`, `--favorite`, `--focus-ring`, `--focus-ring-inset`, `--focus-ring-width`, `--fs-base`, `--fs-sm`, `--fs-xs`, `--glass-input`, `--ok-bright`, `--on-accent`, `--outline`, `--radius-full`, `--radius-lg`, `--text-primary`, `--text-secondary`
 - Accessibility:
   - Each button is named by its words (visually hidden) and shows them as tooltip
-  - A press on the row opens the page or its summary
+  - The title is a link-role button and the only Tab stop that opens the row; a press anywhere on it does the same
 
 ## Phone inbox list
 

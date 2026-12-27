@@ -34,20 +34,27 @@ export const isSendable = (a) => !!(a && !a.feedStub && a.summary && String(a.su
 
 export const selectionActive = () => active;
 
+/** Ticked or not, for the eye and, while cards are being selected, on the title button for a screen reader. */
+function paintCard(li, on) {
+    li.classList.toggle('sel-on', on);
+    const b = li.querySelector('.card-open'); if (!b) return;
+    if (active) b.setAttribute('aria-pressed', String(on)); else b.removeAttribute('aria-pressed');
+}
+
 /** Called by the history list for every card it builds. */
 export function registerCard(article, li) {
     reg.set(article.id, { article, li });
     li.dataset.id = article.id;
     li.prepend(el('span', 'sel-box'));
     if (!isSendable(article)) li.classList.add('not-selectable');
-    li.classList.toggle('sel-on', sel.has(article.id));
+    paintCard(li, sel.has(article.id));
 }
 
 export function toggleCard(article) {
     if (!isSendable(article)) { deps.toast(T('Only summarized articles can be sent')); return; }
     if (sel.has(article.id)) sel.delete(article.id); else sel.add(article.id);
     const r = reg.get(article.id);
-    if (r) r.li.classList.toggle('sel-on', sel.has(article.id));
+    if (r) paintCard(r.li, sel.has(article.id));
     paintBar();
 }
 
@@ -66,7 +73,8 @@ function setActive(on) {
     active = on;
     const s = screenEl();
     if (s) s.classList.toggle('selecting', on);
-    if (!on) { sel.clear(); reg.forEach(r => r.li.classList.remove('sel-on')); }
+    if (!on) { sel.clear(); }
+    reg.forEach(r => paintCard(r.li, sel.has(r.article.id)));
     if (on) buildBar(); else if (bar) { bar.remove(); bar = null; }
     paintBar();
 }
@@ -84,7 +92,7 @@ function buildBar() {
     all.addEventListener('click', () => {
         const list = visibleSendable();
         const every = list.length > 0 && list.every(a => sel.has(a.id));
-        list.forEach(a => { if (every) sel.delete(a.id); else sel.add(a.id); const r = reg.get(a.id); if (r) r.li.classList.toggle('sel-on', !every); });
+        list.forEach(a => { if (every) sel.delete(a.id); else sel.add(a.id); const r = reg.get(a.id); if (r) paintCard(r.li, !every); });
         paintBar();
     });
     const more = el('button', 'sel-more button-secondary', '⋯');

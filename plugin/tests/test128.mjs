@@ -88,7 +88,7 @@ card.querySelector('.graph-cluster-open:not(.is-opened)').click(); assert.deepEq
 // briefing: covers the unopened ones, from summaries only
 const brief = card.querySelector('.graph-cluster-brief');
 assert.ok(/Brief me on the 2 unopened/.test(brief.textContent), 'briefing button names the count');
-brief.click(); await tick(250);
+brief.click(); for (let i = 0; i < 60 && !card.querySelector('.graph-cluster-answer .graph-cite'); i++) await tick(50);   // the answer, however busy the computer is
 assert.equal(sent.length, 1);
 assert.ok(/Summary of c1/.test(sent[0].user) && /Summary of c3/.test(sent[0].user) && !/Summary of c2/.test(sent[0].user), 'unopened only');
 assert.ok(!/FULL ARTICLE TEXT/.test(sent[0].user), 'article body never sent');

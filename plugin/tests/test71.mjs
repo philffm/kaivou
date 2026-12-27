@@ -33,5 +33,5 @@ key({ key: 'Escape' }); assert.equal(backClicks, 1, 'Esc = back from the detail 
 d.getElementById('historyTopBar').style.display = 'none';
 // history cards are keyboard reachable
 const src = (await import('fs')).readFileSync(new URL('../src/modules/articleManager.js', import.meta.url), 'utf8');
-assert(/listItem\.tabIndex = 0; listItem\.setAttribute\('role', 'button'\)/.test(src) && /event\.key !== 'Enter' && event\.key !== ' '/.test(src));
+assert(/replaceWith\(cardTitle\(articleHeader\)\)/.test(src) && !/listItem\.(tabIndex|setAttribute\('role')/.test(src));   // the title is the button (test323)
 console.log('TEST 71 OK');

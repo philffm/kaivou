@@ -1,3 +1,4 @@
+import { focusCard } from './cardTitle.js';
 import { T } from './feedI18n.js';
 import { trapFocus } from './sheet.js';
 import { attachSearchClear } from './searchField.js';
@@ -52,7 +53,7 @@ export async function focusSearch(doc = document) {
 }
 
 
-const CARD_SEL = { feeds: '#feedScroll li.feed-item', history: '#articleList li.article-card' };
+const CARD_SEL = { feeds: '#feedItemList li.feed-item', history: '#articleList li.article-card' };
 const cardsOf = (doc, screen) => [...doc.querySelectorAll(CARD_SEL[screen] || '__none__')].filter(c => c.style.display !== 'none' && c.getClientRects().length > 0);
 
 /** Moves keyboard focus to the next / previous card of the active list. Returns true when it moved. */
@@ -67,7 +68,7 @@ export function moveCard(dir, doc = document) {
     const cur = doc.activeElement && doc.activeElement.closest ? doc.activeElement.closest(CARD_SEL[screen]) : null;
     let i = cur ? cards.indexOf(cur) : -1;
     i = i === -1 ? (dir > 0 ? 0 : cards.length - 1) : Math.max(0, Math.min(cards.length - 1, i + dir));
-    cards[i].focus({ preventScroll: true });
+    focusCard(cards[i]);
     if (typeof cards[i].scrollIntoView === 'function') cards[i].scrollIntoView({ block: 'nearest' });
     return true;
 }

@@ -11,6 +11,7 @@ import StorageManager from './storageManager.js';
 import { syncTabbarLater } from './tabbar.js';
 import { buildIndex, search as tfidfSearch, similarTo } from './localSearch.js';
 import { computeMetrics } from './textMetrics.js';
+import { cardTitle, ownControl, focusCard } from './cardTitle.js';
 import { initSelection, registerCard, toggleCard, selectionActive, canSelect, startSelectionWith } from './sendSheet.js';
 import { attachCardMenu } from './cardMenu.js';
 import { T, TN, locale, uiLocale } from './feedI18n.js';
@@ -397,9 +398,9 @@ async function mountStorageHint(articleList) {
         },
         onDone: (n, how) => { storageHint = null; renderTab(); if (hist.ui) hist.ui.showToast(how === 'pruned' ? T('Page text of {n} articles removed', { n }) : T('{n} articles deleted', { n })); },
     }));
-    later.addEventListener('click', async () => { storageHint = 'none'; box.remove(); await StorageManager.setLocal({ [SK.storageHint]: new Date().toISOString() }); });
+    later.addEventListener('click', async () => { storageHint = 'none'; row.remove(); await StorageManager.setLocal({ [SK.storageHint]: new Date().toISOString() }); });
     box.append(tx, go, later);
-    articleList.prepend(box);
+    const row = document.createElement('li'); row.appendChild(box); articleList.prepend(row);
 }
 
 /**
@@ -961,6 +962,7 @@ export function renderArticles(articles) {
     }
     if (articleList.__lazy) { articleList.__lazy.stop(); articleList.__lazy = null; }
     articleList.innerHTML = '';
+    articleList.setAttribute('role', historyTab === 'collections' ? 'group' : 'list');   // collections are not list items
     // The tabs live in the top bar (like Feeds' scope row), mounted once.
     const tabsBar = document.getElementById('historyTopBar');
     const tabsNav = buildTabs();
@@ -978,7 +980,7 @@ export function renderArticles(articles) {
     const phoneCards = historyTab === 'inbox' ? mountPhoneCards(articleList) : 0;
     if (!articles || articles.length === 0) {
         if (phoneCards) return;
-        const emptyMessage = document.createElement('div');
+        const emptyMessage = document.createElement('li');
         emptyMessage.id = 'emptyMessage';
         const p = document.createElement('p');
         if (historyTab === 'inbox' && hist.cached.length === 0 && hist.archived.length === 0) p.textContent = T('🗂️ Your archive is as empty as a desert! Start saving some articles to fill it up. 🌵');
@@ -1004,7 +1006,7 @@ export function renderArticles(articles) {
     // (filterArticles → flush) because it filters the cards in the DOM. Without IntersectionObserver the idle chunks below run.
     if (typeof IntersectionObserver === 'function' && sortedArticles.length > LAZY_FIRST) {
         const total = sortedArticles.length;
-        const sentinel = document.createElement('div');
+        const sentinel = document.createElement('li');
         sentinel.className = 'list-sentinel'; sentinel.setAttribute('aria-hidden', 'true');
         let obs = null;
         const stop = () => { if (obs) { obs.disconnect(); obs = null; } sentinel.remove(); };
@@ -1104,7 +1106,7 @@ function buildArticleCard(article) {
     listItem.innerHTML = `
         <div class="article-header">
           <div>
-            <h4>${escapeHtml(articleHeader)}</h4>
+            <h4></h4>
             <p class="article-date">${icon('save')} ${formattedDate} ${article.url ? `${T('from')} <a href="${escAttr(article.url)}" target="_blank" rel="noopener">${escapeHtml(articleDomain)}</a> ↗` : ''}</p>
             ${tagsHtml}
             ${modelBadge}
@@ -1113,6 +1115,7 @@ function buildArticleCard(article) {
           <button class="star-button" title="${escAttr(T('Favorite'))}" aria-label="${escAttr(T('Favorite'))}" aria-pressed="${article.favorite ? 'true' : 'false'}">${icon('star', 'icon--lg')}</button>
         </div>
     `;
+    listItem.querySelector('h4').replaceWith(cardTitle(articleHeader));
     listItem.classList.toggle('is-favorite', !!article.favorite);
     {   // ⋯ actions menu sits next to the star
         const star = listItem.querySelector('.star-button');
@@ -1202,18 +1205,11 @@ function buildArticleCard(article) {
         }
     }
     registerCard(article, listItem);
-    listItem.tabIndex = 0; listItem.setAttribute('role', 'button');   // reachable with Tab; Enter / Space opens it
-    listItem.addEventListener('keydown', (event) => {
-        if (event.target !== listItem || (event.key !== 'Enter' && event.key !== ' ')) return;
-        event.preventDefault();
-        if (selectionActive()) { toggleCard(article); return; }
-        showArticleDetail(article);
-    });
     // Long-press a card → enter selection mode with it ticked (same as the Select button / ⋯ menu).
     let pressTimer = null, pressed = false, pressX = 0, pressY = 0;
     const cancelPress = () => { clearTimeout(pressTimer); pressTimer = null; };
     listItem.addEventListener('pointerdown', (event) => {
-        if (event.button > 0 || event.target.closest('button') || event.target.closest('a')) return;
+        if (event.button > 0 || ownControl(event.target)) return;
         pressed = false; pressX = event.clientX; pressY = event.clientY;
         if (selectionActive() || !canSelect(article)) return;
         cancelPress();
@@ -1226,7 +1222,7 @@ function buildArticleCard(article) {
     listItem.addEventListener('contextmenu', (event) => { if (pressed) event.preventDefault(); });
     listItem.addEventListener('click', (event) => {
         if (pressed) { pressed = false; return; }   // the click that ends a long-press must not toggle it back off
-        if (event.target.closest('button') || event.target.closest('a')) return;
+        if (ownControl(event.target)) return;
         if (selectionActive()) { toggleCard(article); return; }
         showArticleDetail(article);
     });
@@ -1400,7 +1396,7 @@ export async function renderLocalInsights(article, container) {
 function restoreCardFocus(id) {
     const list = document.getElementById('articleList');
     if (!list) return;
-    const card = (id && [...list.querySelectorAll('li[data-id]')].find(li => li.dataset.id === id)) || list.querySelector('li[tabindex="0"]');
-    if (card) card.focus({ preventScroll: true });
+    const card = (id && [...list.querySelectorAll('li[data-id]')].find(li => li.dataset.id === id)) || list.querySelector('li.article-card');
+    if (card) focusCard(card);
     if (card && typeof card.scrollIntoView === 'function') card.scrollIntoView({ block: 'nearest' });
 }

@@ -2344,6 +2344,13 @@ ul#articleList {
   border-color: var(--accent);   /* blue border instead of a raised shadow */
 }
 
+/* The title is the control that opens the card (cardTitle.js); it looks like the heading it is, and its focus shows on the whole card. */
+.card-open { display: inline-block; max-width: 100%; margin: -3px 0; padding: 3px 0; border-radius: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: start; overflow-wrap: anywhere; }
+.card-open:active { transform: none; }
+.article-card.article-card:has(.card-open:focus-visible) { outline: var(--focus-ring-width) solid var(--focus-ring); outline-offset: var(--focus-ring-offset); }
+.article-card.article-card:is(.feed-item, .phone-card):has(.card-open:focus-visible) { outline-offset: var(--focus-ring-inset); }
+.article-card .card-open:focus-visible { outline-color: transparent; }
+
 .article-card.is-favorite {
   background: linear-gradient(color-mix(in srgb, var(--favorite) 12%, transparent), color-mix(in srgb, var(--favorite) 12%, transparent)), var(--glass-card);
   border-color: color-mix(in srgb, var(--favorite) 35%, transparent);
@@ -2726,7 +2733,7 @@ circle.graph-time-dim, text.graph-time-dim { opacity: 0.08; }
   min-height: 0;
   align-items: center;
   gap: 3px;
-  padding: 0 12px;
+  padding: 0 6px;
   border-radius: var(--radius-md);
   background: transparent;
   border: none;
@@ -2736,8 +2743,12 @@ circle.graph-time-dim, text.graph-time-dim { opacity: 0.08; }
   cursor: pointer;
   transition: color var(--duration-base) var(--easing-standard);
   min-width: 56px;
-  flex: 1;
+  flex: 1 1 auto;   /* as wide as its label needs, the rest shared: "Zusammenfassen" does not fit a quarter of a narrow panel */
   max-width: 140px;
+}
+
+.nav-item .nav-label {
+  white-space: nowrap;
 }
 
 .nav-item .nav-icon {
@@ -3879,7 +3890,7 @@ circle.graph-time-dim, text.graph-time-dim { opacity: 0.08; }
 .article-card.feed-item:not(:has(+ .feed-item, + .feed-stack)), .feed-list > .feed-stack:not(:has(+ .feed-item, + .feed-stack)) { margin-bottom: 4px; border-bottom: 1px solid var(--outline); border-radius: 0 0 var(--radius-lg) var(--radius-lg); }
 .feed-list > li:not(.feed-item, .feed-stack) + .feed-item:not(:has(+ .feed-item, + .feed-stack)), .feed-list > .feed-item:first-child:not(:has(+ .feed-item, + .feed-stack)) { border-radius: var(--radius-lg); }
 /* joined rows have no lower border of their own: the hover frame is an inset outline, so it goes all around */
-.article-card.feed-item:hover:not(:focus-visible), .article-card.phone-card:hover:not(:focus-visible) { outline: 1px solid var(--accent); outline-offset: -1px; }
+.article-card.feed-item:hover:not(:has(.card-open:focus-visible)), .article-card.phone-card:hover:not(:has(.card-open:focus-visible)) { outline: 1px solid var(--accent); outline-offset: -1px; }
 .feed-row { display: flex; align-items: center; gap: 4px; min-height: 44px; }
 .feed-row .article-date { display: flex; flex: 1 1 0; min-width: 0; align-items: center; margin: 0; overflow: hidden; white-space: nowrap; font-size: var(--fs-sm); }
 .feed-src { flex: 0 1 auto; min-width: 3em; overflow: hidden; text-overflow: ellipsis; }
@@ -5794,7 +5805,8 @@ a.phone-inbox-link:hover strong { text-decoration: underline; }
 .article-card.phone-head + .phone-card, .phone-head + .article-card.phone-card { border-radius: var(--radius-lg) var(--radius-lg) 0 0; }
 .article-card.phone-card:not(:has(+ .phone-card)) { margin-bottom: var(--spacing-s-4); border-bottom-width: 1px; border-radius: 0 0 var(--radius-lg) var(--radius-lg); }
 .phone-head + .article-card.phone-card:not(:has(+ .phone-card)) { border-radius: var(--radius-lg); }
-.phone-card .article-header h4 { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; margin: 0; }
+.phone-card .article-header h4 { margin: 0; }
+.phone-card .card-open > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
 .phone-row { display: flex; align-items: center; gap: 4px; }
 .phone-row .article-date { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin: 0; font-size: var(--fs-sm); }
 .phone-card-actions { display: flex; flex: none; }

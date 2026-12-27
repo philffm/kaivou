@@ -149,7 +149,7 @@
                 <p id="onboardingLead">Free cloud models and your summaries on every device. Or skip this and use your own API key.</p>
                 <div class="onboarding-auth-box auth-form">
                   <div id="onboardingEmailStage">
-                    <input type="email" id="onboardingEmail" placeholder="name@example.com" autocomplete="email" />
+                    <input type="email" id="onboardingEmail" aria-label="Email address" data-i18n-aria="f_email_address_5053" placeholder="name@example.com" autocomplete="email" />
                     <button type="button" id="onboardingSendCodeBtn" class="button-primary">Send me a code</button>
                   </div>
 
@@ -224,7 +224,7 @@
                 <div id="lengthCustomBox" style="display:none">
                   <div class="length-row">
                     <input type="range" id="summaryLength" min="50" max="1000" value="200" step="10" />
-                    <input type="number" id="summaryLengthInput" class="length-input" min="20" max="2000" step="1" value="200" inputmode="numeric" />
+                    <input type="number" id="summaryLengthInput" aria-label="Summary Length" data-i18n-aria="f_summary_length_2b31" class="length-input" min="20" max="2000" step="1" value="200" inputmode="numeric" />
                     <span class="length-unit" id="lengthUnit"></span>
                   </div>
                   <div class="range-labels">
@@ -256,7 +256,7 @@
                 <div id="modelIdLabel" class="model-sublabel">Model</div>
                 <div id="modelIdGrid" class="tag-grid mb-8"></div>
                 <div class="model-custom-row">
-                  <input type="text" id="customModelInput" class="chip-panel-search model-custom-input" placeholder="Add custom model ID…" />
+                  <input type="text" id="customModelInput" aria-label="Add custom model ID…" class="chip-panel-search model-custom-input" placeholder="Add custom model ID…" />
                   <button id="setCustomModelBtn" class="button-secondary model-custom-add" data-i18n-aria="f_add_custom_model_336a" aria-label="Add custom model"><span data-i18n="f_add_59dd">+ Add</span></button>
                 </div>
                 <div class="model-foot">
@@ -316,7 +316,7 @@
         <div id="historyTopBar" class="topbar topbar--stack" style="display:flex">
         <div id="historyTopRow" class="topbar-row">
           <div class="search-wrap" id="searchInputWrap">
-            <input type="text" id="searchInput" placeholder="Search articles... (⌘ + F)" data-i18n-placeholder="searchArticles" />
+            <input type="text" id="searchInput" aria-label="Search articles... (⌘ + F)" data-i18n-aria="searchArticles" placeholder="Search articles... (⌘ + F)" data-i18n-placeholder="searchArticles" />
             <div class="search-actions" id="searchInputActions">
               <button class="search-clear" id="searchClearBtn" type="button" hidden title="Clear search" aria-label="Clear search" data-i18n-title="f_clear_search_e946"><span class="ic"><svg class="icon icon-x icon--sm" aria-hidden="true" focusable="false"><use href="#i-x"/></svg><span class="ic-e" aria-hidden="true">✕</span></span></button>
               <!-- Only shown while the graph view is open (see articleManager.js) —
@@ -341,7 +341,7 @@
             <button id="detailDeleteBtn" class="button-secondary delete-top-button" type="button" role="menuitem" title="Delete Article" aria-label="Delete Article" data-i18n-title="f_delete_article_14d4"><span class="btn-icon" aria-hidden="true"><span class="ic"><svg class="icon icon-trash-2" aria-hidden="true" focusable="false"><use href="#i-trash-2"/></svg><span class="ic-e" aria-hidden="true">🗑️</span></span></span><span class="btn-label" data-i18n="f_delete_ea6a">Delete</span></button>
           </div>
         </div>
-        <ul id="articleList"></ul>
+        <ul id="articleList" role="list"></ul>
         <div id="graphContainer" style="display:none"></div>
         <div id="reportContainer" style="display:none"></div>
         <div id="historyNotesPane" class="ws-notes-pane"></div>
@@ -363,7 +363,7 @@
 <div id="settingsHome">
 <div class="settings-header"><h2 data-i18n="settings">Settings</h2></div>
 <div class="settings-search">
-  <input type="search" id="settingsSearch" placeholder="Search settings…" data-i18n-placeholder="searchSettings" autocomplete="off" spellcheck="false" />
+  <input type="search" id="settingsSearch" aria-label="Search settings…" data-i18n-aria="searchSettings" placeholder="Search settings…" data-i18n-placeholder="searchSettings" autocomplete="off" spellcheck="false" />
 </div>
 <div id="settingsSearchResults" hidden></div>
 <div id="settingsGroups">
@@ -460,7 +460,7 @@
                         </div>
                         
                         <div id="otpEmailStage">
-                            <input type="email" id="otpEmail" placeholder="name@example.com" autocomplete="email">
+                            <input type="email" id="otpEmail" aria-label="Email address" data-i18n-aria="f_email_address_5053" placeholder="name@example.com" autocomplete="email">
                             <button type="button" id="otpRequestBtn" class="button-primary">Send me a code</button>
                         </div>
 
@@ -670,10 +670,8 @@
                   <div class="delivery-config send-pane" data-send-pane="kindle" id="kindleDeliveryConfig">
                     <div class="device-list" id="kindleDeviceList"></div>
                     <div class="device-add-row">
-                      <input class="device-input device-input--label" type="text" id="newKindleLabel" placeholder="Label"
-                        / data-i18n-placeholder="f_label_f29d">
-                      <input class="device-input" type="email" id="newKindleEmail" placeholder="yourname@kindle.com"
-                        />
+                      <input class="device-input device-input--label" type="text" id="newKindleLabel" placeholder="Label" aria-label="Label" data-i18n-placeholder="f_label_f29d" data-i18n-aria="f_label_f29d">
+                      <input class="device-input" type="email" id="newKindleEmail" placeholder="yourname@kindle.com" aria-label="Kindle email address" data-i18n-aria="f_kindle_email_address_de60">
                       <button type="button" id="addKindleDeviceButton" class="button-secondary nowrap" aria-label="Add Kindle device" data-i18n-aria="f_add_kindle_device_dc01"><span data-i18n="f_add_aa14">Add</span></button>
                     </div>
                     <div class="setting-group mb-3">
@@ -691,10 +689,8 @@
                   <div class="delivery-config send-pane" data-send-pane="localsend" id="localSendDeliveryConfig">
                     <div class="device-list" id="localSendDeviceList"></div>
                     <div class="device-add-row">
-                      <input class="device-input device-input--label" type="text" id="newLocalSendLabel" placeholder="Label"
-                        / data-i18n-placeholder="f_label_f29d">
-                      <input class="device-input" type="text" id="newLocalSendIp" placeholder="e.g. 192.168.1.142"
-                        / data-i18n-placeholder="f_e_g_192_168_1_142_a9e2">
+                      <input class="device-input device-input--label" type="text" id="newLocalSendLabel" placeholder="Label" aria-label="Label" data-i18n-placeholder="f_label_f29d" data-i18n-aria="f_label_f29d">
+                      <input class="device-input" type="text" id="newLocalSendIp" placeholder="e.g. 192.168.1.142" aria-label="IP address" data-i18n-placeholder="f_e_g_192_168_1_142_a9e2" data-i18n-aria="f_ip_address_cc14">
                       <button type="button" id="scanLocalSendButton" class="button-secondary nowrap" data-i18n="f_auto_detect_0006">Auto-Detect</button>
                       <button type="button" id="addLocalSendDeviceButton" class="button-secondary nowrap" aria-label="Add LocalSend device" data-i18n-aria="f_add_localsend_device_6e29"><span data-i18n="f_add_aa14">Add</span></button>
                     </div>
@@ -879,7 +875,7 @@
     <h2><span data-i18n="f_storage_cleanup_e0d8">Storage &amp; cleanup</span></h2>
   </div>
   <div class="settings-card storage-card" id="libStorage">
-    <div class="settings-card-head"><h3><span class="ic-e" aria-hidden="true">🧹</span> <span data-t="title">Storage &amp; cleanup</span></h3><p id="storageUsage" aria-live="polite">…</p></div>
+    <div class="settings-card-head"><h3><span class="ic"><svg class="icon icon-eraser" aria-hidden="true" focusable="false"><use href="#i-eraser"/></svg><span class="ic-e" aria-hidden="true">🧹</span></span> <span data-t="title">Storage &amp; cleanup</span></h3><p id="storageUsage" aria-live="polite">…</p></div>
     <div class="storage-bar" id="storageBar" role="img" aria-label="" hidden><span class="storage-bar-img"></span><span class="storage-bar-txt"></span><span class="storage-bar-rest"></span></div>
     <ul class="storage-legend" id="storageLegend" hidden></ul>
     <div class="setting-group flex justify-between align-center">
@@ -1015,7 +1011,7 @@
       <div id="feedsScreen" class="screen has-topbar">
         <div id="feedControls" class="topbar">
           <div class="feed-toolbar" id="feedToolbar">
-            <input type="text" id="feedSearch" class="feed-search" placeholder="Search feeds…" data-i18n-placeholder="f_search_feeds_2a1e" autocomplete="off" spellcheck="false" />
+            <input type="text" id="feedSearch" aria-label="Search feeds…" class="feed-search" placeholder="Search feeds…" data-i18n-placeholder="f_search_feeds_2a1e" data-i18n-aria="f_search_feeds_2a1e" autocomplete="off" spellcheck="false" />
             <button type="button" id="feedGraphBtn" class="button-secondary action-btn" title="View graph" aria-label="View graph" aria-pressed="false" data-i18n-title="viewGraph"><span class="btn-icon" aria-hidden="true"><span class="ic"><svg class="icon icon-network" aria-hidden="true" focusable="false"><use href="#i-network"/></svg><span class="ic-e" aria-hidden="true">🕸️</span></span></span><span class="btn-label" data-i18n="historyGraph">Graph</span></button>
             <button type="button" id="feedInsightsBtn" class="button-secondary action-btn" title="View analytics report" aria-label="View analytics report" aria-pressed="false" data-i18n-title="viewAnalytics"><span class="btn-icon" aria-hidden="true"><span class="ic"><svg class="icon icon-chart-column" aria-hidden="true" focusable="false"><use href="#i-chart-column"/></svg><span class="ic-e" aria-hidden="true">📊</span></span></span><span class="btn-label" data-i18n="historyReport">Analytics</span></button>
           </div>
@@ -1042,7 +1038,7 @@
           <div id="feedScopeRow" class="feed-scope tabbar" data-tabbar="feed-scope" role="tablist" aria-label="Recap scope" data-i18n-aria="f_recap_scope_40ec"></div>
         </div>
         <div id="feedRecapCard" class="feed-recapcard" hidden></div>
-        <ul id="feedItemList" class="feed-list"></ul>
+        <ul id="feedItemList" class="feed-list" role="list"></ul>
         <div id="feedGraph" class="feed-graph" hidden></div>
         <div id="feedInsights" class="feed-insights" hidden></div>
         <div id="feedsNotesPane" class="ws-notes-pane"></div>

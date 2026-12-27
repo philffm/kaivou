@@ -12,6 +12,7 @@ import {
 } from './promptBuilder.js';
 
 import { escapeHtml as esc } from './textUtils.js';
+import { stripEmoji } from './icons.js';
 const stripTags = h => { try { return new DOMParser().parseFromString(String(h), 'text/html').body.textContent.trim(); } catch (e) { return String(h); } };
 
 const SAMPLE_ARTICLE = 'City builds a rooftop network of 40 community gardens. The program, started in 2023, turns unused roofs into vegetable gardens run by neighbors. '
@@ -116,7 +117,7 @@ function testBox(kind) {
 function articlesHtml() {
     const a = S.art;
     const sel = a.type === 'preset' ? a.preset : a.type;
-    const opts = [`<option value="builder"${sel === 'builder' ? ' selected' : ''}>${esc(T('✨ Build my own'))}</option>`]
+    const opts = [`<option value="builder"${sel === 'builder' ? ' selected' : ''}>${esc(stripEmoji(T('✨ Build my own')))}</option>`]
         .concat(presets.map(p => `<option value="${esc(p.name)}"${sel === p.name ? ' selected' : ''}>${esc(p.name)}</option>`))
         .concat([`<option value="custom"${sel === 'custom' ? ' selected' : ''}>${esc(T('Custom'))}</option>`]);
     const L = ART_LABELS();

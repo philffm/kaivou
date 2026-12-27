@@ -701,7 +701,8 @@
       "status": "stable",
       "purpose": "A saved article in History and Feeds: title, meta, status, tags, ⋯ menu.",
       "selectors": [
-        ".article-card"
+        ".article-card",
+        ".card-open"
       ],
       "source": [
         "plugin/src/modules/articleManager.js",
@@ -748,6 +749,10 @@
         "--duration-base",
         "--easing-standard",
         "--favorite",
+        "--focus-ring",
+        "--focus-ring-inset",
+        "--focus-ring-offset",
+        "--focus-ring-width",
         "--glass-card",
         "--outline",
         "--radius-lg",
@@ -2092,7 +2097,7 @@
       "props": {},
       "a11y": [
         "Each button is named by its words (visually hidden) and shows them as tooltip",
-        "A press on the row opens the page or its summary"
+        "The title is a link-role button and the only Tab stop that opens the row; a press anywhere on it does the same"
       ],
       "do": [],
       "dont": [],
