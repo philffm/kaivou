@@ -3,7 +3,7 @@ import Observation
 import StoreKit
 
 /// The Support Pass as the App Store sells it. A purchase names the signed-in account; its signed transaction goes to
-/// byPhil, which unlocks the account, and is finished only once the service has answered for good. What could not be
+/// byphil, which unlocks the account, and is finished only once the service has answered for good. What could not be
 /// handed over comes back with the next start.
 @MainActor
 @Observable

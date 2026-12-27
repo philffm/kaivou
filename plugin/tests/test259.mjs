@@ -38,7 +38,7 @@ const run = (o) => claimCheckout({ sessionId: SID, now: () => NOW, ...o });
   const r = await run({ local, sync, fetchFn });
   assert.equal(r.state, 'signed_in'); assert.equal(r.email, 'new@example.com');
   assert.equal(local.d[SK.token], 'tok'); assert.equal(local.d[SK.user].id, 'u1'); assert.equal(local.d[SK.licenseKey], 'sub_1');
-  assert.equal(sync.d.connectionMode, 'cloud', 'no working own API → byPhil cloud');
+  assert.equal(sync.d.connectionMode, 'cloud', 'no working own API → byphil cloud');
   assert.equal(calls[0].init.headers.Authorization, undefined, 'nobody was signed in');
   assert.deepEqual(calls[0].body, { session_id: SID });
 }

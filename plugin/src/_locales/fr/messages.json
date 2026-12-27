@@ -1829,8 +1829,8 @@
   "f_mood_483d": {
     "message": "😊 Humeur"
   },
-  "f_byphil_cloud_17f0": {
-    "message": "byPhil Cloud"
+  "f_byphil_cloud_8710": {
+    "message": "byphil Cloud"
   },
   "f_ask_a_follow_up_32ca": {
     "message": "Poser une question…"
@@ -2414,8 +2414,8 @@
   "f_import_settings_8d81": {
     "message": "Importer les réglages"
   },
-  "f_included_with_your_byphil_ac_42c6": {
-    "message": "Inclus avec votre compte byPhil — aucune clé API nécessaire."
+  "f_included_with_your_byphil_ac_e666": {
+    "message": "Inclus avec votre compte byphil — aucune clé API nécessaire."
   },
   "f_infrastructural_link_executi_8f72": {
     "message": "Échec de la liaison avec la passerelle. Vérifiez votre connexion réseau."
@@ -2843,8 +2843,8 @@
   "f_sign_in_to_unlock_free_cloud_f976": {
     "message": "Connectez-vous pour débloquer les modèles cloud gratuits et synchroniser vos résumés, ou utilisez vos propres clés API."
   },
-  "f_signed_in_byphil_cloud_f9ba": {
-    "message": "Connecté · byPhil Cloud"
+  "f_signed_in_byphil_cloud_55da": {
+    "message": "Connecté · byphil Cloud"
   },
   "f_something_went_wrong_please__7745": {
     "message": "Un problème est survenu — veuillez réessayer."
@@ -4256,8 +4256,8 @@
   "f_profile_text_size_motion_83ac": {
     "message": "Profil · taille du texte · animations"
   },
-  "f_sign_in_to_use_byphil_cloud__e62e": {
-    "message": "Connecte-toi pour utiliser les modèles byPhil Cloud"
+  "f_sign_in_to_use_byphil_cloud__ad0e": {
+    "message": "Connecte-toi pour utiliser les modèles byphil Cloud"
   },
   "f_skip_for_now_3101": {
     "message": "Passer pour l’instant"
@@ -4436,8 +4436,8 @@
   "f_research_fd8d": {
     "message": "🎓 Recherche"
   },
-  "f_can_t_reach_byphil_cloud_rig_4386": {
-    "message": "Impossible de joindre byPhil Cloud pour le moment."
+  "f_can_t_reach_byphil_cloud_rig_7566": {
+    "message": "Impossible de joindre byphil Cloud pour le moment."
   },
   "f_check_now_0677": {
     "message": "Vérifier maintenant"
@@ -8126,8 +8126,8 @@
   "f_withdraw_6cb7": {
     "message": "Retirer"
   },
-  "f_byphil_cloud_which_passes_it_b809": {
-    "message": "byPhil Cloud, qui le transmet à OpenRouter et à l’éditeur du modèle choisi"
+  "f_byphil_cloud_which_passes_it_9729": {
+    "message": "byphil Cloud, qui le transmet à OpenRouter et à l’éditeur du modèle choisi"
   },
   "f_a_calm_start_page_in_its_own_142c": {
     "message": "Une page de démarrage sobre dans son propre onglet : reprendre la lecture, nouveaux articles, vos flux et une recherche (⌘K / Ctrl+K). Elle ne remplace pas la page de nouvel onglet de votre navigateur."
@@ -8336,20 +8336,20 @@
   "f_part_of_the_support_pass_5af4": {
     "message": "Inclus dans le Support Pass."
   },
-  "f_encrypted_on_this_device_and_c4f7": {
-    "message": "Chiffré sur cet appareil et conservé sur le stockage de byPhil. Aucun serveur à configurer."
+  "f_encrypted_on_this_device_and_8e57": {
+    "message": "Chiffré sur cet appareil et conservé sur le stockage de byphil. Aucun serveur à configurer."
   },
-  "f_forgot_the_words_delete_ever_b7ed": {
-    "message": "Mots oubliés ? Tout supprimer dans byPhil Cloud…"
+  "f_forgot_the_words_delete_ever_b00d": {
+    "message": "Mots oubliés ? Tout supprimer dans byphil Cloud…"
   },
-  "f_delete_everything_in_byphil__68a3": {
-    "message": "Tout supprimer dans byPhil Cloud…"
+  "f_delete_everything_in_byphil__9f43": {
+    "message": "Tout supprimer dans byphil Cloud…"
   },
-  "f_delete_everything_in_byphil__fa78": {
-    "message": "Tout supprimer dans byPhil Cloud ?"
+  "f_delete_everything_in_byphil__3118": {
+    "message": "Tout supprimer dans byphil Cloud ?"
   },
-  "f_this_cannot_be_undone_every__d913": {
-    "message": "Cette action est irréversible. Toutes les bibliothèques et sauvegardes de votre byPhil Cloud sont supprimées. Vos autres appareils devront se reconnecter avec de nouveaux mots, et les changements non envoyés sont perdus. Les articles sur vos appareils restent."
+  "f_this_cannot_be_undone_every__4133": {
+    "message": "Cette action est irréversible. Toutes les bibliothèques et sauvegardes de votre byphil Cloud sont supprimées. Vos autres appareils devront se reconnecter avec de nouveaux mots, et les changements non envoyés sont perdus. Les articles sur vos appareils restent."
   },
   "f_delete_everything_6e57": {
     "message": "Tout supprimer"
@@ -8650,5 +8650,14 @@
   },
   "f_voice_memos_play_here_once_a_2203": {
     "message": "Les mémos vocaux se lisent ici dès qu’une synchronisation de bibliothèque est configurée."
+  },
+  "f_email_address_5053": {
+    "message": "Adresse e-mail"
+  },
+  "f_kindle_email_address_de60": {
+    "message": "Adresse e-mail Kindle"
+  },
+  "f_ip_address_cc14": {
+    "message": "Adresse IP"
   }
 }

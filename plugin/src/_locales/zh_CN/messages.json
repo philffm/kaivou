@@ -1829,8 +1829,8 @@
   "f_mood_483d": {
     "message": "😊 情绪"
   },
-  "f_byphil_cloud_17f0": {
-    "message": "byPhil Cloud"
+  "f_byphil_cloud_8710": {
+    "message": "byphil Cloud"
   },
   "f_ask_a_follow_up_32ca": {
     "message": "继续提问…"
@@ -2414,8 +2414,8 @@
   "f_import_settings_8d81": {
     "message": "导入设置"
   },
-  "f_included_with_your_byphil_ac_42c6": {
-    "message": "已包含在你的 byPhil 账户中 — 无需 API 密钥。"
+  "f_included_with_your_byphil_ac_e666": {
+    "message": "已包含在你的 byphil 账户中 — 无需 API 密钥。"
   },
   "f_infrastructural_link_executi_8f72": {
     "message": "基础链路执行失败。请确保与网关的网络连接正常。"
@@ -2843,8 +2843,8 @@
   "f_sign_in_to_unlock_free_cloud_f976": {
     "message": "登录即可使用免费云端模型并同步摘要，也可以使用自己的 API 密钥。"
   },
-  "f_signed_in_byphil_cloud_f9ba": {
-    "message": "已登录 · byPhil Cloud"
+  "f_signed_in_byphil_cloud_55da": {
+    "message": "已登录 · byphil Cloud"
   },
   "f_something_went_wrong_please__7745": {
     "message": "出错了，请重试。"
@@ -4256,8 +4256,8 @@
   "f_profile_text_size_motion_83ac": {
     "message": "配置 · 文字大小 · 动画"
   },
-  "f_sign_in_to_use_byphil_cloud__e62e": {
-    "message": "登录后即可使用 byPhil Cloud 模型"
+  "f_sign_in_to_use_byphil_cloud__ad0e": {
+    "message": "登录后即可使用 byphil Cloud 模型"
   },
   "f_skip_for_now_3101": {
     "message": "暂时跳过"
@@ -4436,8 +4436,8 @@
   "f_research_fd8d": {
     "message": "🎓 研究"
   },
-  "f_can_t_reach_byphil_cloud_rig_4386": {
-    "message": "目前无法连接 byPhil Cloud。"
+  "f_can_t_reach_byphil_cloud_rig_7566": {
+    "message": "目前无法连接 byphil Cloud。"
   },
   "f_check_now_0677": {
     "message": "立即检查"
@@ -8126,8 +8126,8 @@
   "f_withdraw_6cb7": {
     "message": "撤销"
   },
-  "f_byphil_cloud_which_passes_it_b809": {
-    "message": "byPhil Cloud（它会转发给 OpenRouter 和所选模型的提供公司）"
+  "f_byphil_cloud_which_passes_it_9729": {
+    "message": "byphil Cloud（它会转发给 OpenRouter 和所选模型的提供公司）"
   },
   "f_a_calm_start_page_in_its_own_142c": {
     "message": "在独立标签页中的简洁起始页：继续阅读、新文章、订阅源和搜索（⌘K / Ctrl+K）。它不会替换浏览器的新标签页。"
@@ -8336,20 +8336,20 @@
   "f_part_of_the_support_pass_5af4": {
     "message": "包含在 Support Pass 中。"
   },
-  "f_encrypted_on_this_device_and_c4f7": {
-    "message": "在本设备上加密后保存在 byPhil 的存储中。无需设置服务器。"
+  "f_encrypted_on_this_device_and_8e57": {
+    "message": "在本设备上加密后保存在 byphil 的存储中。无需设置服务器。"
   },
-  "f_forgot_the_words_delete_ever_b7ed": {
-    "message": "忘记了单词？删除 byPhil Cloud 中的所有内容…"
+  "f_forgot_the_words_delete_ever_b00d": {
+    "message": "忘记了单词？删除 byphil Cloud 中的所有内容…"
   },
-  "f_delete_everything_in_byphil__68a3": {
-    "message": "删除 byPhil Cloud 中的所有内容…"
+  "f_delete_everything_in_byphil__9f43": {
+    "message": "删除 byphil Cloud 中的所有内容…"
   },
-  "f_delete_everything_in_byphil__fa78": {
-    "message": "删除 byPhil Cloud 中的所有内容？"
+  "f_delete_everything_in_byphil__3118": {
+    "message": "删除 byphil Cloud 中的所有内容？"
   },
-  "f_this_cannot_be_undone_every__d913": {
-    "message": "此操作无法撤销。你 byPhil Cloud 中的所有资料库和备份都会被删除。其他设备需要用新单词重新连接，尚未发送的更改将丢失。设备上的文章会保留。"
+  "f_this_cannot_be_undone_every__4133": {
+    "message": "此操作无法撤销。你 byphil Cloud 中的所有资料库和备份都会被删除。其他设备需要用新单词重新连接，尚未发送的更改将丢失。设备上的文章会保留。"
   },
   "f_delete_everything_6e57": {
     "message": "全部删除"
@@ -8650,5 +8650,14 @@
   },
   "f_voice_memos_play_here_once_a_2203": {
     "message": "设置资料库同步后，即可在这里播放语音备忘录。"
+  },
+  "f_email_address_5053": {
+    "message": "电子邮件地址"
+  },
+  "f_kindle_email_address_de60": {
+    "message": "Kindle 电子邮件地址"
+  },
+  "f_ip_address_cc14": {
+    "message": "IP 地址"
   }
 }

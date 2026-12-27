@@ -163,7 +163,7 @@ struct AccountProblem: View {
                 case .badEmail: Text("Enter your e-mail address.")
                 case .wrongCode: Text("This code does not fit. Check it or ask for a new one.")
                 case .tooMany: Text("Too many attempts. Please wait a bit.")
-                case .offline: Text("No answer from byPhil. Check your connection.")
+                case .offline: Text("No answer from byphil. Check your connection.")
                 case .expired: Text("Your sign-in has ended. Please sign in again.")
                 case .other(let status): Text("That did not work (error \(String(status))).")
                 case .appleNoEmail: Text("Apple did not share an e-mail address. Remove Kaivou under Settings → Apple Account → Sign in with Apple, then try again.")

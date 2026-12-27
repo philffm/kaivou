@@ -9197,78 +9197,78 @@
         }
       }
     },
-    "Delete everything in byPhil Cloud?": {
+    "Delete everything in byphil Cloud?": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "حذف كل شيء في byPhil Cloud؟"
+            "value": "حذف كل شيء في byphil Cloud؟"
           }
         },
         "de": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Alles in byPhil Cloud löschen?"
+            "value": "Alles in byphil Cloud löschen?"
           }
         },
         "es": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "¿Borrar todo en byPhil Cloud?"
+            "value": "¿Borrar todo en byphil Cloud?"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Poistetaanko kaikki byPhil Cloudista?"
+            "value": "Poistetaanko kaikki byphil Cloudista?"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Tout supprimer dans byPhil Cloud ?"
+            "value": "Tout supprimer dans byphil Cloud ?"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud のすべてを削除しますか？"
+            "value": "byphil Cloud のすべてを削除しますか？"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud의 모든 것을 삭제할까요?"
+            "value": "byphil Cloud의 모든 것을 삭제할까요?"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Excluir tudo no byPhil Cloud?"
+            "value": "Excluir tudo no byphil Cloud?"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Удалить всё в byPhil Cloud?"
+            "value": "Удалить всё в byphil Cloud?"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Видалити все в byPhil Cloud?"
+            "value": "Видалити все в byphil Cloud?"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "删除 byPhil Cloud 中的所有内容？"
+            "value": "删除 byphil Cloud 中的所有内容？"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "要刪除 byPhil Cloud 中的所有內容嗎？"
+            "value": "要刪除 byphil Cloud 中的所有內容嗎？"
           }
         }
       }
@@ -15125,154 +15125,154 @@
         }
       }
     },
-    "byPhil Cloud did not answer. Check your connection.": {
+    "byphil Cloud did not answer. Check your connection.": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "لم يستجب byPhil Cloud. تحقّق من اتصالك."
+            "value": "لم يستجب byphil Cloud. تحقّق من اتصالك."
           }
         },
         "de": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud antwortet nicht. Prüfe deine Verbindung."
+            "value": "byphil Cloud antwortet nicht. Prüfe deine Verbindung."
           }
         },
         "es": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud no responde. Comprueba tu conexión."
+            "value": "byphil Cloud no responde. Comprueba tu conexión."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud ei vastannut. Tarkista yhteys."
+            "value": "byphil Cloud ei vastannut. Tarkista yhteys."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud ne répond pas. Vérifiez votre connexion."
+            "value": "byphil Cloud ne répond pas. Vérifiez votre connexion."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloudから応答がありません。接続を確認してください。"
+            "value": "byphil Cloudから応答がありません。接続を確認してください。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud가 응답하지 않습니다. 연결을 확인하세요."
+            "value": "byphil Cloud가 응답하지 않습니다. 연결을 확인하세요."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "O byPhil Cloud não respondeu. Verifique sua conexão."
+            "value": "O byphil Cloud não respondeu. Verifique sua conexão."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud не отвечает. Проверьте соединение."
+            "value": "byphil Cloud не отвечает. Проверьте соединение."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud не відповідає. Перевірте з’єднання."
+            "value": "byphil Cloud не відповідає. Перевірте з’єднання."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud 无响应，请检查网络。"
+            "value": "byphil Cloud 无响应，请检查网络。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud 沒有回應，請檢查網路。"
+            "value": "byphil Cloud 沒有回應，請檢查網路。"
           }
         }
       }
     },
-    "byPhil Cloud needs the Support Pass.": {
+    "byphil Cloud needs the Support Pass.": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "يتطلب byPhil Cloud الـ Support Pass."
+            "value": "يتطلب byphil Cloud الـ Support Pass."
           }
         },
         "de": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud braucht den Support Pass."
+            "value": "byphil Cloud braucht den Support Pass."
           }
         },
         "es": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud requiere el Support Pass."
+            "value": "byphil Cloud requiere el Support Pass."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud vaatii Support Passin."
+            "value": "byphil Cloud vaatii Support Passin."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud nécessite le Support Pass."
+            "value": "byphil Cloud nécessite le Support Pass."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil CloudにはSupport Passが必要です。"
+            "value": "byphil CloudにはSupport Passが必要です。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud에는 Support Pass가 필요합니다."
+            "value": "byphil Cloud에는 Support Pass가 필요합니다."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "O byPhil Cloud precisa do Support Pass."
+            "value": "O byphil Cloud precisa do Support Pass."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Для byPhil Cloud нужен Support Pass."
+            "value": "Для byphil Cloud нужен Support Pass."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Для byPhil Cloud потрібен Support Pass."
+            "value": "Для byphil Cloud потрібен Support Pass."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud 需要 Support Pass。"
+            "value": "byphil Cloud 需要 Support Pass。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud 需要 Support Pass。"
+            "value": "byphil Cloud 需要 Support Pass。"
           }
         }
       }
@@ -19533,78 +19533,78 @@
         }
       }
     },
-    "No answer from byPhil. Check your connection.": {
+    "No answer from byphil. Check your connection.": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "لا رد من byPhil. تحقّق من اتصالك."
+            "value": "لا رد من byphil. تحقّق من اتصالك."
           }
         },
         "de": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil antwortet nicht. Prüfe deine Verbindung."
+            "value": "byphil antwortet nicht. Prüfe deine Verbindung."
           }
         },
         "es": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil no responde. Comprueba tu conexión."
+            "value": "byphil no responde. Comprueba tu conexión."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil ei vastaa. Tarkista yhteys."
+            "value": "byphil ei vastaa. Tarkista yhteys."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil ne répond pas. Vérifiez votre connexion."
+            "value": "byphil ne répond pas. Vérifiez votre connexion."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhilから応答がありません。接続を確認してください。"
+            "value": "byphilから応答がありません。接続を確認してください。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil이 응답하지 않습니다. 연결을 확인하세요."
+            "value": "byphil이 응답하지 않습니다. 연결을 확인하세요."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Sem resposta do byPhil. Verifique sua conexão."
+            "value": "Sem resposta do byphil. Verifique sua conexão."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil не отвечает. Проверьте соединение."
+            "value": "byphil не отвечает. Проверьте соединение."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil не відповідає. Перевірте з’єднання."
+            "value": "byphil не відповідає. Перевірте з’єднання."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil 无响应，请检查网络。"
+            "value": "byphil 无响应，请检查网络。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil 沒有回應，請檢查網路。"
+            "value": "byphil 沒有回應，請檢查網路。"
           }
         }
       }
@@ -22725,78 +22725,78 @@
         }
       }
     },
-    "Only these words open your library. Write them down or keep them in a password manager: nobody, not even byPhil, can recover them.": {
+    "Only these words open your library. Write them down or keep them in a password manager: nobody, not even byphil, can recover them.": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "هذه الكلمات وحدها تفتح مكتبتك. دوّنها أو احفظها في مدير كلمات مرور: لا أحد، ولا حتى byPhil، يستطيع استعادتها."
+            "value": "هذه الكلمات وحدها تفتح مكتبتك. دوّنها أو احفظها في مدير كلمات مرور: لا أحد، ولا حتى byphil، يستطيع استعادتها."
           }
         },
         "de": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Nur diese Wörter öffnen deine Bibliothek. Schreib sie auf oder bewahre sie in einem Passwortmanager auf: Niemand, auch byPhil nicht, kann sie wiederherstellen."
+            "value": "Nur diese Wörter öffnen deine Bibliothek. Schreib sie auf oder bewahre sie in einem Passwortmanager auf: Niemand, auch byphil nicht, kann sie wiederherstellen."
           }
         },
         "es": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Solo estas palabras abren tu biblioteca. Anótalas o guárdalas en un gestor de contraseñas: nadie, ni siquiera byPhil, puede recuperarlas."
+            "value": "Solo estas palabras abren tu biblioteca. Anótalas o guárdalas en un gestor de contraseñas: nadie, ni siquiera byphil, puede recuperarlas."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Vain nämä sanat avaavat kirjastosi. Kirjoita ne ylös tai säilytä salasanojen hallinnassa: kukaan, ei edes byPhil, voi palauttaa niitä."
+            "value": "Vain nämä sanat avaavat kirjastosi. Kirjoita ne ylös tai säilytä salasanojen hallinnassa: kukaan, ei edes byphil, voi palauttaa niitä."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Seuls ces mots ouvrent votre bibliothèque. Notez-les ou gardez-les dans un gestionnaire de mots de passe : personne, pas même byPhil, ne peut les retrouver."
+            "value": "Seuls ces mots ouvrent votre bibliothèque. Notez-les ou gardez-les dans un gestionnaire de mots de passe : personne, pas même byphil, ne peut les retrouver."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "ライブラリを開けるのはこの単語だけです。書き留めるかパスワード管理アプリに保存してください。byPhilを含め誰も復元できません。"
+            "value": "ライブラリを開けるのはこの単語だけです。書き留めるかパスワード管理アプリに保存してください。byphilを含め誰も復元できません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "이 단어로만 라이브러리를 열 수 있습니다. 적어 두거나 암호 관리자에 보관하세요. byPhil을 포함해 누구도 복구할 수 없습니다."
+            "value": "이 단어로만 라이브러리를 열 수 있습니다. 적어 두거나 암호 관리자에 보관하세요. byphil을 포함해 누구도 복구할 수 없습니다."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Só estas palavras abrem sua biblioteca. Anote ou guarde em um gerenciador de senhas: ninguém, nem o byPhil, consegue recuperá-las."
+            "value": "Só estas palavras abrem sua biblioteca. Anote ou guarde em um gerenciador de senhas: ninguém, nem o byphil, consegue recuperá-las."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Библиотеку открывают только эти слова. Запишите их или сохраните в менеджере паролей: никто, даже byPhil, не сможет их восстановить."
+            "value": "Библиотеку открывают только эти слова. Запишите их или сохраните в менеджере паролей: никто, даже byphil, не сможет их восстановить."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Бібліотеку відкривають лише ці слова. Запишіть їх або збережіть у менеджері паролів: ніхто, навіть byPhil, не зможе їх відновити."
+            "value": "Бібліотеку відкривають лише ці слова. Запишіть їх або збережіть у менеджері паролів: ніхто, навіть byphil, не зможе їх відновити."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "只有这些单词能打开你的资料库。请记下或存入密码管理器：任何人（包括 byPhil）都无法找回。"
+            "value": "只有这些单词能打开你的资料库。请记下或存入密码管理器：任何人（包括 byphil）都无法找回。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "只有這些單字能打開你的資料庫。請寫下或存入密碼管理程式：任何人（包括 byPhil）都無法找回。"
+            "value": "只有這些單字能打開你的資料庫。請寫下或存入密碼管理程式：任何人（包括 byphil）都無法找回。"
           }
         }
       }
@@ -31693,78 +31693,78 @@
         }
       }
     },
-    "Sign in under Settings → Account to use byPhil Cloud.": {
+    "Sign in under Settings → Account to use byphil Cloud.": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "سجّل الدخول من الإعدادات ← الحساب لاستخدام byPhil Cloud."
+            "value": "سجّل الدخول من الإعدادات ← الحساب لاستخدام byphil Cloud."
           }
         },
         "de": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Melde dich unter Einstellungen → Konto an, um byPhil Cloud zu nutzen."
+            "value": "Melde dich unter Einstellungen → Konto an, um byphil Cloud zu nutzen."
           }
         },
         "es": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Inicia sesión en Ajustes → Cuenta para usar byPhil Cloud."
+            "value": "Inicia sesión en Ajustes → Cuenta para usar byphil Cloud."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Kirjaudu kohdassa Asetukset → Tili käyttääksesi byPhil Cloudia."
+            "value": "Kirjaudu kohdassa Asetukset → Tili käyttääksesi byphil Cloudia."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Connectez-vous dans Réglages → Compte pour utiliser byPhil Cloud."
+            "value": "Connectez-vous dans Réglages → Compte pour utiliser byphil Cloud."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloudを使うには「設定」→「アカウント」でサインインしてください。"
+            "value": "byphil Cloudを使うには「設定」→「アカウント」でサインインしてください。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud를 쓰려면 설정 → 계정에서 로그인하세요."
+            "value": "byphil Cloud를 쓰려면 설정 → 계정에서 로그인하세요."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Entre em Ajustes → Conta para usar o byPhil Cloud."
+            "value": "Entre em Ajustes → Conta para usar o byphil Cloud."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Чтобы пользоваться byPhil Cloud, войдите в Настройки → Аккаунт."
+            "value": "Чтобы пользоваться byphil Cloud, войдите в Настройки → Аккаунт."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Щоб користуватися byPhil Cloud, увійдіть у Параметри → Обліковий запис."
+            "value": "Щоб користуватися byphil Cloud, увійдіть у Параметри → Обліковий запис."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "请在“设置”→“账户”中登录以使用 byPhil Cloud。"
+            "value": "请在“设置”→“账户”中登录以使用 byphil Cloud。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "請在「設定」→「帳號」登入以使用 byPhil Cloud。"
+            "value": "請在「設定」→「帳號」登入以使用 byphil Cloud。"
           }
         }
       }
@@ -34049,78 +34049,78 @@
         }
       }
     },
-    "Summaries from byPhil Cloud": {
+    "Summaries from byphil Cloud": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "ملخصات من byPhil Cloud"
+            "value": "ملخصات من byphil Cloud"
           }
         },
         "de": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Zusammenfassungen aus der byPhil Cloud"
+            "value": "Zusammenfassungen aus der byphil Cloud"
           }
         },
         "es": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Resúmenes de byPhil Cloud"
+            "value": "Resúmenes de byphil Cloud"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Tiivistelmät byPhil Cloudista"
+            "value": "Tiivistelmät byphil Cloudista"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Résumés par byPhil Cloud"
+            "value": "Résumés par byphil Cloud"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloudの要約"
+            "value": "byphil Cloudの要約"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud 요약"
+            "value": "byphil Cloud 요약"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Resumos do byPhil Cloud"
+            "value": "Resumos do byphil Cloud"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Изложения из byPhil Cloud"
+            "value": "Изложения из byphil Cloud"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Підсумки з byPhil Cloud"
+            "value": "Підсумки з byphil Cloud"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud 摘要"
+            "value": "byphil Cloud 摘要"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud 摘要"
+            "value": "byphil Cloud 摘要"
           }
         }
       }
@@ -40205,78 +40205,78 @@
         }
       }
     },
-    "This cannot be undone. Every library and backup in your byPhil Cloud is deleted. Your other devices have to connect again with new words, and changes they have not sent are lost. Articles on your devices stay.": {
+    "This cannot be undone. Every library and backup in your byphil Cloud is deleted. Your other devices have to connect again with new words, and changes they have not sent are lost. Articles on your devices stay.": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "لا يمكن التراجع عن هذا. ستُحذف كل مكتبة ونسخة احتياطية في byPhil Cloud. على أجهزتك الأخرى الاتصال من جديد بكلمات جديدة، وتضيع التغييرات التي لم تُرسل. تبقى المقالات على أجهزتك."
+            "value": "لا يمكن التراجع عن هذا. ستُحذف كل مكتبة ونسخة احتياطية في byphil Cloud. على أجهزتك الأخرى الاتصال من جديد بكلمات جديدة، وتضيع التغييرات التي لم تُرسل. تبقى المقالات على أجهزتك."
           }
         },
         "de": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Das lässt sich nicht rückgängig machen. Jede Bibliothek und jedes Backup in deiner byPhil Cloud wird gelöscht. Deine anderen Geräte müssen sich mit neuen Wörtern neu verbinden, und noch nicht gesendete Änderungen gehen verloren. Die Artikel auf deinen Geräten bleiben."
+            "value": "Das lässt sich nicht rückgängig machen. Jede Bibliothek und jedes Backup in deiner byphil Cloud wird gelöscht. Deine anderen Geräte müssen sich mit neuen Wörtern neu verbinden, und noch nicht gesendete Änderungen gehen verloren. Die Artikel auf deinen Geräten bleiben."
           }
         },
         "es": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "No se puede deshacer. Se borran todas las bibliotecas y copias de seguridad de tu byPhil Cloud. Tus otros dispositivos tendrán que conectarse de nuevo con palabras nuevas, y los cambios que no hayan enviado se pierden. Los artículos de tus dispositivos se conservan."
+            "value": "No se puede deshacer. Se borran todas las bibliotecas y copias de seguridad de tu byphil Cloud. Tus otros dispositivos tendrán que conectarse de nuevo con palabras nuevas, y los cambios que no hayan enviado se pierden. Los artículos de tus dispositivos se conservan."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Tätä ei voi kumota. Kaikki byPhil Cloudin kirjastot ja varmuuskopiot poistetaan. Muiden laitteidesi on yhdistettävä uudelleen uusilla sanoilla, ja lähettämättömät muutokset menetetään. Laitteillasi olevat artikkelit säilyvät."
+            "value": "Tätä ei voi kumota. Kaikki byphil Cloudin kirjastot ja varmuuskopiot poistetaan. Muiden laitteidesi on yhdistettävä uudelleen uusilla sanoilla, ja lähettämättömät muutokset menetetään. Laitteillasi olevat artikkelit säilyvät."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Cette action est irréversible. Toutes les bibliothèques et sauvegardes de votre byPhil Cloud sont supprimées. Vos autres appareils devront se reconnecter avec de nouveaux mots, et les changements non envoyés sont perdus. Les articles sur vos appareils restent."
+            "value": "Cette action est irréversible. Toutes les bibliothèques et sauvegardes de votre byphil Cloud sont supprimées. Vos autres appareils devront se reconnecter avec de nouveaux mots, et les changements non envoyés sont perdus. Les articles sur vos appareils restent."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "元に戻せません。byPhil Cloud のすべてのライブラリとバックアップが削除されます。ほかのデバイスは新しい単語で接続し直す必要があり、未送信の変更は失われます。デバイス上の記事は残ります。"
+            "value": "元に戻せません。byphil Cloud のすべてのライブラリとバックアップが削除されます。ほかのデバイスは新しい単語で接続し直す必要があり、未送信の変更は失われます。デバイス上の記事は残ります。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "되돌릴 수 없습니다. byPhil Cloud의 모든 라이브러리와 백업이 삭제됩니다. 다른 기기는 새 단어로 다시 연결해야 하며, 보내지 않은 변경 사항은 사라집니다. 기기에 있는 글은 남습니다."
+            "value": "되돌릴 수 없습니다. byphil Cloud의 모든 라이브러리와 백업이 삭제됩니다. 다른 기기는 새 단어로 다시 연결해야 하며, 보내지 않은 변경 사항은 사라집니다. 기기에 있는 글은 남습니다."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Não é possível desfazer. Todas as bibliotecas e backups no seu byPhil Cloud são excluídos. Seus outros dispositivos precisam se conectar de novo com palavras novas, e alterações não enviadas se perdem. Os artigos nos seus dispositivos permanecem."
+            "value": "Não é possível desfazer. Todas as bibliotecas e backups no seu byphil Cloud são excluídos. Seus outros dispositivos precisam se conectar de novo com palavras novas, e alterações não enviadas se perdem. Os artigos nos seus dispositivos permanecem."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Это нельзя отменить. Будут удалены все библиотеки и резервные копии в вашем byPhil Cloud. Другим устройствам придётся подключиться заново с новыми словами, а неотправленные изменения пропадут. Статьи на ваших устройствах останутся."
+            "value": "Это нельзя отменить. Будут удалены все библиотеки и резервные копии в вашем byphil Cloud. Другим устройствам придётся подключиться заново с новыми словами, а неотправленные изменения пропадут. Статьи на ваших устройствах останутся."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Це не можна скасувати. Буде видалено всі бібліотеки та резервні копії у вашому byPhil Cloud. Іншим пристроям доведеться підключитися знову з новими словами, а ненадіслані зміни зникнуть. Статті на ваших пристроях залишаться."
+            "value": "Це не можна скасувати. Буде видалено всі бібліотеки та резервні копії у вашому byphil Cloud. Іншим пристроям доведеться підключитися знову з новими словами, а ненадіслані зміни зникнуть. Статті на ваших пристроях залишаться."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "此操作无法撤销。你 byPhil Cloud 中的所有资料库和备份都会被删除。其他设备需要用新单词重新连接，尚未发送的更改将丢失。设备上的文章会保留。"
+            "value": "此操作无法撤销。你 byphil Cloud 中的所有资料库和备份都会被删除。其他设备需要用新单词重新连接，尚未发送的更改将丢失。设备上的文章会保留。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "這個動作無法復原。你 byPhil Cloud 中的所有資料庫和備份都會刪除。其他裝置需要用新的單詞重新連接，尚未傳送的變更會遺失。裝置上的文章會保留。"
+            "value": "這個動作無法復原。你 byphil Cloud 中的所有資料庫和備份都會刪除。其他裝置需要用新的單詞重新連接，尚未傳送的變更會遺失。裝置上的文章會保留。"
           }
         }
       }
@@ -44233,78 +44233,78 @@
         }
       }
     },
-    "With your Support Pass, summaries come from byPhil Cloud.": {
+    "With your Support Pass, summaries come from byphil Cloud.": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "مع Support Pass تأتي الملخصات من byPhil Cloud."
+            "value": "مع Support Pass تأتي الملخصات من byphil Cloud."
           }
         },
         "de": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Mit deinem Support Pass kommen Zusammenfassungen aus der byPhil Cloud."
+            "value": "Mit deinem Support Pass kommen Zusammenfassungen aus der byphil Cloud."
           }
         },
         "es": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Con tu Support Pass, los resúmenes vienen de byPhil Cloud."
+            "value": "Con tu Support Pass, los resúmenes vienen de byphil Cloud."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Support Passilla tiivistelmät tulevat byPhil Cloudista."
+            "value": "Support Passilla tiivistelmät tulevat byphil Cloudista."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Avec votre Support Pass, les résumés viennent de byPhil Cloud."
+            "value": "Avec votre Support Pass, les résumés viennent de byphil Cloud."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Support Passがあると、要約はbyPhil Cloudから届きます。"
+            "value": "Support Passがあると、要約はbyphil Cloudから届きます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Support Pass가 있으면 요약이 byPhil Cloud에서 옵니다."
+            "value": "Support Pass가 있으면 요약이 byphil Cloud에서 옵니다."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Com seu Support Pass, os resumos vêm do byPhil Cloud."
+            "value": "Com seu Support Pass, os resumos vêm do byphil Cloud."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "С Support Pass изложения приходят из byPhil Cloud."
+            "value": "С Support Pass изложения приходят из byphil Cloud."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Із Support Pass підсумки надходять з byPhil Cloud."
+            "value": "Із Support Pass підсумки надходять з byphil Cloud."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "启用 Support Pass 后，摘要来自 byPhil Cloud。"
+            "value": "启用 Support Pass 后，摘要来自 byphil Cloud。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "啟用 Support Pass 後，摘要來自 byPhil Cloud。"
+            "value": "啟用 Support Pass 後，摘要來自 byphil Cloud。"
           }
         }
       }
@@ -47045,154 +47045,154 @@
         }
       }
     },
-    "byPhil Cloud, which passes it on to OpenRouter and the company behind the chosen model": {
+    "byphil Cloud, which passes it on to OpenRouter and the company behind the chosen model": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud، التي تمرّره إلى OpenRouter وإلى الشركة المطوّرة للنموذج المختار"
+            "value": "byphil Cloud، التي تمرّره إلى OpenRouter وإلى الشركة المطوّرة للنموذج المختار"
           }
         },
         "de": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud, die ihn an OpenRouter und den Anbieter des gewählten Modells weitergibt"
+            "value": "byphil Cloud, die ihn an OpenRouter und den Anbieter des gewählten Modells weitergibt"
           }
         },
         "es": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud, que lo reenvía a OpenRouter y a la empresa del modelo elegido"
+            "value": "byphil Cloud, que lo reenvía a OpenRouter y a la empresa del modelo elegido"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud, joka välittää sen OpenRouterille ja valitun mallin tarjoajalle"
+            "value": "byphil Cloud, joka välittää sen OpenRouterille ja valitun mallin tarjoajalle"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud, qui le transmet à OpenRouter et à l’éditeur du modèle choisi"
+            "value": "byphil Cloud, qui le transmet à OpenRouter et à l’éditeur du modèle choisi"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud（OpenRouterと選択したモデルの提供会社に転送されます）"
+            "value": "byphil Cloud（OpenRouterと選択したモデルの提供会社に転送されます）"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud(OpenRouter와 선택한 모델의 제공 회사로 전달됨)"
+            "value": "byphil Cloud(OpenRouter와 선택한 모델의 제공 회사로 전달됨)"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud, que o repassa à OpenRouter e à empresa do modelo escolhido"
+            "value": "byphil Cloud, que o repassa à OpenRouter e à empresa do modelo escolhido"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud, который передаёт его в OpenRouter и компании выбранной модели"
+            "value": "byphil Cloud, который передаёт его в OpenRouter и компании выбранной модели"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud, який передає його в OpenRouter і компанії вибраної моделі"
+            "value": "byphil Cloud, який передає його в OpenRouter і компанії вибраної моделі"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud（它会转发给 OpenRouter 和所选模型的提供公司）"
+            "value": "byphil Cloud（它会转发给 OpenRouter 和所选模型的提供公司）"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil Cloud（它會轉交給 OpenRouter 及所選模型的供應公司）"
+            "value": "byphil Cloud（它會轉交給 OpenRouter 及所選模型的供應公司）"
           }
         }
       }
     },
-    "byPhil could not be reached. Your purchase is kept and handed over at the next start.": {
+    "byphil could not be reached. Your purchase is kept and handed over at the next start.": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "تعذّر الوصول إلى byPhil. شراؤك محفوظ وسيُسلَّم عند التشغيل التالي."
+            "value": "تعذّر الوصول إلى byphil. شراؤك محفوظ وسيُسلَّم عند التشغيل التالي."
           }
         },
         "de": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil war nicht erreichbar. Dein Kauf bleibt erhalten und wird beim nächsten Start übergeben."
+            "value": "byphil war nicht erreichbar. Dein Kauf bleibt erhalten und wird beim nächsten Start übergeben."
           }
         },
         "es": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "No se pudo contactar con byPhil. Tu compra se conserva y se enviará en el próximo inicio."
+            "value": "No se pudo contactar con byphil. Tu compra se conserva y se enviará en el próximo inicio."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhiliin ei saatu yhteyttä. Ostoksesi säilyy ja välitetään seuraavalla käynnistyksellä."
+            "value": "byphiliin ei saatu yhteyttä. Ostoksesi säilyy ja välitetään seuraavalla käynnistyksellä."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil est injoignable. Votre achat est conservé et transmis au prochain démarrage."
+            "value": "byphil est injoignable. Votre achat est conservé et transmis au prochain démarrage."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhilに接続できませんでした。購入は保持され、次回起動時に引き渡します。"
+            "value": "byphilに接続できませんでした。購入は保持され、次回起動時に引き渡します。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "byPhil에 연결할 수 없었습니다. 구매는 보관되며 다음 실행 때 전달됩니다."
+            "value": "byphil에 연결할 수 없었습니다. 구매는 보관되며 다음 실행 때 전달됩니다."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Não foi possível acessar o byPhil. Sua compra fica guardada e é enviada na próxima abertura."
+            "value": "Não foi possível acessar o byphil. Sua compra fica guardada e é enviada na próxima abertura."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Не удалось связаться с byPhil. Покупка сохранена и будет передана при следующем запуске."
+            "value": "Не удалось связаться с byphil. Покупка сохранена и будет передана при следующем запуске."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Не вдалося зв’язатися з byPhil. Покупку збережено, її буде передано під час наступного запуску."
+            "value": "Не вдалося зв’язатися з byphil. Покупку збережено, її буде передано під час наступного запуску."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "无法连接 byPhil。你的购买已保留，下次启动时提交。"
+            "value": "无法连接 byphil。你的购买已保留，下次启动时提交。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "無法連線 byPhil。你的購買已保留，下次啟動時送出。"
+            "value": "無法連線 byphil。你的購買已保留，下次啟動時送出。"
           }
         }
       }

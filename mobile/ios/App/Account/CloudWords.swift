@@ -2,7 +2,7 @@ import Foundation
 import Security
 
 /// The six words of the cloud library, kept in the iCloud Keychain when the reader wants that: the next Apple device
-/// can offer them. The Keychain is end-to-end encrypted by Apple; byPhil never sees the words.
+/// can offer them. The Keychain is end-to-end encrypted by Apple; byphil never sees the words.
 enum CloudWords {
     private static func query(_ account: String) -> [String: Any] {
         [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: "eu.byphil.kaivo.cloudwords",

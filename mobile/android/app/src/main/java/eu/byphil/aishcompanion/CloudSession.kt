@@ -16,7 +16,7 @@ object SessionRules {
     const val RENEW_WITHIN = 30L * 86_400   // renewed when less than this is left …
     const val RENEW_EVERY = 86_400L         // … at most this often
 
-    /** What to ask byPhil's AI with, as the extension does: the session while it runs, else the license key. */
+    /** What to ask byphil's AI with, as the extension does: the session while it runs, else the license key. */
     fun aiKey(session: String?, license: String, now: Long): String =
         session?.takeIf { it.isNotBlank() && (expiresAt(it) ?: Long.MAX_VALUE) > now } ?: license
 
@@ -34,7 +34,7 @@ object SessionRules {
 }
 
 /**
- * The session byPhil Cloud needs, kept in app-private storage and sealed with a key that never leaves the Android Keystore. Never part of a
+ * The session byphil Cloud needs, kept in app-private storage and sealed with a key that never leaves the Android Keystore. Never part of a
  * backup or a settings export. A value that cannot be opened any more (a restored phone) counts as signed out.
  */
 class CloudSession(context: Context) {

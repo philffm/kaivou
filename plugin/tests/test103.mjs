@@ -29,7 +29,7 @@ const ask = (extra) => new Promise((res) => { onMessage({ action: 'aiComplete', 
 let r = await ask({}); assert(r.ok, JSON.stringify(r));
 assert(/11434/.test(requests.at(-1).url) && requests.at(-1).body.model === 'qwen3:8b', JSON.stringify(requests.at(-1)));
 
-// 2) the user switches the summary model to byPhil Cloud, then to an own-key provider, mid-run
+// 2) the user switches the summary model to byphil Cloud, then to an own-key provider, mid-run
 sync.connectionMode = 'cloud'; sync.activeService = 'openai';
 r = await ask({}); assert(r.ok, JSON.stringify(r));
 assert(/byphil\.eu/.test(requests.at(-1).url) && requests.at(-1).body.model === 'openai/gpt-6.1-sol', 'without the override the active (cloud) model is used: ' + JSON.stringify(requests.at(-1)));

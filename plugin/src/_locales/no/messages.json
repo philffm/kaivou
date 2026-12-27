@@ -1914,8 +1914,8 @@
   "f_mood_483d": {
     "message": "😊 Humør"
   },
-  "f_byphil_cloud_17f0": {
-    "message": "byPhil Cloud"
+  "f_byphil_cloud_8710": {
+    "message": "byphil Cloud"
   },
   "f_ask_a_follow_up_32ca": {
     "message": "Still et oppfølgingsspørsmål…"
@@ -2531,8 +2531,8 @@
   "f_import_settings_8d81": {
     "message": "Importer innstillinger"
   },
-  "f_included_with_your_byphil_ac_42c6": {
-    "message": "Inkludert i byPhil-kontoen din – ingen API-nøkkel nødvendig."
+  "f_included_with_your_byphil_ac_e666": {
+    "message": "Inkludert i byphil-kontoen din – ingen API-nøkkel nødvendig."
   },
   "f_infrastructural_link_executi_8f72": {
     "message": "Infrastrukturlenken kunne ikke kjøres. Sjekk nettverkstilkoblingen til gatewayen."
@@ -2966,8 +2966,8 @@
   "f_sign_in_to_unlock_free_cloud_f976": {
     "message": "Logg inn for å låse opp gratis skymodeller og synkronisere sammendragene dine, eller bruk dine egne API-nøkler."
   },
-  "f_signed_in_byphil_cloud_f9ba": {
-    "message": "Logget inn · byPhil Cloud"
+  "f_signed_in_byphil_cloud_55da": {
+    "message": "Logget inn · byphil Cloud"
   },
   "f_something_went_wrong_please__7745": {
     "message": "Noe gikk galt – prøv igjen."
@@ -4461,8 +4461,8 @@
   "f_profile_text_size_motion_83ac": {
     "message": "Profil · tekststørrelse · bevegelse"
   },
-  "f_sign_in_to_use_byphil_cloud__e62e": {
-    "message": "Logg inn for å bruke byPhil Cloud-modeller"
+  "f_sign_in_to_use_byphil_cloud__ad0e": {
+    "message": "Logg inn for å bruke byphil Cloud-modeller"
   },
   "f_skip_for_now_3101": {
     "message": "Hopp over nå"
@@ -4658,8 +4658,8 @@
   "f_research_fd8d": {
     "message": "🎓 Forskning"
   },
-  "f_can_t_reach_byphil_cloud_rig_4386": {
-    "message": "Får ikke kontakt med byPhil Cloud akkurat nå."
+  "f_can_t_reach_byphil_cloud_rig_7566": {
+    "message": "Får ikke kontakt med byphil Cloud akkurat nå."
   },
   "f_check_now_0677": {
     "message": "Sjekk nå"
@@ -8407,8 +8407,8 @@
   "f_withdraw_6cb7": {
     "message": "Trekk tilbake"
   },
-  "f_byphil_cloud_which_passes_it_b809": {
-    "message": "byPhil Cloud, som sender det videre til OpenRouter og selskapet bak den valgte modellen"
+  "f_byphil_cloud_which_passes_it_9729": {
+    "message": "byphil Cloud, som sender det videre til OpenRouter og selskapet bak den valgte modellen"
   },
   "f_a_calm_start_page_in_its_own_142c": {
     "message": "En rolig startside i sin egen fane: les videre, nye artikler, strømmene dine og et søk (⌘K / Ctrl+K). Den erstatter ikke nettleserens side for ny fane."
@@ -8617,20 +8617,20 @@
   "f_part_of_the_support_pass_5af4": {
     "message": "En del av Support Pass."
   },
-  "f_encrypted_on_this_device_and_c4f7": {
-    "message": "Krypteres på denne enheten og lagres hos byPhil. Ingen server å sette opp."
+  "f_encrypted_on_this_device_and_8e57": {
+    "message": "Krypteres på denne enheten og lagres hos byphil. Ingen server å sette opp."
   },
-  "f_forgot_the_words_delete_ever_b7ed": {
-    "message": "Glemt ordene? Slett alt i byPhil Cloud…"
+  "f_forgot_the_words_delete_ever_b00d": {
+    "message": "Glemt ordene? Slett alt i byphil Cloud…"
   },
-  "f_delete_everything_in_byphil__68a3": {
-    "message": "Slett alt i byPhil Cloud…"
+  "f_delete_everything_in_byphil__9f43": {
+    "message": "Slett alt i byphil Cloud…"
   },
-  "f_delete_everything_in_byphil__fa78": {
-    "message": "Slette alt i byPhil Cloud?"
+  "f_delete_everything_in_byphil__3118": {
+    "message": "Slette alt i byphil Cloud?"
   },
-  "f_this_cannot_be_undone_every__d913": {
-    "message": "Dette kan ikke angres. Alle biblioteker og sikkerhetskopier i byPhil Cloud slettes. De andre enhetene dine må koble til på nytt med nye ord, og endringer de ikke har sendt, går tapt. Artiklene på enhetene dine blir."
+  "f_this_cannot_be_undone_every__4133": {
+    "message": "Dette kan ikke angres. Alle biblioteker og sikkerhetskopier i byphil Cloud slettes. De andre enhetene dine må koble til på nytt med nye ord, og endringer de ikke har sendt, går tapt. Artiklene på enhetene dine blir."
   },
   "f_delete_everything_6e57": {
     "message": "Slett alt"
@@ -8932,5 +8932,14 @@
   },
   "f_voice_memos_play_here_once_a_2203": {
     "message": "Talememoer kan spilles av her når en biblioteksynkronisering er satt opp."
+  },
+  "f_email_address_5053": {
+    "message": "E-postadresse"
+  },
+  "f_kindle_email_address_de60": {
+    "message": "Kindle-e-postadresse"
+  },
+  "f_ip_address_cc14": {
+    "message": "IP-adresse"
   }
 }

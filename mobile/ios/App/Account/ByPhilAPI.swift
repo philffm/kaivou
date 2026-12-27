@@ -1,6 +1,6 @@
 import Foundation
 
-/// byPhil's account service, as the extension uses it: sign-in with a code sent by e-mail (no password), the Support
+/// byphil's account service, as the extension uses it: sign-in with a code sent by e-mail (no password), the Support
 /// Pass and the cloud. Nothing of the system goes along with a request: no cookies, no cache.
 struct ByPhilAPI: Sendable {
     struct User: Codable, Equatable, Sendable {
@@ -39,7 +39,7 @@ struct ByPhilAPI: Sendable {
         self.session = session
     }
 
-    /// byPhil's own address; a debug build can be pointed at a test server (`-KaivoAPI http://localhost:3926`).
+    /// byphil's own address; a debug build can be pointed at a test server (`-KaivoAPI http://localhost:3926`).
     static var standard: URL { LaunchOptions.api ?? URL(string: "https://api.byphil.eu")! }
 
     static let plain: URLSession = {

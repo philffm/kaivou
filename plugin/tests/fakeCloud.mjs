@@ -1,4 +1,4 @@
-// A stand-in for byPhil's cloud routes (byphilapi src/routes/cloud.js): the same addresses, answers and refusals.
+// A stand-in for byphil's cloud routes (byphilapi src/routes/cloud.js): the same addresses, answers and refusals.
 export function createFakeCloud({ pass = true, token = 'session', quota = 1e9, available = true, noBatch = !!process.env.AISH_CLOUD_OLD, noUpload = false } = {}) {
   const files = new Map(), log = [];
   const state = { pass, token, quota, available, noBatch, noUpload };   // noUpload: bundles come, but are not taken

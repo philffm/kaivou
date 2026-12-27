@@ -351,7 +351,7 @@ enum LaunchOptions {
     static var screenshots: Bool { debugValue("KaivoScreenshots") != nil }
     /// `-KaivoWriteBack YES`: runs of the library also write back. For trying it against a test place.
     static var writeBack: Bool { debugValue("KaivoWriteBack") != nil }
-    /// `-KaivoAPI http://localhost:3926`: byPhil's service stood in for by a test server.
+    /// `-KaivoAPI http://localhost:3926`: byphil's service stood in for by a test server.
     static var api: URL? { debugValue("KaivoAPI").flatMap { URL(string: $0) } }
     /// Made-up feeds and articles instead of the real ones (never in a release build).
     static var samples: Bool { screenshots || debugValue("KaivoSamples") != nil }

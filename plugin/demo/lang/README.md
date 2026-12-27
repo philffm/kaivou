@@ -74,7 +74,7 @@ Per clip (read it in `videos/src/clips.ts`; the `en` and `de` texts are your sou
   extension says them in your language (strings in `_locales`), then the two summary sentences from `scenarios['in.s0']`, `['in.s1']`.
 
 Use the extension's own words for its screens and buttons in cues and voiceovers (as they appear in `_locales/<code>/`) so what is said matches what is seen.
-Never claim more than the English text does. Do not translate "AI Summary Helper", "Kindle", "Ollama", "byPhil Cloud".
+Never claim more than the English text does. Do not translate "AI Summary Helper", "Kindle", "Ollama", "byphil Cloud".
 
 ## Chinese: `zh` (simplified) and `zh-tw` (traditional)
 

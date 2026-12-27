@@ -433,7 +433,7 @@ export async function dispatchToLocalSend(article) {
     }
 }
 
-/** Sends the article's full text to the paired phone (end-to-end encrypted through the byPhil inbox) to read on the go. */
+/** Sends the article's full text to the paired phone (end-to-end encrypted through the byphil inbox) to read on the go. */
 export async function sendToPhone(article) {
     const toast = (m) => { if (hist.ui) hist.ui.showToast(m); };
     const openPanel = () => import('../settingsNav.js').then((m) => m.openSettingsPanel('phoneinbox')).catch(() => {});

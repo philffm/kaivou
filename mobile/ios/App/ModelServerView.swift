@@ -24,7 +24,7 @@ struct ModelServerView: View {
     var body: some View {
         Form {
             if active?.fromAccount == true {
-                Section { Label("With your Support Pass, summaries come from byPhil Cloud.", systemImage: "checkmark.circle.fill") }
+                Section { Label("With your Support Pass, summaries come from byphil Cloud.", systemImage: "checkmark.circle.fill") }
             }
             if device != .unsupported { onDevice }
             Section {

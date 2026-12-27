@@ -6,7 +6,7 @@
 /* exported cloudRegionHeader, usedModelOf, noteCloudRoute, LOCAL_URL, aiFetch, aiJobs, aiResyncAsked, aiComplete */
 
 // ── One-shot AI completion (feed recaps, tone scoring) ──────────────────────
-// Same connection logic as the page summarizer (byPhil Cloud, own key, or a
+// Same connection logic as the page summarizer (byphil Cloud, own key, or a
 // local Ollama), but non-streaming and callable from any extension page.
 
 const AISH_API_BASE = 'https://api.byphil.eu';

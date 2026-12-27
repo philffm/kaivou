@@ -51,7 +51,7 @@ async function claimCheckout({ sessionId, confirm = null, local, sync, fetchFn, 
 
     if (body.state === 'signed_in' && typeof body.token === 'string' && record) {
         await local.set({ [SK.token]: body.token, [SK.user]: record, ...license, [SK.otpId]: null, [SK.otpEmail]: null, [SK.otpExpiresAt]: null, [SK.otpRequestedAt]: null });
-        // Signed in: the byPhil cloud is the default, unless an own API already works (same rule as a code sign-in).
+        // Signed in: the byphil cloud is the default, unless an own API already works (same rule as a code sign-in).
         try {
             const s = await sync.get(['connectionMode', 'activeService']);
             const l = await local.get([SK.servicesConfig]);

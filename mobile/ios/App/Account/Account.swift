@@ -1,7 +1,7 @@
 import Foundation
 import Observation
 
-/// The byPhil account signed in in the app. The session is kept in the Keychain, on this device only; the sync of a
+/// The byphil account signed in in the app. The session is kept in the Keychain, on this device only; the sync of a
 /// cloud library and the summaries of the Support Pass read it from there.
 @MainActor
 @Observable
@@ -127,7 +127,7 @@ final class Account {
 
     func appleStopped() { problem = .apple }
 
-    /// Safari hands the app the session it asks byPhil Cloud with (bg/nativeLibrary.js). Where that is a sign-in that
+    /// Safari hands the app the session it asks byphil Cloud with (bg/nativeLibrary.js). Where that is a sign-in that
     /// still holds, it is offered; nothing is taken over without the tap.
     func lookAtSafari(now: Date = .now) async {
         guard session == nil, let connection = safari(), connection.mode == "cloud",

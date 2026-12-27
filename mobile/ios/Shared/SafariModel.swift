@@ -6,7 +6,7 @@ struct ModelConnection: Codable, Equatable {
     /// "cloud" (the hosted service) or "own" (the reader's key or server).
     var mode: String
     var service: String
-    /// What the reader reads: "Mistral", "byPhil Cloud".
+    /// What the reader reads: "Mistral", "byphil Cloud".
     var name: String
     /// "openai" (chat completions, also Ollama's own address) or "gemini".
     var format: String

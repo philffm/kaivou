@@ -22,10 +22,10 @@ store.connectionMode = 'cloud'; store.activeService = 'ollama';
 try { await imp('popup.js'); } catch (e) { console.log('import', e.message); }
 d.dispatchEvent(new w.Event('DOMContentLoaded'));
 await tick(300);
-assert(/byPhil Cloud/.test(d.getElementById('modelStatusText').textContent), 'cloud footer status');
+assert(/byphil Cloud/.test(d.getElementById('modelStatusText').textContent), 'cloud footer status');
 assert(d.getElementById('modelNote').style.display !== 'none', 'cloud note visible');
 const seg = () => [...d.querySelectorAll('#modelModeGrid button')];
-assert.equal(seg().length, 3, 'three source buttons in cloud mode (byPhil Cloud, Own key, Ollama)');
+assert.equal(seg().length, 3, 'three source buttons in cloud mode (byphil Cloud, Own key, Ollama)');
 assert.equal(seg()[0].getAttribute('aria-pressed'), 'true');
 assert.equal(d.getElementById('setCustomModelBtn').style.display, 'none', 'no "+" in cloud mode');
 seg()[2].click(); await tick(120);

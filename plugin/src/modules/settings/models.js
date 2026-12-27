@@ -36,7 +36,7 @@ export async function initModelSettings(storageData) {
     if (!modelSelect || !cloudModeContainer || !developerModeContainer) return;
 
     // ── 1. Restore & Bind Connection Mode Toggles ───────────────────
-    // Three tabs, two stored modes: byPhil Cloud = 'cloud'; Own key and Ollama are both 'local'
+    // Three tabs, two stored modes: byphil Cloud = 'cloud'; Own key and Ollama are both 'local'
     // and differ only by activeService (Ollama is not listed among the own-key providers).
     const tabOf = (mode, service) => mode === 'cloud' ? 'cloud' : (service === 'ollama' ? 'ollama' : 'local');
     const currentMode = storageData.connectionMode || 'cloud';

@@ -1,7 +1,7 @@
 // modules/inboxManager.js
 // The extension's side of the phone inbox: pair a phone, collect the links it shared, hand them to the user, unpair.
 //
-// The phone encrypts each link and appends it to a small inbox on the byPhil server; this module collects, decrypts and
+// The phone encrypts each link and appends it to a small inbox on the byphil server; this module collects, decrypts and
 // de-duplicates them. It never opens a page itself: links wait in `inbox:pending` until the user taps Summarize or Dismiss.
 //
 // Nothing here touches chrome.* directly: fetch and storage are injected (defaults are the real ones), so the same code runs
@@ -16,7 +16,7 @@ import { pageKeyForUrl } from './pageKey.js';
 import { newInboxSecrets, newVaultSecrets, tokenHash, pairingPayload, decryptMessage, encryptArticle, encryptVault, decryptVault, toB64u } from './inboxCrypto.js';
 import { localEntries, mergeEntries, planChanges, sameEntries, cleanEntries } from './feedSync.js';
 
-// The first segment after the project is the collection name in the byPhil database: aish_inboxes (its items: aish_inbox_items).
+// The first segment after the project is the collection name in the byphil database: aish_inboxes (its items: aish_inbox_items).
 export const INBOX_API = 'https://api.byphil.eu/v1/projects/ai_summary_helper/aish_inboxes';
 export const PAGE_SIZE = 50;
 export const MAX_PAGES = 4;        // per poll; the rest is collected on the next one

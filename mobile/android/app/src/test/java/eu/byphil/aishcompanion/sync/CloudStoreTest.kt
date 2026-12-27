@@ -17,7 +17,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.util.Base64
 
-/** byPhil's cloud routes as byphilapi answers them (src/routes/cloud.js). */
+/** byphil's cloud routes as byphilapi answers them (src/routes/cloud.js). */
 private class FakeCloud(var bundles: Boolean = true) : Dispatcher() {
     val files = LinkedHashMap<String, Pair<ByteArray, String>>()
     val log = ArrayList<String>()
@@ -136,7 +136,7 @@ class CloudStoreTest {
         assertEquals(emptyList<String>(), done.errors); assertEquals(90, done.pulled); assertEquals(90, phone.keys("note:").size)
         assertEquals("three requests for ninety files", 3, cloud.log.count { it.startsWith("POST /v1/cloud/files") })
         assertTrue(cloud.log.none { it.startsWith("GET /v1/cloud/file r") || it.startsWith("GET /v1/cloud/file kaivo-sync/r/") })
-        assertEquals("byPhil Cloud", library.config()!!.label())
+        assertEquals("byphil Cloud", library.config()!!.label())
     }
 
     /** A library larger than one short run: it goes on by itself, and the count never starts again. */

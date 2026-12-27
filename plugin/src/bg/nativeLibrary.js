@@ -83,7 +83,7 @@
             const token = all['account:token'];
             const key = (token && !(expired && expired(token)) && token) || all['account:licenseKey'] || '';
             return {
-                mode: 'cloud', service: 'cloud', name: 'byPhil Cloud', format: 'openai',
+                mode: 'cloud', service: 'cloud', name: 'byphil Cloud', format: 'openai',
                 url: 'https://api.byphil.eu/v1/projects/ai_summary_helper/chat',
                 model: str(s.preferredCloudModel, 200) || 'google/gemini-3.8-flash',
                 key: str(key, 8000), installId, region: s.cloudRegionPref === 'prefer-eu' ? 'prefer-eu' : '',

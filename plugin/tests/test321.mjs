@@ -20,7 +20,7 @@ assert(!Buffer.from(files.get(path)).toString('latin1').includes('sound of a mem
 assert.deepEqual(await cloud.fetch('n_abc123'), sound);
 await assert.rejects(cloud.fetch('n_other'), (e) => e.kind === 'notYet', 'a memo whose sound is not up yet says so');
 assert.deepEqual(await cloud.put('n_big', new Uint8Array(MEMO_MAX_BYTES + 1)), { uploaded: false, reason: 'tooBig' });
-store.put = async () => { throw new Error('This file is too large for byPhil Cloud.'); };
+store.put = async () => { throw new Error('This file is too large for byphil Cloud.'); };
 assert.deepEqual(await cloud.put('n_413', sound), { uploaded: false, reason: 'tooBig' }, 'a 413 is no error that repeats');
 await cloud.remove('n_abc123'); assert.equal(files.size, 0);
 await assert.rejects(createMemoCloud({ open: async () => null }).fetch('n_x'), (e) => e.kind === 'noLibrary');

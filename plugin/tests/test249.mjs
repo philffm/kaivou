@@ -41,7 +41,7 @@ assert.equal(box.classList.contains('is-switching'), false);
 assert.equal(store.activeService, 'ollama');
 assert.equal(d.getElementById('ollamaTutorialContainer').style.display, 'block');
 
-// → byPhil Cloud: the container is gone, nothing is left hidden for the next switch
+// → byphil Cloud: the container is gone, nothing is left hidden for the next switch
 pick('modeCloud'); await settled();
 assert.equal(box.style.display, 'none');
 assert.equal(box.classList.contains('is-switching'), false);

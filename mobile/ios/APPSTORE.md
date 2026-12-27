@@ -33,7 +33,7 @@ checklist, not legal advice.
 | --- | --- | --- | --- |
 | 1 | 2.1 | Done: what Safari saves arrives in the app (seen on a device). | Two-way sync later. |
 | 2 | 3.1.1, 4.4 | Done: the iOS extension shows no prices, checkout, donation or license key field (`modules/storeBuild.js`, test294); the pass is sold in the app (see Money). | A pass bought elsewhere is honoured (3.1.3(b)). |
-| 3 | 5.1.2(i) | Done: the extension (iOS build) and the app name the recipient and ask before the first request to a host on the internet; the local network needs no yes; withdraw under Models & API (extension) and Model (app). test295, ConsentTests. | The privacy policy already names byPhil Cloud, OpenRouter and the model provider (`plugin/src/privacy.md`); check the web copy before submitting. Desktop and Android do not ask. |
+| 3 | 5.1.2(i) | Done: the extension (iOS build) and the app name the recipient and ask before the first request to a host on the internet; the local network needs no yes; withdraw under Models & API (extension) and Model (app). test295, ConsentTests. | The privacy policy already names byphil Cloud, OpenRouter and the model provider (`plugin/src/privacy.md`); check the web copy before submitting. Desktop and Android do not ask. |
 | 4 | 5.1.1(v) | Done: the app deletes the account (Settings > Account and Support Pass > Delete account); the extension too. | Apple subscriptions are cancelled by the buyer; the app says so. |
 | 5 | Developer Program | Active since 2026-11-26 (Individual, team `BZKS624HDA`; renews 2027-11-27). App record "Kaivou: Save & Read Later" (until 2026-11-27 "Kaivou: Read Later & AI Summary"), bundle ID `eu.byphil.kaivo`, SKU `kaivo-ios`. First TestFlight build 2.2.57 (20257) uploaded 2026-11-26, from uncommitted files on top of `3c4983b7`. Later uploads: `scripts/upload-testflight.sh`; 2.2.57 (20257.2611271404) on 2026-11-27 with the reader's Appearance sheet; latest 2.2.57 (20257.2611271948) the same day, with the library in the extension's format and the Sync screen (fetch only). | EU trader status entered (Hamburg service address, public phone and info@byphil.eu); e-mail verified, supporting documents to be uploaded by the owner. Trader details: Hamburg service address from philwornath.com/legal as the public address (phone and e-mail open; proof such as a bill; the membership address stays). A change of the member name to the full legal name is requested. |
 
@@ -90,7 +90,7 @@ From reading the code; **not yet tested on a device**.
 | Read aloud / podcast after closing the popup | likely stops | native player in the app |
 | Folder sync and Syncthing (`showDirectoryPicker`) | no | S3 / WebDAV (Nextcloud); later a folder in the Files app, natively |
 | Browser bookmarks, "search the web" | Safari lacks the APIs | – |
-| Built-in browser AI (Chrome, Firefox) | no | own key or byPhil Cloud; later Apple's on-device models from the app |
+| Built-in browser AI (Chrome, Firefox) | no | own key or byphil Cloud; later Apple's on-device models from the app |
 | Ollama on `localhost` | no: the phone has no local server | address of a computer on the network (needs testing) |
 | MCP (AI apps reading the library) | no relay can run on the phone | desktop only |
 | LocalSend | doubtful (direct network transfer) | share sheet |
@@ -103,8 +103,8 @@ The Support Pass is sold in the app as an auto-renewable subscription (decided 2
 16 days. The extension still sells nothing.
 
 * App: `App/Account` (e-mail code sign-in, session in the Keychain, account deletion), `App/Pass` (StoreKit 2; a
-  purchase carries the account as appAccountToken, is handed to byPhil and finished only once the service answered for
-  good; restore), byPhil Cloud under Settings > Sync.
+  purchase carries the account as appAccountToken, is handed to byphil and finished only once the service answered for
+  good; restore), byphil Cloud under Settings > Sync.
 * Local testing: `Tests/Kaivo.storekit` (used by the unit tests and when run from Xcode).
 * Server (byphilapi, `docs/APPLE.md`, `docs/CLOUD.md`): verifies Apple's signature, one pass for Stripe and Apple,
   sandbox purchases for `BILLING_TESTERS` only, or for everyone while `APPLE_SANDBOX_OPEN=true` (during the review).

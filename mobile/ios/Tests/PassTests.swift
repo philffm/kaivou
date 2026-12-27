@@ -3,7 +3,7 @@ import StoreKitTest
 import XCTest
 @testable import Kaivo
 
-/// Buying the pass against the local StoreKit test store (Kaivo.storekit), with byPhil stood in for.
+/// Buying the pass against the local StoreKit test store (Kaivo.storekit), with byphil stood in for.
 @MainActor
 final class PassTests: XCTestCase {
     private var vault = SyncVault(scope: "test-pass")

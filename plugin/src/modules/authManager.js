@@ -552,7 +552,7 @@ async function verifyOtp(view) {
 
         await StorageManager.set(authData);
 
-        // Signed in: the byPhil cloud model is the default. Only a working own API (key set, or a keyless local model) keeps the app in "local".
+        // Signed in: the byphil cloud model is the default. Only a working own API (key set, or a keyless local model) keeps the app in "local".
         try {
             const sync = await chrome.storage.sync.get(['connectionMode', 'activeService', 'preferredCloudModel']);
             const loc = await chrome.storage.local.get([SK.servicesConfig]);

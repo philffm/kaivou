@@ -1,7 +1,7 @@
 import SwiftUI
 import UIKit
 
-/// Connect to byPhil Cloud: join the library that is there with its six words, or start one from this device.
+/// Connect to byphil Cloud: join the library that is there with its six words, or start one from this device.
 struct CloudSetupView: View {
     @Environment(SyncModel.self) private var sync
     @Environment(Account.self) private var account
@@ -39,7 +39,7 @@ struct CloudSetupView: View {
         }) {
             CodeScanner { scanned = $0 }
         }
-        .navigationTitle(Text(verbatim: "byPhil Cloud"))
+        .navigationTitle(Text(verbatim: "byphil Cloud"))
         .navigationBarTitleDisplayMode(.inline)
         .task { await look() }
     }
@@ -111,11 +111,11 @@ struct CloudSetupView: View {
         Section {
             Button("Forgot the words? Delete the cloud library…", role: .destructive) { deleting = true }
                 .accessibilityIdentifier("cloud-delete")
-                .confirmationDialog("Delete everything in byPhil Cloud?", isPresented: $deleting, titleVisibility: .visible) {
+                .confirmationDialog("Delete everything in byphil Cloud?", isPresented: $deleting, titleVisibility: .visible) {
                     Button("Delete everything", role: .destructive) { Task { await deleteCloud() } }
                     Button("Cancel", role: .cancel) {}
                 } message: {
-                    Text("This cannot be undone. Every library and backup in your byPhil Cloud is deleted. Your other devices have to connect again with new words, and changes they have not sent are lost. Articles on your devices stay.")
+                    Text("This cannot be undone. Every library and backup in your byphil Cloud is deleted. Your other devices have to connect again with new words, and changes they have not sent are lost. Articles on your devices stay.")
                 }
         }
     }
@@ -139,7 +139,7 @@ struct CloudSetupView: View {
         } header: {
             Text("Your six words")
         } footer: {
-            Text("Only these words open your library. Write them down or keep them in a password manager: nobody, not even byPhil, can recover them.")
+            Text("Only these words open your library. Write them down or keep them in a password manager: nobody, not even byphil, can recover them.")
         }
         Section {
             Button("I saved them, start") { connect(new: true) }
@@ -159,12 +159,12 @@ struct CloudSetupView: View {
             Group {
                 switch problem {
                 case .wrongWords: Text("The passphrase does not fit this place. Nothing was changed.")
-                case .signIn: Text("Sign in under Settings → Account to use byPhil Cloud.")
-                case .passNeeded: Text("byPhil Cloud needs the Support Pass.")
+                case .signIn: Text("Sign in under Settings → Account to use byphil Cloud.")
+                case .passNeeded: Text("byphil Cloud needs the Support Pass.")
                 case .full: Text("Your cloud storage is full.")
                 case .notACode: Text("This is not a Kaivou library code.")
                 case .other(let said): Text(verbatim: said)
-                default: Text("byPhil Cloud did not answer. Check your connection.")
+                default: Text("byphil Cloud did not answer. Check your connection.")
                 }
             }
             .font(.footnote.weight(.semibold))

@@ -8,10 +8,10 @@ import UIKit
 enum AppleSignIn {
     static func newNonce() -> String { (0..<32).map { _ in String(format: "%02x", UInt8.random(in: .min ... .max)) }.joined() }
 
-    /// What goes into the request to Apple; byPhil gets the value itself and compares.
+    /// What goes into the request to Apple; byphil gets the value itself and compares.
     static func hashed(_ nonce: String) -> String { SHA256.hash(data: Data(nonce.utf8)).map { String(format: "%02x", $0) }.joined() }
 
-    /// Asks Apple again and answers with the code byPhil needs to revoke; nil when the reader stops.
+    /// Asks Apple again and answers with the code byphil needs to revoke; nil when the reader stops.
     @MainActor
     static func confirm() async -> String? {
         let asking = Asking()

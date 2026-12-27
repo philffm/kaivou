@@ -25,7 +25,7 @@ export const LIMITS = {
     putsPerHourPerVault: 120,
     vaultIdleTtlMs: 365 * 24 * 3600e3,
 };
-// Collection names in the byPhil database. The first path segment is the collection (`aish_inboxes`); the items live in
+// Collection names in the byphil database. The first path segment is the collection (`aish_inboxes`); the items live in
 // `aish_inbox_items` and are reached through /{id}/items.
 const COLLECTIONS = { inboxes: 'aish_inboxes', items: 'aish_inbox_items' };
 const BASE = `/v1/projects/ai_summary_helper/${COLLECTIONS.inboxes}`;

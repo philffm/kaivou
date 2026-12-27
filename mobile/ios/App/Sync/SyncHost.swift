@@ -61,7 +61,7 @@ final class SyncHost: @unchecked Sendable {
     }
 
     private let storage: SyncStoring
-    /// The session of the account signed in in the app, asked for each request to byPhil Cloud.
+    /// The session of the account signed in in the app, asked for each request to byphil Cloud.
     private let account: @Sendable () -> String?
     /// The chosen folder of a library in Files; nil where none can be.
     private let folder: PlaceFolder?
@@ -109,7 +109,7 @@ final class SyncHost: @unchecked Sendable {
             }
             context.setObject(makeHost(), forKeyedSubscript: "__host" as NSString)
             for (source, url) in sources { context.evaluateScript(source, withSourceURL: url) }
-            // a test server in a debug build; otherwise byPhil's own address, as the extension knows it
+            // a test server in a debug build; otherwise byphil's own address, as the extension knows it
             let api = cloudAPI.map { ", cloudApi: " + String(decoding: (try? JSONEncoder().encode($0.absoluteString)) ?? Data("null".utf8), as: UTF8.self) } ?? ""
             context.evaluateScript("var storage = __createStorage(); var sync = AISH_APP.createSync({ storage: storage, log: console.log, writeBack: \(writeBack), folder: __placeFolder(), session: __session\(api) });")
             if let thrown { throw Failure(description: thrown) }

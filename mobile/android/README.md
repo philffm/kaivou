@@ -1,6 +1,6 @@
 # AISH Companion (Android)
 
-A companion for the Kaivou browser extension. Everything goes through the **library** you join (Settings → Library sync: byPhil Cloud, a Nextcloud/WebDAV
+A companion for the Kaivou browser extension. Everything goes through the **library** you join (Settings → Library sync: byphil Cloud, a Nextcloud/WebDAV
 folder or an S3 bucket), end-to-end encrypted:
 
 * **Browser → phone:** what you save in the browser (articles with their summaries and highlights, notes, tags, the feed list) arrives with the library
@@ -42,7 +42,7 @@ vectors in `src/test/resources/` (`feed-sync-vector.json`, `sync-vector.json`, `
 
 ## Library
 Settings → **Library sync** joins the library of the browser: scan its QR code (Google's code scanner, no camera permission) or paste the code, then the
-passphrase. The old pairing through the byPhil inbox is gone from the app: a phone that was paired keeps the articles it received, and its stored keys are removed.
+passphrase. The old pairing through the byphil inbox is gone from the app: a phone that was paired keeps the articles it received, and its stored keys are removed.
 
 ## Notes
 * Articles: stored as JSON v2 (the text, `tags` and highlights `hl` of one article), plain text blocks only (`h1 h2 h3 p li q pre`), at most 4 MB after decompression.

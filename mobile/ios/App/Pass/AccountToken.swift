@@ -1,6 +1,6 @@
 import Foundation
 
-/// The UUID a purchase carries (StoreKit's appAccountToken), made from the byPhil account id, so that Apple's renewals and
+/// The UUID a purchase carries (StoreKit's appAccountToken), made from the byphil account id, so that Apple's renewals and
 /// refunds name the account. The same rule is on the server (byphilapi src/services/appleAccountToken.js); both test the
 /// same example. a15bca5e-iiii-8iii-aiii-iiiiiiiiiiii, i = the 15-character id (a-z, 0-9) as 22 hex digits.
 enum AccountToken {

@@ -45065,126 +45065,126 @@
         }
       }
     },
-    "112200bbfc4ca0a2507f97b7a3aff119b3aa009ca7e7712926accaa11a040f62": {
-      "en": "byPhil Cloud",
+    "f90eb3f84f6e2361bf3c12590327220bf38809745d9f56464631632e09432766": {
+      "en": "byphil Cloud",
       "translations": {
         "de": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-09-14T09:20:40.624Z",
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-14T09:13:08.923Z",
           "model": "google/gemini-3.7-flash"
         },
         "fr": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-09-14T09:20:56.919Z",
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-14T09:13:20.922Z",
           "model": "google/gemini-3.7-flash"
         },
         "es": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-09-14T09:21:10.722Z",
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-14T09:13:31.268Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-09-14T09:21:28.396Z",
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-14T09:13:56.743Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh-TW": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-09-14T09:21:46.136Z",
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-14T09:14:21.264Z",
           "model": "google/gemini-3.7-flash"
         },
         "ja": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-09-14T09:22:04.484Z",
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-14T09:14:30.364Z",
           "model": "google/gemini-3.7-flash"
         },
         "ko": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-09-14T09:22:12.487Z",
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-14T09:14:50.983Z",
           "model": "google/gemini-3.7-flash"
         },
         "pt": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-09-14T09:22:29.867Z",
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-14T09:15:08.054Z",
           "model": "google/gemini-3.7-flash"
         },
         "hi": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-09-14T09:22:44.791Z",
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-14T09:15:21.134Z",
           "model": "google/gemini-3.7-flash"
         },
         "vi": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-09-14T09:23:04.215Z",
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-14T09:15:48.147Z",
           "model": "google/gemini-3.7-flash"
         },
         "it": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T17:45:30.361Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T12:52:01.770Z",
+          "model": "google/gemini-3.7-flash"
         },
         "nl": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T17:45:30.361Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T12:51:01.773Z",
+          "model": "google/gemini-3.7-flash"
         },
         "sv": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T18:38:00.682Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T12:58:42.494Z",
+          "model": "google/gemini-3.7-flash"
         },
         "da": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T18:39:46.531Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T13:00:05.093Z",
+          "model": "google/gemini-3.7-flash"
         },
         "no": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T18:41:31.274Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T13:00:47.351Z",
+          "model": "google/gemini-3.7-flash"
         },
         "fi": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T18:45:14.515Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T13:02:20.670Z",
+          "model": "google/gemini-3.7-flash"
         },
         "id": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T18:47:10.430Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T12:55:29.367Z",
+          "model": "google/gemini-3.7-flash"
         },
         "pl": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T18:49:10.087Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T12:56:10.958Z",
+          "model": "google/gemini-3.7-flash"
         },
         "ru": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T18:51:51.687Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T12:52:45.848Z",
+          "model": "google/gemini-3.7-flash"
         },
         "uk": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T18:53:34.813Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T12:53:19.136Z",
+          "model": "google/gemini-3.7-flash"
         },
         "tr": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T18:55:40.244Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T12:54:46.693Z",
+          "model": "google/gemini-3.7-flash"
         },
         "th": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T19:01:36.803Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T12:56:44.571Z",
+          "model": "google/gemini-3.7-flash"
         },
         "ar": {
-          "text": "byPhil Cloud",
-          "translatedAt": "2026-11-26T19:06:00.775Z",
-          "model": "claude-sonnet-5-5"
+          "text": "byphil Cloud",
+          "translatedAt": "2026-10-18T12:58:11.587Z",
+          "model": "google/gemini-3.7-flash"
         },
         "fil": {
-          "text": "byPhil Cloud",
+          "text": "byphil Cloud",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -45245,56 +45245,56 @@
         }
       }
     },
-    "bbb902f8ece24a05128c0440937fd060bacb46d40734d18a45513ce960605013": {
-      "en": "Use your byPhil account — no API key to manage. The bookmarklet calls the byPhil Cloud API with your session.",
+    "c6f0e320f3628648c512142b02029286472183693ed49df6a73c82db57913ae4": {
+      "en": "Use your byphil account — no API key to manage. The bookmarklet calls the byphil Cloud API with your session.",
       "translations": {
         "de": {
-          "text": "Nutzen Sie Ihr byPhil-Konto – ganz ohne eigenen API-Schlüssel. Das Bookmarklet greift über Ihre Sitzung sicher auf die byPhil Cloud API zu.",
+          "text": "Nutzen Sie Ihr byphil-Konto – ganz ohne eigenen API-Schlüssel. Das Bookmarklet greift über Ihre Sitzung sicher auf die byphil Cloud API zu.",
           "translatedAt": "2026-09-14T09:20:40.624Z",
           "model": "google/gemini-3.7-flash"
         },
         "fr": {
-          "text": "Utilisez votre compte byPhil — aucune clé API à gérer. Le bookmarklet appelle l'API byPhil Cloud avec votre session.",
+          "text": "Utilisez votre compte byphil — aucune clé API à gérer. Le bookmarklet appelle l'API byphil Cloud avec votre session.",
           "translatedAt": "2026-09-14T09:20:56.919Z",
           "model": "google/gemini-3.7-flash"
         },
         "es": {
-          "text": "Usa tu cuenta de byPhil: no necesitas gestionar ninguna API key. El bookmarklet se conecta a la API de byPhil Cloud mediante tu sesión.",
+          "text": "Usa tu cuenta de byphil: no necesitas gestionar ninguna API key. El bookmarklet se conecta a la API de byphil Cloud mediante tu sesión.",
           "translatedAt": "2026-09-14T09:21:10.722Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh": {
-          "text": "使用你的 byPhil 账号——无需管理 API key。Bookmarklet 会通过你的会话直接调用 byPhil Cloud API。",
+          "text": "使用你的 byphil 账号——无需管理 API key。Bookmarklet 会通过你的会话直接调用 byphil Cloud API。",
           "translatedAt": "2026-09-14T09:21:28.396Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh-TW": {
-          "text": "使用你的 byPhil 帳號——無需自行管理 API Key。Bookmarklet 會透過你的登入工作階段直接呼叫 byPhil Cloud API。",
+          "text": "使用你的 byphil 帳號——無需自行管理 API Key。Bookmarklet 會透過你的登入工作階段直接呼叫 byphil Cloud API。",
           "translatedAt": "2026-09-14T09:21:46.136Z",
           "model": "google/gemini-3.7-flash"
         },
         "ja": {
-          "text": "byPhilアカウントを使用すれば、APIキーの管理は不要です。ブックマークレットはお客様のセッションを使ってbyPhil Cloud APIを呼び出します。",
+          "text": "byphilアカウントを使用すれば、APIキーの管理は不要です。ブックマークレットはお客様のセッションを使ってbyphil Cloud APIを呼び出します。",
           "translatedAt": "2026-09-14T09:22:04.484Z",
           "model": "google/gemini-3.7-flash"
         },
         "ko": {
-          "text": "byPhil 계정을 사용하면 API 키를 따로 관리할 필요가 없습니다. 북마클릿이 로그인 세션을 통해 byPhil Cloud API를 호출합니다.",
+          "text": "byphil 계정을 사용하면 API 키를 따로 관리할 필요가 없습니다. 북마클릿이 로그인 세션을 통해 byphil Cloud API를 호출합니다.",
           "translatedAt": "2026-09-14T09:22:12.487Z",
           "model": "google/gemini-3.7-flash"
         },
         "pt": {
-          "text": "Use sua conta byPhil — sem precisar gerenciar chaves de API. O bookmarklet chama a API da byPhil Cloud com a sua sessão.",
+          "text": "Use sua conta byphil — sem precisar gerenciar chaves de API. O bookmarklet chama a API da byphil Cloud com a sua sessão.",
           "translatedAt": "2026-09-14T09:22:29.867Z",
           "model": "google/gemini-3.7-flash"
         },
         "hi": {
-          "text": "अपने byPhil account का उपयोग करें — कोई API key manage करने की ज़रूरत नहीं। Bookmarklet आपके session के साथ byPhil Cloud API को call करता है।",
+          "text": "अपने byphil account का उपयोग करें — कोई API key manage करने की ज़रूरत नहीं। Bookmarklet आपके session के साथ byphil Cloud API को call करता है।",
           "translatedAt": "2026-09-14T09:22:44.791Z",
           "model": "google/gemini-3.7-flash"
         },
         "vi": {
-          "text": "Sử dụng tài khoản byPhil của bạn — không cần quản lý API key. Bookmarklet sẽ gọi byPhil Cloud API thông qua phiên làm việc của bạn.",
+          "text": "Sử dụng tài khoản byphil của bạn — không cần quản lý API key. Bookmarklet sẽ gọi byphil Cloud API thông qua phiên làm việc của bạn.",
           "translatedAt": "2026-09-14T09:23:04.215Z",
           "model": "google/gemini-3.7-flash"
         }
@@ -45685,56 +45685,56 @@
         }
       }
     },
-    "b6d21efe4a0694d2ee13a51c83b66300a0df1f0aef3512410171a8f32b560f3e": {
-      "en": "The model used by the byPhil Cloud API for your summaries.",
+    "6c0facbc498447fb88e4770e197dfc00c1f7063cda79178b5ff3a1d750c2cad2": {
+      "en": "The model used by the byphil Cloud API for your summaries.",
       "translations": {
         "de": {
-          "text": "Das Modell, das von der byPhil Cloud API für Ihre Zusammenfassungen verwendet wird.",
+          "text": "Das Modell, das von der byphil Cloud API für Ihre Zusammenfassungen verwendet wird.",
           "translatedAt": "2026-09-14T09:20:40.624Z",
           "model": "google/gemini-3.7-flash"
         },
         "fr": {
-          "text": "Le modèle utilisé par l'API byPhil Cloud pour vos résumés.",
+          "text": "Le modèle utilisé par l'API byphil Cloud pour vos résumés.",
           "translatedAt": "2026-09-14T09:20:56.919Z",
           "model": "google/gemini-3.7-flash"
         },
         "es": {
-          "text": "El modelo utilizado por la API de byPhil Cloud para generar tus resúmenes.",
+          "text": "El modelo utilizado por la API de byphil Cloud para generar tus resúmenes.",
           "translatedAt": "2026-09-14T09:21:10.722Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh": {
-          "text": "byPhil Cloud API 用于生成摘要的模型。",
+          "text": "byphil Cloud API 用于生成摘要的模型。",
           "translatedAt": "2026-09-14T09:21:28.396Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh-TW": {
-          "text": "byPhil Cloud API 用於生成摘要的模型。",
+          "text": "byphil Cloud API 用於生成摘要的模型。",
           "translatedAt": "2026-09-14T09:21:46.136Z",
           "model": "google/gemini-3.7-flash"
         },
         "ja": {
-          "text": "要約の生成にbyPhil Cloud APIで使用されるモデルです。",
+          "text": "要約の生成にbyphil Cloud APIで使用されるモデルです。",
           "translatedAt": "2026-09-14T09:22:04.484Z",
           "model": "google/gemini-3.7-flash"
         },
         "ko": {
-          "text": "byPhil Cloud API에서 요약 생성 시 사용하는 모델입니다.",
+          "text": "byphil Cloud API에서 요약 생성 시 사용하는 모델입니다.",
           "translatedAt": "2026-09-14T09:22:12.487Z",
           "model": "google/gemini-3.7-flash"
         },
         "pt": {
-          "text": "O modelo usado pela API da byPhil Cloud para gerar seus resumos.",
+          "text": "O modelo usado pela API da byphil Cloud para gerar seus resumos.",
           "translatedAt": "2026-09-14T09:22:29.867Z",
           "model": "google/gemini-3.7-flash"
         },
         "hi": {
-          "text": "आपकी summaries के लिए byPhil Cloud API द्वारा इस्तेमाल किया जाने वाला model।",
+          "text": "आपकी summaries के लिए byphil Cloud API द्वारा इस्तेमाल किया जाने वाला model।",
           "translatedAt": "2026-09-14T09:22:44.791Z",
           "model": "google/gemini-3.7-flash"
         },
         "vi": {
-          "text": "Mô hình được byPhil Cloud API sử dụng để tạo tóm tắt cho bạn.",
+          "text": "Mô hình được byphil Cloud API sử dụng để tạo tóm tắt cho bạn.",
           "translatedAt": "2026-09-14T09:23:04.215Z",
           "model": "google/gemini-3.7-flash"
         }
@@ -46910,56 +46910,56 @@
         }
       }
     },
-    "57719c7625694798cdc3c79890754a5c67cb389b4aad5f62cf82a5eac7bbd37b": {
-      "en": "Requires a byPhil Cloud connection. Add",
+    "066cfe5ff4ca190b172127895373bb4c6950a4ffc15701f6c393944e166340a2": {
+      "en": "Requires a byphil Cloud connection. Add",
       "translations": {
         "de": {
-          "text": "Erfordert eine byPhil-Cloud-Verbindung. Fügen Sie",
+          "text": "Erfordert eine byphil-Cloud-Verbindung. Fügen Sie",
           "translatedAt": "2026-09-14T09:20:40.624Z",
           "model": "google/gemini-3.7-flash"
         },
         "fr": {
-          "text": "Nécessite une connexion byPhil Cloud. Ajoutez",
+          "text": "Nécessite une connexion byphil Cloud. Ajoutez",
           "translatedAt": "2026-09-14T09:20:56.919Z",
           "model": "google/gemini-3.7-flash"
         },
         "es": {
-          "text": "Requiere conexión con byPhil Cloud. Primero añade",
+          "text": "Requiere conexión con byphil Cloud. Primero añade",
           "translatedAt": "2026-09-14T09:21:10.722Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh": {
-          "text": "需要连接 byPhil Cloud。请先将",
+          "text": "需要连接 byphil Cloud。请先将",
           "translatedAt": "2026-09-14T09:21:28.396Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh-TW": {
-          "text": "需要連線至 byPhil Cloud。請先將",
+          "text": "需要連線至 byphil Cloud。請先將",
           "translatedAt": "2026-09-14T09:21:46.136Z",
           "model": "google/gemini-3.7-flash"
         },
         "ja": {
-          "text": "byPhil Cloudへの接続が必要です。まず",
+          "text": "byphil Cloudへの接続が必要です。まず",
           "translatedAt": "2026-09-14T09:22:04.484Z",
           "model": "google/gemini-3.7-flash"
         },
         "ko": {
-          "text": "byPhil Cloud 연결이 필요합니다. 먼저",
+          "text": "byphil Cloud 연결이 필요합니다. 먼저",
           "translatedAt": "2026-09-14T09:22:12.487Z",
           "model": "google/gemini-3.7-flash"
         },
         "pt": {
-          "text": "Requer conexão com a byPhil Cloud. Adicione",
+          "text": "Requer conexão com a byphil Cloud. Adicione",
           "translatedAt": "2026-09-14T09:22:29.867Z",
           "model": "google/gemini-3.7-flash"
         },
         "hi": {
-          "text": "इसके लिए byPhil Cloud connection ज़रूरी है। पहले",
+          "text": "इसके लिए byphil Cloud connection ज़रूरी है। पहले",
           "translatedAt": "2026-09-14T09:22:44.791Z",
           "model": "google/gemini-3.7-flash"
         },
         "vi": {
-          "text": "Yêu cầu kết nối byPhil Cloud. Hãy thêm",
+          "text": "Yêu cầu kết nối byphil Cloud. Hãy thêm",
           "translatedAt": "2026-09-14T09:23:04.215Z",
           "model": "google/gemini-3.7-flash"
         }
@@ -50230,76 +50230,76 @@
         }
       }
     },
-    "6c58a9676cf15fd391d68bd204e4839f53bb2bce31fe2e27661e2f72edeb8878": {
-      "en": "No account required to start · Most LLM models through the byPhil API, your own AI key, or fully offline with Ollama",
+    "6b43738c5e0b0ba7715e72b320aa43cd55a5ab39c8848fd228b9bb6e6e9c2185": {
+      "en": "No account required to start · Most LLM models through the byphil API, your own AI key, or fully offline with Ollama",
       "translations": {
         "de": {
-          "text": "Kein Konto erforderlich · Die meisten LLM-Modelle über die byPhil-API, mit eigenem KI-Schlüssel oder vollständig offline mit Ollama",
+          "text": "Kein Konto erforderlich · Die meisten LLM-Modelle über die byphil-API, mit eigenem KI-Schlüssel oder vollständig offline mit Ollama",
           "translatedAt": "2026-10-07T22:15:46.395Z",
           "model": "google/gemini-3.7-flash"
         },
         "fr": {
-          "text": "Aucun compte requis pour commencer · La plupart des modèles LLM via l'API byPhil, votre propre clé IA, ou entièrement hors ligne avec Ollama",
+          "text": "Aucun compte requis pour commencer · La plupart des modèles LLM via l'API byphil, votre propre clé IA, ou entièrement hors ligne avec Ollama",
           "translatedAt": "2026-10-07T22:15:51.060Z",
           "model": "google/gemini-3.7-flash"
         },
         "es": {
-          "text": "No requiere cuenta para empezar · La mayoría de los modelos LLM a través de la byPhil API, tu propia clave de IA o totalmente offline con Ollama",
+          "text": "No requiere cuenta para empezar · La mayoría de los modelos LLM a través de la byphil API, tu propia clave de IA o totalmente offline con Ollama",
           "translatedAt": "2026-10-07T22:15:57.156Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh": {
-          "text": "无需注册账号即可开始 · 支持通过 byPhil API 调用多数主流 LLM 模型，使用您自有的 API key，或搭配 Ollama 完全离线运行",
+          "text": "无需注册账号即可开始 · 支持通过 byphil API 调用多数主流 LLM 模型，使用您自有的 API key，或搭配 Ollama 完全离线运行",
           "translatedAt": "2026-10-07T22:16:05.753Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh-TW": {
-          "text": "無需註冊即可開始 · 透過 byPhil API 支援多數 LLM 模型、使用您自己的 API Key，或搭配 Ollama 完全離線運作",
+          "text": "無需註冊即可開始 · 透過 byphil API 支援多數 LLM 模型、使用您自己的 API Key，或搭配 Ollama 完全離線運作",
           "translatedAt": "2026-10-07T22:16:15.101Z",
           "model": "google/gemini-3.7-flash"
         },
         "ja": {
-          "text": "アカウント登録不要ですぐに使えます · byPhil API経由の各種LLMモデル、ご自身のAPIキー、またはOllamaによる完全オフライン利用に対応",
+          "text": "アカウント登録不要ですぐに使えます · byphil API経由の各種LLMモデル、ご自身のAPIキー、またはOllamaによる完全オフライン利用に対応",
           "translatedAt": "2026-10-07T22:16:19.991Z",
           "model": "google/gemini-3.7-flash"
         },
         "ko": {
-          "text": "계정 없이 바로 시작 · byPhil API를 통한 대부분의 LLM 모델, 보유한 AI 키 사용 또는 Ollama를 통한 완전한 오프라인 실행",
+          "text": "계정 없이 바로 시작 · byphil API를 통한 대부분의 LLM 모델, 보유한 AI 키 사용 또는 Ollama를 통한 완전한 오프라인 실행",
           "translatedAt": "2026-10-07T22:16:29.070Z",
           "model": "google/gemini-3.7-flash"
         },
         "pt": {
-          "text": "Sem necessidade de conta para começar · A maioria dos modelos LLM via API byPhil, sua própria chave de IA ou totalmente offline e gratuito com Ollama",
+          "text": "Sem necessidade de conta para começar · A maioria dos modelos LLM via API byphil, sua própria chave de IA ou totalmente offline e gratuito com Ollama",
           "translatedAt": "2026-10-07T22:16:38.102Z",
           "model": "google/gemini-3.7-flash"
         },
         "hi": {
-          "text": "शुरू करने के लिए किसी account की ज़रूरत नहीं · byPhil API के ज़रिए ज़्यादातर LLM models, आपकी अपनी AI key, या Ollama के साथ पूरी तरह offline",
+          "text": "शुरू करने के लिए किसी account की ज़रूरत नहीं · byphil API के ज़रिए ज़्यादातर LLM models, आपकी अपनी AI key, या Ollama के साथ पूरी तरह offline",
           "translatedAt": "2026-10-07T22:16:44.961Z",
           "model": "google/gemini-3.7-flash"
         },
         "vi": {
-          "text": "Không cần tài khoản để bắt đầu · Hỗ trợ hầu hết các mô hình LLM qua byPhil API, khóa AI riêng của bạn, hoặc xử lý hoàn toàn ngoại tuyến với Ollama",
+          "text": "Không cần tài khoản để bắt đầu · Hỗ trợ hầu hết các mô hình LLM qua byphil API, khóa AI riêng của bạn, hoặc xử lý hoàn toàn ngoại tuyến với Ollama",
           "translatedAt": "2026-10-07T22:16:51.039Z",
           "model": "google/gemini-3.7-flash"
         },
         "nl": {
-          "text": "Geen account vereist · De meeste LLM-modellen via de byPhil API, je eigen AI-sleutel, of volledig offline met Ollama",
+          "text": "Geen account vereist · De meeste LLM-modellen via de byphil API, je eigen AI-sleutel, of volledig offline met Ollama",
           "translatedAt": "2026-10-18T12:41:33.524Z",
           "model": "google/gemini-3.7-flash"
         },
         "it": {
-          "text": "Nessun account richiesto per iniziare · La maggior parte dei modelli LLM tramite l'API di byPhil, la tua chiave API o completamente offline con Ollama",
+          "text": "Nessun account richiesto per iniziare · La maggior parte dei modelli LLM tramite l'API di byphil, la tua chiave API o completamente offline con Ollama",
           "translatedAt": "2026-10-18T12:42:07.643Z",
           "model": "google/gemini-3.7-flash"
         },
         "ru": {
-          "text": "Аккаунт не требуется · Большинство LLM через byPhil API, собственный AI key или полностью офлайн с Ollama",
+          "text": "Аккаунт не требуется · Большинство LLM через byphil API, собственный AI key или полностью офлайн с Ollama",
           "translatedAt": "2026-10-18T12:42:33.201Z",
           "model": "google/gemini-3.7-flash"
         },
         "uk": {
-          "text": "Без обов'язкової реєстрації · Більшість моделей LLM через byPhil API, власний API key або повністю офлайн з Ollama",
+          "text": "Без обов'язкової реєстрації · Більшість моделей LLM через byphil API, власний API key або повністю офлайн з Ollama",
           "translatedAt": "2026-10-18T12:43:36.670Z",
           "model": "google/gemini-3.7-flash"
         },
@@ -50309,42 +50309,42 @@
           "model": "google/gemini-3.7-flash"
         },
         "id": {
-          "text": "Mulai tanpa perlu akun · Sebagian besar model LLM via byPhil API, kunci API AI milik Anda sendiri, atau sepenuhnya offline dengan Ollama",
+          "text": "Mulai tanpa perlu akun · Sebagian besar model LLM via byphil API, kunci API AI milik Anda sendiri, atau sepenuhnya offline dengan Ollama",
           "translatedAt": "2026-10-18T12:45:16.701Z",
           "model": "google/gemini-3.7-flash"
         },
         "pl": {
-          "text": "Brak konieczności rejestracji · Większość modeli LLM przez byPhil API, Twój własny klucz API lub w 100% offline z Ollama",
+          "text": "Brak konieczności rejestracji · Większość modeli LLM przez byphil API, Twój własny klucz API lub w 100% offline z Ollama",
           "translatedAt": "2026-10-18T12:45:47.471Z",
           "model": "google/gemini-3.7-flash"
         },
         "th": {
-          "text": "เริ่มต้นได้โดยไม่ต้องสร้างบัญชี · รองรับโมเดล LLM ส่วนใหญ่ผ่าน byPhil API, ใช้ API key ส่วนตัว หรือทำงานแบบออฟไลน์เต็มรูปแบบด้วย Ollama",
+          "text": "เริ่มต้นได้โดยไม่ต้องสร้างบัญชี · รองรับโมเดล LLM ส่วนใหญ่ผ่าน byphil API, ใช้ API key ส่วนตัว หรือทำงานแบบออฟไลน์เต็มรูปแบบด้วย Ollama",
           "translatedAt": "2026-10-18T12:46:24.152Z",
           "model": "google/gemini-3.7-flash"
         },
         "ar": {
-          "text": "لا يلزم إنشاء حساب للبدء · يدعم معظم نماذج LLM عبر واجهة byPhil API، أو مفتاح الذكاء الاصطناعي الخاص بك، أو بدون إنترنت تماماً عبر Ollama",
+          "text": "لا يلزم إنشاء حساب للبدء · يدعم معظم نماذج LLM عبر واجهة byphil API، أو مفتاح الذكاء الاصطناعي الخاص بك، أو بدون إنترنت تماماً عبر Ollama",
           "translatedAt": "2026-10-18T12:47:01.594Z",
           "model": "google/gemini-3.7-flash"
         },
         "sv": {
-          "text": "Inget konto krävs för att komma igång · De flesta LLM-modeller via byPhil API, din egen AI-nyckel eller helt offline med Ollama",
+          "text": "Inget konto krävs för att komma igång · De flesta LLM-modeller via byphil API, din egen AI-nyckel eller helt offline med Ollama",
           "translatedAt": "2026-10-18T12:47:56.090Z",
           "model": "google/gemini-3.7-flash"
         },
         "da": {
-          "text": "Ingen konto nødvendig for at starte · De fleste LLM-modeller via byPhil API, din egen API key eller helt offline med Ollama",
+          "text": "Ingen konto nødvendig for at starte · De fleste LLM-modeller via byphil API, din egen API key eller helt offline med Ollama",
           "translatedAt": "2026-10-18T12:48:51.893Z",
           "model": "google/gemini-3.7-flash"
         },
         "no": {
-          "text": "Ingen konto kreves for å starte · De fleste LLM-modeller via byPhil API, din egen API key eller helt offline med Ollama",
+          "text": "Ingen konto kreves for å starte · De fleste LLM-modeller via byphil API, din egen API key eller helt offline med Ollama",
           "translatedAt": "2026-10-18T12:49:50.403Z",
           "model": "google/gemini-3.7-flash"
         },
         "fi": {
-          "text": "Aloita heti ilman tiliä · Useimmat kielimallit byPhil API:n kautta, oma API key tai täysin offline-tilassa Ollamalla",
+          "text": "Aloita heti ilman tiliä · Useimmat kielimallit byphil API:n kautta, oma API key tai täysin offline-tilassa Ollamalla",
           "translatedAt": "2026-10-18T12:50:24.756Z",
           "model": "google/gemini-3.7-flash"
         }
@@ -50590,76 +50590,76 @@
         }
       }
     },
-    "09063e04befafb6475f066531b351e7fa6640a427a4f07f362adf1da9d789254": {
-      "en": "Opens the generator · most LLM models through the byPhil API (no key), or your own OpenAI, Gemini, Mistral, DeepSeek or Ollama",
+    "58e2774b6dcdb3b026aaee3e064da00b4822bc804c05c0ad1f623894d4710454": {
+      "en": "Opens the generator · most LLM models through the byphil API (no key), or your own OpenAI, Gemini, Mistral, DeepSeek or Ollama",
       "translations": {
         "de": {
-          "text": "Öffnet den Generator · Die meisten LLM-Modelle über die byPhil-API (ohne Schlüssel) oder über Ihren eigenen OpenAI-, Gemini-, Mistral-, DeepSeek- oder Ollama-Zugang",
+          "text": "Öffnet den Generator · Die meisten LLM-Modelle über die byphil-API (ohne Schlüssel) oder über Ihren eigenen OpenAI-, Gemini-, Mistral-, DeepSeek- oder Ollama-Zugang",
           "translatedAt": "2026-10-07T22:15:46.395Z",
           "model": "google/gemini-3.7-flash"
         },
         "fr": {
-          "text": "Ouvre le générateur · La plupart des modèles LLM via l'API byPhil (sans clé requise), ou vos propres clés OpenAI, Gemini, Mistral, DeepSeek ou Ollama",
+          "text": "Ouvre le générateur · La plupart des modèles LLM via l'API byphil (sans clé requise), ou vos propres clés OpenAI, Gemini, Mistral, DeepSeek ou Ollama",
           "translatedAt": "2026-10-07T22:15:51.060Z",
           "model": "google/gemini-3.7-flash"
         },
         "es": {
-          "text": "Abre el generador · la mayoría de los modelos LLM a través de la byPhil API (sin clave) o tu propio OpenAI, Gemini, Mistral, DeepSeek u Ollama",
+          "text": "Abre el generador · la mayoría de los modelos LLM a través de la byphil API (sin clave) o tu propio OpenAI, Gemini, Mistral, DeepSeek u Ollama",
           "translatedAt": "2026-10-07T22:15:57.156Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh": {
-          "text": "打开生成器 · 支持通过 byPhil API 调用多数主流 LLM 模型（无需 API key），或使用您自有的 OpenAI、Gemini、Mistral、DeepSeek 及 Ollama",
+          "text": "打开生成器 · 支持通过 byphil API 调用多数主流 LLM 模型（无需 API key），或使用您自有的 OpenAI、Gemini、Mistral、DeepSeek 及 Ollama",
           "translatedAt": "2026-10-07T22:16:05.753Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh-TW": {
-          "text": "開啟產生器 · 透過 byPhil API 支援多數 LLM 模型（免 API Key），或串接您自己的 OpenAI、Gemini、Mistral、DeepSeek 或 Ollama",
+          "text": "開啟產生器 · 透過 byphil API 支援多數 LLM 模型（免 API Key），或串接您自己的 OpenAI、Gemini、Mistral、DeepSeek 或 Ollama",
           "translatedAt": "2026-10-07T22:16:15.101Z",
           "model": "google/gemini-3.7-flash"
         },
         "ja": {
-          "text": "ジェネレーターを開く · byPhil API経由（キー不要）の各種LLMモデル、またはご自身のOpenAI、Gemini、Mistral、DeepSeek、Ollamaに対応",
+          "text": "ジェネレーターを開く · byphil API経由（キー不要）の各種LLMモデル、またはご自身のOpenAI、Gemini、Mistral、DeepSeek、Ollamaに対応",
           "translatedAt": "2026-10-07T22:16:19.991Z",
           "model": "google/gemini-3.7-flash"
         },
         "ko": {
-          "text": "생성기 열기 · byPhil API(키 불필요)를 통한 대부분의 LLM 모델 지원, 또는 자체 OpenAI, Gemini, Mistral, DeepSeek, Ollama 연동",
+          "text": "생성기 열기 · byphil API(키 불필요)를 통한 대부분의 LLM 모델 지원, 또는 자체 OpenAI, Gemini, Mistral, DeepSeek, Ollama 연동",
           "translatedAt": "2026-10-07T22:16:29.070Z",
           "model": "google/gemini-3.7-flash"
         },
         "pt": {
-          "text": "Abre o gerador · a maioria dos modelos LLM via API byPhil (sem chave), ou sua própria chave da OpenAI, Gemini, Mistral, DeepSeek ou Ollama",
+          "text": "Abre o gerador · a maioria dos modelos LLM via API byphil (sem chave), ou sua própria chave da OpenAI, Gemini, Mistral, DeepSeek ou Ollama",
           "translatedAt": "2026-10-07T22:16:38.102Z",
           "model": "google/gemini-3.7-flash"
         },
         "hi": {
-          "text": "Generator ओपन करता है · byPhil API के ज़रिए ज़्यादातर LLM models (no key required), या आपका अपना OpenAI, Gemini, Mistral, DeepSeek या Ollama",
+          "text": "Generator ओपन करता है · byphil API के ज़रिए ज़्यादातर LLM models (no key required), या आपका अपना OpenAI, Gemini, Mistral, DeepSeek या Ollama",
           "translatedAt": "2026-10-07T22:16:44.961Z",
           "model": "google/gemini-3.7-flash"
         },
         "vi": {
-          "text": "Mở trình tạo · Hỗ trợ hầu hết các mô hình LLM qua byPhil API (không cần khóa), hoặc sử dụng OpenAI, Gemini, Mistral, DeepSeek hay Ollama của riêng bạn",
+          "text": "Mở trình tạo · Hỗ trợ hầu hết các mô hình LLM qua byphil API (không cần khóa), hoặc sử dụng OpenAI, Gemini, Mistral, DeepSeek hay Ollama của riêng bạn",
           "translatedAt": "2026-10-07T22:16:51.039Z",
           "model": "google/gemini-3.7-flash"
         },
         "nl": {
-          "text": "Opent de generator · de meeste LLM-modellen via de byPhil API (geen sleutel nodig), of je eigen OpenAI, Gemini, Mistral, DeepSeek of Ollama",
+          "text": "Opent de generator · de meeste LLM-modellen via de byphil API (geen sleutel nodig), of je eigen OpenAI, Gemini, Mistral, DeepSeek of Ollama",
           "translatedAt": "2026-10-18T12:41:33.524Z",
           "model": "google/gemini-3.7-flash"
         },
         "it": {
-          "text": "Apre il generatore · la maggior parte dei modelli LLM tramite l'API di byPhil (senza chiave) oppure con le tue chiavi OpenAI, Gemini, Mistral, DeepSeek o con Ollama",
+          "text": "Apre il generatore · la maggior parte dei modelli LLM tramite l'API di byphil (senza chiave) oppure con le tue chiavi OpenAI, Gemini, Mistral, DeepSeek o con Ollama",
           "translatedAt": "2026-10-18T12:42:07.643Z",
           "model": "google/gemini-3.7-flash"
         },
         "ru": {
-          "text": "Открывает генератор · большинство LLM через byPhil API (без ключа) или ваши собственные OpenAI, Gemini, Mistral, DeepSeek и Ollama",
+          "text": "Открывает генератор · большинство LLM через byphil API (без ключа) или ваши собственные OpenAI, Gemini, Mistral, DeepSeek и Ollama",
           "translatedAt": "2026-10-18T12:42:33.201Z",
           "model": "google/gemini-3.7-flash"
         },
         "uk": {
-          "text": "Відкриває генератор · більшість моделей LLM через byPhil API (без ключа) або власні OpenAI, Gemini, Mistral, DeepSeek чи Ollama",
+          "text": "Відкриває генератор · більшість моделей LLM через byphil API (без ключа) або власні OpenAI, Gemini, Mistral, DeepSeek чи Ollama",
           "translatedAt": "2026-10-18T12:43:36.670Z",
           "model": "google/gemini-3.7-flash"
         },
@@ -50669,42 +50669,42 @@
           "model": "google/gemini-3.7-flash"
         },
         "id": {
-          "text": "Membuka generator · sebagian besar model LLM via byPhil API (tanpa kunci), atau gunakan OpenAI, Gemini, Mistral, DeepSeek, atau Ollama milik Anda sendiri",
+          "text": "Membuka generator · sebagian besar model LLM via byphil API (tanpa kunci), atau gunakan OpenAI, Gemini, Mistral, DeepSeek, atau Ollama milik Anda sendiri",
           "translatedAt": "2026-10-18T12:45:16.701Z",
           "model": "google/gemini-3.7-flash"
         },
         "pl": {
-          "text": "Otwiera generator · większość modeli LLM przez byPhil API (bez klucza) lub własny klucz OpenAI, Gemini, Mistral, DeepSeek czy lokalny Ollama",
+          "text": "Otwiera generator · większość modeli LLM przez byphil API (bez klucza) lub własny klucz OpenAI, Gemini, Mistral, DeepSeek czy lokalny Ollama",
           "translatedAt": "2026-10-18T12:45:47.471Z",
           "model": "google/gemini-3.7-flash"
         },
         "th": {
-          "text": "เปิดเครื่องมือสร้าง · รองรับโมเดล LLM ส่วนใหญ่ผ่าน byPhil API (ไม่ต้องใช้คีย์) หรือใช้ OpenAI, Gemini, Mistral, DeepSeek หรือ Ollama ของคุณเอง",
+          "text": "เปิดเครื่องมือสร้าง · รองรับโมเดล LLM ส่วนใหญ่ผ่าน byphil API (ไม่ต้องใช้คีย์) หรือใช้ OpenAI, Gemini, Mistral, DeepSeek หรือ Ollama ของคุณเอง",
           "translatedAt": "2026-10-18T12:46:24.152Z",
           "model": "google/gemini-3.7-flash"
         },
         "ar": {
-          "text": "يفتح أداة الإنشاء · يدعم معظم نماذج LLM عبر byPhil API (دون مفتاح)، أو مفتاحك الخاص من OpenAI أو Gemini أو Mistral أو DeepSeek أو Ollama",
+          "text": "يفتح أداة الإنشاء · يدعم معظم نماذج LLM عبر byphil API (دون مفتاح)، أو مفتاحك الخاص من OpenAI أو Gemini أو Mistral أو DeepSeek أو Ollama",
           "translatedAt": "2026-10-18T12:47:01.594Z",
           "model": "google/gemini-3.7-flash"
         },
         "sv": {
-          "text": "Öppnar generatorn · de flesta LLM-modeller via byPhil API (utan API key), eller din egen OpenAI, Gemini, Mistral, DeepSeek eller Ollama",
+          "text": "Öppnar generatorn · de flesta LLM-modeller via byphil API (utan API key), eller din egen OpenAI, Gemini, Mistral, DeepSeek eller Ollama",
           "translatedAt": "2026-10-18T12:47:56.090Z",
           "model": "google/gemini-3.7-flash"
         },
         "da": {
-          "text": "Åbner generatoren · de fleste LLM-modeller via byPhil API (uden API key), eller din egen OpenAI, Gemini, Mistral, DeepSeek eller Ollama",
+          "text": "Åbner generatoren · de fleste LLM-modeller via byphil API (uden API key), eller din egen OpenAI, Gemini, Mistral, DeepSeek eller Ollama",
           "translatedAt": "2026-10-18T12:48:51.893Z",
           "model": "google/gemini-3.7-flash"
         },
         "no": {
-          "text": "Åpner generatoren · de fleste LLM-modeller via byPhil API (uten nøkkel), eller din egen OpenAI, Gemini, Mistral, DeepSeek eller Ollama",
+          "text": "Åpner generatoren · de fleste LLM-modeller via byphil API (uten nøkkel), eller din egen OpenAI, Gemini, Mistral, DeepSeek eller Ollama",
           "translatedAt": "2026-10-18T12:49:50.403Z",
           "model": "google/gemini-3.7-flash"
         },
         "fi": {
-          "text": "Avaa luontityökalun · useimmat mallit byPhil API:lla (ilman avainta) tai oma OpenAI, Gemini, Mistral, DeepSeek tai Ollama",
+          "text": "Avaa luontityökalun · useimmat mallit byphil API:lla (ilman avainta) tai oma OpenAI, Gemini, Mistral, DeepSeek tai Ollama",
           "translatedAt": "2026-10-18T12:50:24.756Z",
           "model": "google/gemini-3.7-flash"
         }
@@ -54500,126 +54500,126 @@
         }
       }
     },
-    "37a8e1e1d43986c9011eeaf1255464e76786762ed5590a321b191869aa65ac06": {
-      "en": "Fonts (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) are served from this site itself, so your IP address is not passed to Google or any font provider just by visiting. The only external requests are links you click, and the optional byPhil account / Stripe checkout pages you choose to open.",
+    "8bb374f35cfb3a78a8cfce25011c672a69fc4a29809cb918ab75296d64b0b6f5": {
+      "en": "Fonts (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) are served from this site itself, so your IP address is not passed to Google or any font provider just by visiting. The only external requests are links you click, and the optional byphil account / Stripe checkout pages you choose to open.",
       "translations": {
         "de": {
-          "text": "Schriftarten (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) werden direkt von dieser Website selbst bereitgestellt, sodass deine IP-Adresse beim reinen Besuch nicht an Google oder andere Schriftanbieter übertragen wird. Die einzigen externen Anfragen entstehen durch Links, die du anklickst, sowie die optionalen byPhil-Konto- bzw. Stripe-Checkout-Seiten, wenn du diese aufrufst.",
+          "text": "Schriftarten (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) werden direkt von dieser Website selbst bereitgestellt, sodass deine IP-Adresse beim reinen Besuch nicht an Google oder andere Schriftanbieter übertragen wird. Die einzigen externen Anfragen entstehen durch Links, die du anklickst, sowie die optionalen byphil-Konto- bzw. Stripe-Checkout-Seiten, wenn du diese aufrufst.",
           "translatedAt": "2026-12-01T14:08:54.201Z",
           "model": "claude-sonnet-5-5"
         },
         "fr": {
-          "text": "Les polices (Inter, Space Grotesk, JetBrains Mono ; licence SIL Open Font) sont hébergées et servies directement depuis ce site web : votre adresse IP n'est donc pas transmise à Google ni à un autre fournisseur de polices lors de votre visite. Les seules requêtes externes proviennent des liens sur lesquels vous cliquez, ainsi que des pages facultatives de compte byPhil ou de paiement Stripe que vous choisissez d'ouvrir.",
+          "text": "Les polices (Inter, Space Grotesk, JetBrains Mono ; licence SIL Open Font) sont hébergées et servies directement depuis ce site web : votre adresse IP n'est donc pas transmise à Google ni à un autre fournisseur de polices lors de votre visite. Les seules requêtes externes proviennent des liens sur lesquels vous cliquez, ainsi que des pages facultatives de compte byphil ou de paiement Stripe que vous choisissez d'ouvrir.",
           "translatedAt": "2026-10-07T22:17:17.594Z",
           "model": "google/gemini-3.7-flash"
         },
         "es": {
-          "text": "Las fuentes (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) se sirven desde este mismo sitio, por lo que tu dirección IP no se transfiere a Google ni a ningún proveedor de fuentes con solo visitarnos. Las únicas solicitudes externas son los enlaces en los que haces clic y las páginas opcionales de cuenta byPhil / pago de Stripe que elijas abrir.",
+          "text": "Las fuentes (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) se sirven desde este mismo sitio, por lo que tu dirección IP no se transfiere a Google ni a ningún proveedor de fuentes con solo visitarnos. Las únicas solicitudes externas son los enlaces en los que haces clic y las páginas opcionales de cuenta byphil / pago de Stripe que elijas abrir.",
           "translatedAt": "2026-10-07T22:17:24.293Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh": {
-          "text": "字体（Inter、Space Grotesk、JetBrains Mono；基于 SIL Open Font License 开源协议）均由本站自行分发托管，因此仅访问本站不会将您的 IP 地址泄露给 Google 或任何字体服务商。仅在您主动点击外部链接，或选择打开可选的 byPhil 账户 / Stripe 结账页面时，才会产生外部网络请求。",
+          "text": "字体（Inter、Space Grotesk、JetBrains Mono；基于 SIL Open Font License 开源协议）均由本站自行分发托管，因此仅访问本站不会将您的 IP 地址泄露给 Google 或任何字体服务商。仅在您主动点击外部链接，或选择打开可选的 byphil 账户 / Stripe 结账页面时，才会产生外部网络请求。",
           "translatedAt": "2026-10-07T22:17:42.330Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh-TW": {
-          "text": "字型（Inter、Space Grotesk、JetBrains Mono；採用 SIL 開源字型授權）皆由本網站自行提供，因此光是造訪本站絕不會將您的 IP 位址傳送給 Google 或任何字型供應商。唯一的外部請求來自於您點擊的連結，以及您主動選擇開啟的 byPhil 帳號 / Stripe 結帳頁面。",
+          "text": "字型（Inter、Space Grotesk、JetBrains Mono；採用 SIL 開源字型授權）皆由本網站自行提供，因此光是造訪本站絕不會將您的 IP 位址傳送給 Google 或任何字型供應商。唯一的外部請求來自於您點擊的連結，以及您主動選擇開啟的 byphil 帳號 / Stripe 結帳頁面。",
           "translatedAt": "2026-10-07T22:17:58.389Z",
           "model": "google/gemini-3.7-flash"
         },
         "ja": {
-          "text": "フォント（Inter、Space Grotesk、JetBrains Mono / SIL Open Font License）は本サイト自体から配信されているため、アクセスしただけでGoogleやフォントプロバイダーにIPアドレスが送信されることはありません。発生する外部リクエストは、クリックしたリンク、および任意で開くbyPhilアカウントやStripe決済ページのみです。",
+          "text": "フォント（Inter、Space Grotesk、JetBrains Mono / SIL Open Font License）は本サイト自体から配信されているため、アクセスしただけでGoogleやフォントプロバイダーにIPアドレスが送信されることはありません。発生する外部リクエストは、クリックしたリンク、および任意で開くbyphilアカウントやStripe決済ページのみです。",
           "translatedAt": "2026-10-07T22:18:12.765Z",
           "model": "google/gemini-3.7-flash"
         },
         "ko": {
-          "text": "폰트(Inter, Space Grotesk, JetBrains Mono; SIL Open Font License)는 본 사이트 자체에서 직접 제공되므로, 단순히 사이트를 방문하는 것만으로는 Google이나 폰트 제공업체에 IP 주소가 전송되지 않습니다. 발생하는 외부 요청은 사용자가 직접 클릭한 링크와 직접 열기로 선택한 선택적 byPhil 계정 / Stripe 결제 페이지뿐입니다.",
+          "text": "폰트(Inter, Space Grotesk, JetBrains Mono; SIL Open Font License)는 본 사이트 자체에서 직접 제공되므로, 단순히 사이트를 방문하는 것만으로는 Google이나 폰트 제공업체에 IP 주소가 전송되지 않습니다. 발생하는 외부 요청은 사용자가 직접 클릭한 링크와 직접 열기로 선택한 선택적 byphil 계정 / Stripe 결제 페이지뿐입니다.",
           "translatedAt": "2026-10-07T22:18:26.666Z",
           "model": "google/gemini-3.7-flash"
         },
         "pt": {
-          "text": "As fontes (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) são hospedadas no próprio site, portanto o seu endereço IP não é repassado ao Google nem a nenhum provedor de fontes ao acessá-lo. As únicas requisições externas são links nos quais você clica e as páginas opcionais de conta byPhil / checkout da Stripe que você optar por abrir.",
+          "text": "As fontes (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) são hospedadas no próprio site, portanto o seu endereço IP não é repassado ao Google nem a nenhum provedor de fontes ao acessá-lo. As únicas requisições externas são links nos quais você clica e as páginas opcionais de conta byphil / checkout da Stripe que você optar por abrir.",
           "translatedAt": "2026-10-07T22:18:46.192Z",
           "model": "google/gemini-3.7-flash"
         },
         "hi": {
-          "text": "Fonts (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) सीधे इसी साइट से सर्व किए जाते हैं, इसलिए केवल विज़िट करने से आपका IP address Google या किसी अन्य font provider को नहीं भेजा जाता है। केवल वही एक्सटर्नल रिक्वेस्ट्स भेजी जाती हैं जब आप किसी लिंक पर क्लिक करते हैं, या ऑप्शनल byPhil account / Stripe checkout पेज खोलते हैं।",
+          "text": "Fonts (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) सीधे इसी साइट से सर्व किए जाते हैं, इसलिए केवल विज़िट करने से आपका IP address Google या किसी अन्य font provider को नहीं भेजा जाता है। केवल वही एक्सटर्नल रिक्वेस्ट्स भेजी जाती हैं जब आप किसी लिंक पर क्लिक करते हैं, या ऑप्शनल byphil account / Stripe checkout पेज खोलते हैं।",
           "translatedAt": "2026-10-07T22:18:54.508Z",
           "model": "google/gemini-3.7-flash"
         },
         "vi": {
-          "text": "Các phông chữ (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) được lưu trữ và phân phối trực tiếp từ chính trang web này, do đó địa chỉ IP của bạn sẽ không bị chuyển tiếp tới Google hay bất kỳ nhà cung cấp phông chữ nào khi truy cập. Các yêu cầu bên ngoài duy nhất chỉ phát sinh khi bạn nhấp vào liên kết ngoài, hoặc chủ động mở trang tài khoản byPhil / trang thanh toán Stripe tùy chọn.",
+          "text": "Các phông chữ (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) được lưu trữ và phân phối trực tiếp từ chính trang web này, do đó địa chỉ IP của bạn sẽ không bị chuyển tiếp tới Google hay bất kỳ nhà cung cấp phông chữ nào khi truy cập. Các yêu cầu bên ngoài duy nhất chỉ phát sinh khi bạn nhấp vào liên kết ngoài, hoặc chủ động mở trang tài khoản byphil / trang thanh toán Stripe tùy chọn.",
           "translatedAt": "2026-10-07T22:19:11.005Z",
           "model": "google/gemini-3.7-flash"
         },
         "nl": {
-          "text": "Lettertypen (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) worden vanaf deze site zelf geladen, zodat je IP-adres bij een bezoek niet wordt doorgegeven aan Google of een andere fontprovider. De enige externe verzoeken zijn links waarop je klikt en de optionele byPhil-account- of Stripe-afrekenpagina's die je zelf opent.",
+          "text": "Lettertypen (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) worden vanaf deze site zelf geladen, zodat je IP-adres bij een bezoek niet wordt doorgegeven aan Google of een andere fontprovider. De enige externe verzoeken zijn links waarop je klikt en de optionele byphil-account- of Stripe-afrekenpagina's die je zelf opent.",
           "translatedAt": "2026-10-18T12:51:01.773Z",
           "model": "google/gemini-3.7-flash"
         },
         "it": {
-          "text": "I font (Inter, Space Grotesk, JetBrains Mono; licenza SIL Open Font) sono ospitati direttamente da questo sito, quindi il tuo indirizzo IP non viene trasmesso a Google o a fornitori di font per la sola visita. Le uniche richieste esterne riguardano i link su cui fai clic e le pagine facoltative dell'account byPhil / checkout Stripe che decidi di aprire.",
+          "text": "I font (Inter, Space Grotesk, JetBrains Mono; licenza SIL Open Font) sono ospitati direttamente da questo sito, quindi il tuo indirizzo IP non viene trasmesso a Google o a fornitori di font per la sola visita. Le uniche richieste esterne riguardano i link su cui fai clic e le pagine facoltative dell'account byphil / checkout Stripe che decidi di aprire.",
           "translatedAt": "2026-10-18T12:52:01.770Z",
           "model": "google/gemini-3.7-flash"
         },
         "ru": {
-          "text": "Шрифты (Inter, Space Grotesk, JetBrains Mono; лицензия SIL Open Font) загружаются непосредственно с этого сайта, поэтому ваш IP-адрес не передается Google или сторонним поставщикам шрифтов при обычном просмотре. Единственные внешние запросы возникают при переходе по ссылкам, на которые вы нажимаете, и при открытии страниц аккаунта byPhil / оформления заказа Stripe.",
+          "text": "Шрифты (Inter, Space Grotesk, JetBrains Mono; лицензия SIL Open Font) загружаются непосредственно с этого сайта, поэтому ваш IP-адрес не передается Google или сторонним поставщикам шрифтов при обычном просмотре. Единственные внешние запросы возникают при переходе по ссылкам, на которые вы нажимаете, и при открытии страниц аккаунта byphil / оформления заказа Stripe.",
           "translatedAt": "2026-10-18T12:52:45.848Z",
           "model": "google/gemini-3.7-flash"
         },
         "uk": {
-          "text": "Шрифти (Inter, Space Grotesk, JetBrains Mono; ліцензія SIL Open Font) завантажуються безпосередньо з цього сайту, тому ваша IP-адреса не передається Google чи будь-яким іншим провайдерам шрифтів під час перегляду. Єдиними зовнішніми запитами є посилання, на які ви натискаєте, та опціональні сторінки акаунта byPhil / оплати Stripe, які ви вирішите відкрити.",
+          "text": "Шрифти (Inter, Space Grotesk, JetBrains Mono; ліцензія SIL Open Font) завантажуються безпосередньо з цього сайту, тому ваша IP-адреса не передається Google чи будь-яким іншим провайдерам шрифтів під час перегляду. Єдиними зовнішніми запитами є посилання, на які ви натискаєте, та опціональні сторінки акаунта byphil / оплати Stripe, які ви вирішите відкрити.",
           "translatedAt": "2026-10-18T12:53:19.136Z",
           "model": "google/gemini-3.7-flash"
         },
         "tr": {
-          "text": "Yazı tipleri (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) doğrudan bu siteden sunulur; bu sayede yalnızca siteyi ziyaret ettiğiniz için IP adresiniz Google'a veya herhangi bir yazı tipi sağlayıcısına iletilmez. Tek harici istekler tıkladığınız bağlantılar ve açmayı seçtiğiniz isteğe bağlı byPhil hesap / Stripe ödeme sayfalarıdır.",
+          "text": "Yazı tipleri (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) doğrudan bu siteden sunulur; bu sayede yalnızca siteyi ziyaret ettiğiniz için IP adresiniz Google'a veya herhangi bir yazı tipi sağlayıcısına iletilmez. Tek harici istekler tıkladığınız bağlantılar ve açmayı seçtiğiniz isteğe bağlı byphil hesap / Stripe ödeme sayfalarıdır.",
           "translatedAt": "2026-10-18T12:54:46.693Z",
           "model": "google/gemini-3.7-flash"
         },
         "id": {
-          "text": "Font (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) disajikan langsung dari situs ini sendiri, sehingga alamat IP Anda tidak diteruskan ke Google atau penyedia font mana pun hanya karena mengunjungi situs ini. Satu-satunya permintaan eksternal adalah tautan yang Anda klik, dan halaman akun byPhil / checkout Stripe opsional yang Anda pilih untuk dibuka.",
+          "text": "Font (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) disajikan langsung dari situs ini sendiri, sehingga alamat IP Anda tidak diteruskan ke Google atau penyedia font mana pun hanya karena mengunjungi situs ini. Satu-satunya permintaan eksternal adalah tautan yang Anda klik, dan halaman akun byphil / checkout Stripe opsional yang Anda pilih untuk dibuka.",
           "translatedAt": "2026-10-18T12:55:29.367Z",
           "model": "google/gemini-3.7-flash"
         },
         "pl": {
-          "text": "Kroje pisma (Inter, Space Grotesk, JetBrains Mono; licencja SIL Open Font License) są serwowane bezpośrednio z tej strony, więc Twój adres IP nie trafia do Google ani innego dostawcy fontów podczas samej wizyty. Jedyne żądania zewnętrzne to klikane przez Ciebie linki oraz opcjonalne strony konta byPhil / kasy Stripe, które zdecydujesz się otworzyć.",
+          "text": "Kroje pisma (Inter, Space Grotesk, JetBrains Mono; licencja SIL Open Font License) są serwowane bezpośrednio z tej strony, więc Twój adres IP nie trafia do Google ani innego dostawcy fontów podczas samej wizyty. Jedyne żądania zewnętrzne to klikane przez Ciebie linki oraz opcjonalne strony konta byphil / kasy Stripe, które zdecydujesz się otworzyć.",
           "translatedAt": "2026-10-18T12:56:10.958Z",
           "model": "google/gemini-3.7-flash"
         },
         "th": {
-          "text": "ฟอนต์ (Inter, Space Grotesk, JetBrains Mono; ภายใต้สัญญาอนุญาต SIL Open Font License) ให้บริการจากเว็บไซต์นี้โดยตรง IP address ของคุณจึงไม่ถูกส่งไปยัง Google หรือผู้ให้บริการฟอนต์อื่นๆ เพียงเพราะการเข้าชมเว็บ คำขอภายนอกเพียงอย่างเดียวคือลิงก์ที่คุณคลิก และหน้าบัญชี byPhil / หน้าชำระเงินของ Stripe ที่คุณเลือกเปิดใช้งาน",
+          "text": "ฟอนต์ (Inter, Space Grotesk, JetBrains Mono; ภายใต้สัญญาอนุญาต SIL Open Font License) ให้บริการจากเว็บไซต์นี้โดยตรง IP address ของคุณจึงไม่ถูกส่งไปยัง Google หรือผู้ให้บริการฟอนต์อื่นๆ เพียงเพราะการเข้าชมเว็บ คำขอภายนอกเพียงอย่างเดียวคือลิงก์ที่คุณคลิก และหน้าบัญชี byphil / หน้าชำระเงินของ Stripe ที่คุณเลือกเปิดใช้งาน",
           "translatedAt": "2026-10-18T12:56:44.571Z",
           "model": "google/gemini-3.7-flash"
         },
         "ar": {
-          "text": "يتم تقديم الخطوط (Inter، Space Grotesk، JetBrains Mono؛ بموجب ترخيص SIL Open Font) من هذا الموقع نفسه، لذا لا يتم تمرير عنوان IP الخاص بك إلى Google أو أي مزود خطوط بمجرد الزيارة. الطلبات الخارجية الوحيدة هي الروابط التي تنقر عليها، وصفحات حساب byPhil / الدفع عبر Stripe الاختيارية التي تختار فتحها.",
+          "text": "يتم تقديم الخطوط (Inter، Space Grotesk، JetBrains Mono؛ بموجب ترخيص SIL Open Font) من هذا الموقع نفسه، لذا لا يتم تمرير عنوان IP الخاص بك إلى Google أو أي مزود خطوط بمجرد الزيارة. الطلبات الخارجية الوحيدة هي الروابط التي تنقر عليها، وصفحات حساب byphil / الدفع عبر Stripe الاختيارية التي تختار فتحها.",
           "translatedAt": "2026-10-18T12:58:11.587Z",
           "model": "google/gemini-3.7-flash"
         },
         "sv": {
-          "text": "Typsnitt (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) levereras direkt från denna webbplats, så din IP-adress delas inte med Google eller någon typsnittsleverantör bara genom att du besöker sidan. De enda externa anropen är länkar du klickar på och de valfria sidorna för byPhil-konto / Stripe-kassan som du väljer att öppna.",
+          "text": "Typsnitt (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) levereras direkt från denna webbplats, så din IP-adress delas inte med Google eller någon typsnittsleverantör bara genom att du besöker sidan. De enda externa anropen är länkar du klickar på och de valfria sidorna för byphil-konto / Stripe-kassan som du väljer att öppna.",
           "translatedAt": "2026-10-18T12:58:42.494Z",
           "model": "google/gemini-3.7-flash"
         },
         "da": {
-          "text": "Skrifttyper (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) leveres direkte fra dette website, så din IP-adresse videregives ikke til Google eller andre skrifttypeudbydere ved et simpelt besøg. De eneste eksterne anmodninger er links, du klikker på, og de valgfrie sider til byPhil-konto / Stripe-betaling, som du selv vælger at åbne.",
+          "text": "Skrifttyper (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) leveres direkte fra dette website, så din IP-adresse videregives ikke til Google eller andre skrifttypeudbydere ved et simpelt besøg. De eneste eksterne anmodninger er links, du klikker på, og de valgfrie sider til byphil-konto / Stripe-betaling, som du selv vælger at åbne.",
           "translatedAt": "2026-10-18T13:00:05.093Z",
           "model": "google/gemini-3.7-flash"
         },
         "no": {
-          "text": "Skrifttyper (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) leveres fra selve nettstedet, så IP-adressen din deles ikke med Google eller andre skriftleverandører ved vanlige besøk. De eneste eksterne forespørslene er lenker du klikker på, samt de valgfrie byPhil-konto- / Stripe-kassesidene du velger å åpne.",
+          "text": "Skrifttyper (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) leveres fra selve nettstedet, så IP-adressen din deles ikke med Google eller andre skriftleverandører ved vanlige besøk. De eneste eksterne forespørslene er lenker du klikker på, samt de valgfrie byphil-konto- / Stripe-kassesidene du velger å åpne.",
           "translatedAt": "2026-10-18T13:00:47.351Z",
           "model": "google/gemini-3.7-flash"
         },
         "fi": {
-          "text": "Fontit (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) toimitetaan tältä sivustolta itseltään, joten IP-osoitteesi ei välity Googlelle tai millekään fonttipalvelulle pelkästään sivulla käymisen vuoksi. Ainoat ulkoiset pyynnöt ovat klikkaamiasi linkkejä sekä valinnaisia byPhil-tilin / Stripen kassasivuja, jotka päätät avata.",
+          "text": "Fontit (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) toimitetaan tältä sivustolta itseltään, joten IP-osoitteesi ei välity Googlelle tai millekään fonttipalvelulle pelkästään sivulla käymisen vuoksi. Ainoat ulkoiset pyynnöt ovat klikkaamiasi linkkejä sekä valinnaisia byphil-tilin / Stripen kassasivuja, jotka päätät avata.",
           "translatedAt": "2026-10-18T13:02:20.670Z",
           "model": "google/gemini-3.7-flash"
         },
         "fil": {
-          "text": "Ang mga font (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) ay mula mismo sa site na ito, kaya hindi naipapasa ang iyong IP address sa Google o anumang font provider dahil lang sa pagbisita. Ang tanging external na request ay mga link na kini-click mo, at ang opsyonal na byPhil account / Stripe checkout page na pinili mong buksan.",
+          "text": "Ang mga font (Inter, Space Grotesk, JetBrains Mono; SIL Open Font License) ay mula mismo sa site na ito, kaya hindi naipapasa ang iyong IP address sa Google o anumang font provider dahil lang sa pagbisita. Ang tanging external na request ay mga link na kini-click mo, at ang opsyonal na byphil account / Stripe checkout page na pinili mong buksan.",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -64360,131 +64360,6 @@
         },
         "fil": {
           "text": "(pagpasa ng text na sina-summarize mo, usage counters, paggamit ng token, huling request, huling model) — para isagawa ang serbisyo, Art. 6(1)(b). Ipinapasa lang ang text at hindi iniimbak. Iniingatan ang usage metadata habang umiiral ang account at binubura kasama nito.",
-          "translatedAt": "2026-12-08T11:57:06.478Z",
-          "model": "claude-sonnet-5-5"
-        }
-      }
-    },
-    "f90eb3f84f6e2361bf3c12590327220bf38809745d9f56464631632e09432766": {
-      "en": "byphil Cloud",
-      "translations": {
-        "de": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-14T09:13:08.923Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "fr": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-14T09:13:20.922Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "es": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-14T09:13:31.268Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "zh": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-14T09:13:56.743Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "zh-TW": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-14T09:14:21.264Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "ja": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-14T09:14:30.364Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "ko": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-14T09:14:50.983Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "pt": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-14T09:15:08.054Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "hi": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-14T09:15:21.134Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "vi": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-14T09:15:48.147Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "nl": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T12:51:01.773Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "it": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T12:52:01.770Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "ru": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T12:52:45.848Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "uk": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T12:53:19.136Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "tr": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T12:54:46.693Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "id": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T12:55:29.367Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "pl": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T12:56:10.958Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "th": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T12:56:44.571Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "ar": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T12:58:11.587Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "sv": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T12:58:42.494Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "da": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T13:00:05.093Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "no": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T13:00:47.351Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "fi": {
-          "text": "byphil Cloud",
-          "translatedAt": "2026-10-18T13:02:20.670Z",
-          "model": "google/gemini-3.7-flash"
-        },
-        "fil": {
-          "text": "byphil Cloud",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -84540,76 +84415,76 @@
         }
       }
     },
-    "d24f7a92b63135037b253eb5607200a7cba919e77f9b8fa50ac4429ed83fde0e": {
-      "en": "Pick the byPhil API (no key) or your own OpenAI, Gemini, Mistral, DeepSeek or Ollama.",
+    "47cde7038ec5f39fe400800a49e0dd6afb40d8034af4c8dbd1b1c5f7790a0a86": {
+      "en": "Pick the byphil API (no key) or your own OpenAI, Gemini, Mistral, DeepSeek or Ollama.",
       "translations": {
         "de": {
-          "text": "Wählen Sie die byPhil API (ohne API-Schlüssel) oder Ihre eigene Integration über OpenAI, Gemini, Mistral, DeepSeek oder Ollama.",
+          "text": "Wählen Sie die byphil API (ohne API-Schlüssel) oder Ihre eigene Integration über OpenAI, Gemini, Mistral, DeepSeek oder Ollama.",
           "translatedAt": "2026-10-18T12:20:10.516Z",
           "model": "google/gemini-3.7-flash"
         },
         "fr": {
-          "text": "Choisissez l'API byPhil (sans clé requise) ou votre propre solution OpenAI, Gemini, Mistral, DeepSeek ou Ollama en local.",
+          "text": "Choisissez l'API byphil (sans clé requise) ou votre propre solution OpenAI, Gemini, Mistral, DeepSeek ou Ollama en local.",
           "translatedAt": "2026-10-18T12:20:19.703Z",
           "model": "google/gemini-3.7-flash"
         },
         "es": {
-          "text": "Elige la byPhil API (sin clave) o tu propio OpenAI, Gemini, Mistral, DeepSeek u Ollama.",
+          "text": "Elige la byphil API (sin clave) o tu propio OpenAI, Gemini, Mistral, DeepSeek u Ollama.",
           "translatedAt": "2026-10-18T12:20:29.318Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh": {
-          "text": "可选择免 API key 的 byPhil API，或接入你自有的 OpenAI、Gemini、Mistral、DeepSeek 及本地部署的 Ollama。",
+          "text": "可选择免 API key 的 byphil API，或接入你自有的 OpenAI、Gemini、Mistral、DeepSeek 及本地部署的 Ollama。",
           "translatedAt": "2026-10-18T12:20:41.026Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh-TW": {
-          "text": "選擇 byPhil API（無需 API Key）或串接你自己的 OpenAI、Gemini、Mistral、DeepSeek 或 Ollama。",
+          "text": "選擇 byphil API（無需 API Key）或串接你自己的 OpenAI、Gemini、Mistral、DeepSeek 或 Ollama。",
           "translatedAt": "2026-10-18T12:20:48.180Z",
           "model": "google/gemini-3.7-flash"
         },
         "ja": {
-          "text": "byPhil API（キー不要）、またはご自身の OpenAI、Gemini、Mistral、DeepSeek、Ollama を選択します。",
+          "text": "byphil API（キー不要）、またはご自身の OpenAI、Gemini、Mistral、DeepSeek、Ollama を選択します。",
           "translatedAt": "2026-10-18T12:20:59.011Z",
           "model": "google/gemini-3.7-flash"
         },
         "ko": {
-          "text": "별도 키가 필요 없는 byPhil API를 선택하거나 본인의 OpenAI, Gemini, Mistral, DeepSeek, Ollama를 자유롭게 연결하세요.",
+          "text": "별도 키가 필요 없는 byphil API를 선택하거나 본인의 OpenAI, Gemini, Mistral, DeepSeek, Ollama를 자유롭게 연결하세요.",
           "translatedAt": "2026-10-18T12:21:07.031Z",
           "model": "google/gemini-3.7-flash"
         },
         "pt": {
-          "text": "Escolha a byPhil API (sem chave) ou conecte sua própria OpenAI, Gemini, Mistral, DeepSeek ou Ollama (local e gratuito).",
+          "text": "Escolha a byphil API (sem chave) ou conecte sua própria OpenAI, Gemini, Mistral, DeepSeek ou Ollama (local e gratuito).",
           "translatedAt": "2026-10-18T12:21:16.234Z",
           "model": "google/gemini-3.7-flash"
         },
         "hi": {
-          "text": "byPhil API (no key) चुनें या अपना खुद का OpenAI, Gemini, Mistral, DeepSeek या Ollama use करें।",
+          "text": "byphil API (no key) चुनें या अपना खुद का OpenAI, Gemini, Mistral, DeepSeek या Ollama use करें।",
           "translatedAt": "2026-10-18T12:21:24.713Z",
           "model": "google/gemini-3.7-flash"
         },
         "vi": {
-          "text": "Chọn byPhil API (không cần key) hoặc sử dụng API riêng từ OpenAI, Gemini, Mistral, DeepSeek hay Ollama.",
+          "text": "Chọn byphil API (không cần key) hoặc sử dụng API riêng từ OpenAI, Gemini, Mistral, DeepSeek hay Ollama.",
           "translatedAt": "2026-10-18T12:21:32.370Z",
           "model": "google/gemini-3.7-flash"
         },
         "nl": {
-          "text": "Kies de byPhil API (geen sleutel nodig) of je eigen OpenAI, Gemini, Mistral, DeepSeek of Ollama.",
+          "text": "Kies de byphil API (geen sleutel nodig) of je eigen OpenAI, Gemini, Mistral, DeepSeek of Ollama.",
           "translatedAt": "2026-10-18T12:41:33.524Z",
           "model": "google/gemini-3.7-flash"
         },
         "it": {
-          "text": "Scegli l'API di byPhil (senza chiave) o usa le tue chiavi OpenAI, Gemini, Mistral, DeepSeek oppure Ollama.",
+          "text": "Scegli l'API di byphil (senza chiave) o usa le tue chiavi OpenAI, Gemini, Mistral, DeepSeek oppure Ollama.",
           "translatedAt": "2026-10-18T12:42:07.643Z",
           "model": "google/gemini-3.7-flash"
         },
         "ru": {
-          "text": "Выберите byPhil API (без ключа) или собственный ключ OpenAI, Gemini, Mistral, DeepSeek или Ollama.",
+          "text": "Выберите byphil API (без ключа) или собственный ключ OpenAI, Gemini, Mistral, DeepSeek или Ollama.",
           "translatedAt": "2026-10-18T12:42:33.201Z",
           "model": "google/gemini-3.7-flash"
         },
         "uk": {
-          "text": "Оберіть byPhil API (без ключа) або власний ключ OpenAI, Gemini, Mistral, DeepSeek чи Ollama.",
+          "text": "Оберіть byphil API (без ключа) або власний ключ OpenAI, Gemini, Mistral, DeepSeek чи Ollama.",
           "translatedAt": "2026-10-18T12:43:36.670Z",
           "model": "google/gemini-3.7-flash"
         },
@@ -84619,42 +84494,42 @@
           "model": "google/gemini-3.7-flash"
         },
         "id": {
-          "text": "Pilih byPhil API (tanpa kunci) atau kunci API milik Anda sendiri: OpenAI, Gemini, Mistral, DeepSeek, atau Ollama.",
+          "text": "Pilih byphil API (tanpa kunci) atau kunci API milik Anda sendiri: OpenAI, Gemini, Mistral, DeepSeek, atau Ollama.",
           "translatedAt": "2026-10-18T12:45:16.701Z",
           "model": "google/gemini-3.7-flash"
         },
         "pl": {
-          "text": "Wybierz byPhil API (bez klucza) lub użyj własnego klucza OpenAI, Gemini, Mistral, DeepSeek albo Ollama.",
+          "text": "Wybierz byphil API (bez klucza) lub użyj własnego klucza OpenAI, Gemini, Mistral, DeepSeek albo Ollama.",
           "translatedAt": "2026-10-18T12:45:47.471Z",
           "model": "google/gemini-3.7-flash"
         },
         "th": {
-          "text": "เลือกใช้ byPhil API (ไม่ต้องใช้คีย์) หรือเชื่อมต่อ OpenAI, Gemini, Mistral, DeepSeek หรือ Ollama ของคุณเอง",
+          "text": "เลือกใช้ byphil API (ไม่ต้องใช้คีย์) หรือเชื่อมต่อ OpenAI, Gemini, Mistral, DeepSeek หรือ Ollama ของคุณเอง",
           "translatedAt": "2026-10-18T12:46:24.152Z",
           "model": "google/gemini-3.7-flash"
         },
         "ar": {
-          "text": "اختر واجهة byPhil API (دون مفتاح) أو استخدم مفتاحك الخاص من OpenAI أو Gemini أو Mistral أو DeepSeek أو Ollama.",
+          "text": "اختر واجهة byphil API (دون مفتاح) أو استخدم مفتاحك الخاص من OpenAI أو Gemini أو Mistral أو DeepSeek أو Ollama.",
           "translatedAt": "2026-10-18T12:47:01.594Z",
           "model": "google/gemini-3.7-flash"
         },
         "sv": {
-          "text": "Välj byPhil API (ingen API key) eller din egen OpenAI, Gemini, Mistral, DeepSeek eller Ollama.",
+          "text": "Välj byphil API (ingen API key) eller din egen OpenAI, Gemini, Mistral, DeepSeek eller Ollama.",
           "translatedAt": "2026-10-18T12:47:56.090Z",
           "model": "google/gemini-3.7-flash"
         },
         "da": {
-          "text": "Vælg byPhil API (uden API key) eller din egen OpenAI, Gemini, Mistral, DeepSeek eller Ollama.",
+          "text": "Vælg byphil API (uden API key) eller din egen OpenAI, Gemini, Mistral, DeepSeek eller Ollama.",
           "translatedAt": "2026-10-18T12:48:51.893Z",
           "model": "google/gemini-3.7-flash"
         },
         "no": {
-          "text": "Velg byPhil API (uten nøkkel) eller din egen OpenAI, Gemini, Mistral, DeepSeek eller Ollama.",
+          "text": "Velg byphil API (uten nøkkel) eller din egen OpenAI, Gemini, Mistral, DeepSeek eller Ollama.",
           "translatedAt": "2026-10-18T12:49:50.403Z",
           "model": "google/gemini-3.7-flash"
         },
         "fi": {
-          "text": "Valitse byPhil API (ei avainta) tai oma OpenAI, Gemini, Mistral, DeepSeek tai Ollama.",
+          "text": "Valitse byphil API (ei avainta) tai oma OpenAI, Gemini, Mistral, DeepSeek tai Ollama.",
           "translatedAt": "2026-10-18T12:50:24.756Z",
           "model": "google/gemini-3.7-flash"
         }
@@ -95420,126 +95295,126 @@
         }
       }
     },
-    "ebca45f04c57b85b56e49be75db571c1d572209fd5cdd31e6aa064aa32f16651": {
-      "en": "Switch between your own API key, a local model with Ollama, and byPhil Cloud.",
+    "cd7283720ede8672af0af6b6ff8951d3bd23fe1818e132f2a4c2bfa9acbfed8e": {
+      "en": "Switch between your own API key, a local model with Ollama, and byphil Cloud.",
       "translations": {
         "de": {
-          "text": "Wähle flexibel zwischen eigenem API-Schlüssel, lokalen Modellen via Ollama oder der byPhil Cloud.",
+          "text": "Wähle flexibel zwischen eigenem API-Schlüssel, lokalen Modellen via Ollama oder der byphil Cloud.",
           "translatedAt": "2026-12-01T17:55:03.451Z",
           "model": "claude-sonnet-5-5"
         },
         "fr": {
-          "text": "Basculez librement entre votre propre clé d'API, un modèle local exécuté avec Ollama et byPhil Cloud.",
+          "text": "Basculez librement entre votre propre clé d'API, un modèle local exécuté avec Ollama et byphil Cloud.",
           "translatedAt": "2026-10-20T11:41:19.600Z",
           "model": "google/gemini-3.7-flash"
         },
         "es": {
-          "text": "Alterna entre tu propia clave de API, un modelo local con Ollama y byPhil Cloud.",
+          "text": "Alterna entre tu propia clave de API, un modelo local con Ollama y byphil Cloud.",
           "translatedAt": "2026-10-20T11:41:27.534Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh": {
-          "text": "自由切换使用自定义 API key、基于 Ollama 的本地私有模型或 byPhil Cloud。",
+          "text": "自由切换使用自定义 API key、基于 Ollama 的本地私有模型或 byphil Cloud。",
           "translatedAt": "2026-10-20T11:41:37.569Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh-TW": {
-          "text": "自由切換使用自己的 API Key、Ollama 本機模型，或 byPhil Cloud。",
+          "text": "自由切換使用自己的 API Key、Ollama 本機模型，或 byphil Cloud。",
           "translatedAt": "2026-10-20T11:41:47.301Z",
           "model": "google/gemini-3.7-flash"
         },
         "ja": {
-          "text": "ご自身のAPIキー、Ollamaを使用したローカルモデル、byPhil Cloudを柔軟に切り替えられます。",
+          "text": "ご自身のAPIキー、Ollamaを使用したローカルモデル、byphil Cloudを柔軟に切り替えられます。",
           "translatedAt": "2026-10-20T11:41:58.397Z",
           "model": "google/gemini-3.7-flash"
         },
         "ko": {
-          "text": "개인 API 키, Ollama 기반 로컬 모델, byPhil Cloud 간에 자유롭게 전환해 보세요.",
+          "text": "개인 API 키, Ollama 기반 로컬 모델, byphil Cloud 간에 자유롭게 전환해 보세요.",
           "translatedAt": "2026-10-20T11:42:07.608Z",
           "model": "google/gemini-3.7-flash"
         },
         "pt": {
-          "text": "Alterne livremente entre sua própria chave de API, modelos locais gratuitos com Ollama e a byPhil Cloud.",
+          "text": "Alterne livremente entre sua própria chave de API, modelos locais gratuitos com Ollama e a byphil Cloud.",
           "translatedAt": "2026-10-20T11:42:18.005Z",
           "model": "google/gemini-3.7-flash"
         },
         "hi": {
-          "text": "अपनी खुद की API key, Ollama के साथ local model, और byPhil Cloud के बीच आसानी से switch करें।",
+          "text": "अपनी खुद की API key, Ollama के साथ local model, और byphil Cloud के बीच आसानी से switch करें।",
           "translatedAt": "2026-10-20T11:42:28.037Z",
           "model": "google/gemini-3.7-flash"
         },
         "vi": {
-          "text": "Linh hoạt chuyển đổi giữa khóa API cá nhân, mô hình cục bộ với Ollama và byPhil Cloud.",
+          "text": "Linh hoạt chuyển đổi giữa khóa API cá nhân, mô hình cục bộ với Ollama và byphil Cloud.",
           "translatedAt": "2026-10-20T11:42:36.705Z",
           "model": "google/gemini-3.7-flash"
         },
         "nl": {
-          "text": "Schakel eenvoudig tussen je eigen API-sleutel, een lokaal model met Ollama en byPhil Cloud.",
+          "text": "Schakel eenvoudig tussen je eigen API-sleutel, een lokaal model met Ollama en byphil Cloud.",
           "translatedAt": "2026-10-20T11:42:46.197Z",
           "model": "google/gemini-3.7-flash"
         },
         "it": {
-          "text": "Passa in un attimo dalla tua chiave API, a un modello locale con Ollama o a byPhil Cloud.",
+          "text": "Passa in un attimo dalla tua chiave API, a un modello locale con Ollama o a byphil Cloud.",
           "translatedAt": "2026-10-20T11:42:55.143Z",
           "model": "google/gemini-3.7-flash"
         },
         "ru": {
-          "text": "Переключайтесь между собственным API key, локальной моделью через Ollama и byPhil Cloud.",
+          "text": "Переключайтесь между собственным API key, локальной моделью через Ollama и byphil Cloud.",
           "translatedAt": "2026-10-20T11:43:03.759Z",
           "model": "google/gemini-3.7-flash"
         },
         "uk": {
-          "text": "Перемикайтеся між власним API key, локальною моделлю через Ollama та byPhil Cloud.",
+          "text": "Перемикайтеся між власним API key, локальною моделлю через Ollama та byphil Cloud.",
           "translatedAt": "2026-10-20T11:43:23.318Z",
           "model": "google/gemini-3.7-flash"
         },
         "tr": {
-          "text": "Kendi API key'iniz, Ollama ile yerel model veya byPhil Cloud arasında kolayca geçiş yapın.",
+          "text": "Kendi API key'iniz, Ollama ile yerel model veya byphil Cloud arasında kolayca geçiş yapın.",
           "translatedAt": "2026-10-20T11:43:35.604Z",
           "model": "google/gemini-3.7-flash"
         },
         "id": {
-          "text": "Beralih leluasa antara API key Anda sendiri, local model dengan Ollama, dan byPhil Cloud.",
+          "text": "Beralih leluasa antara API key Anda sendiri, local model dengan Ollama, dan byphil Cloud.",
           "translatedAt": "2026-10-20T11:43:42.079Z",
           "model": "google/gemini-3.7-flash"
         },
         "pl": {
-          "text": "Przełączaj się swobodnie między własnym kluczem API, lokalnym modelem w Ollama a byPhil Cloud.",
+          "text": "Przełączaj się swobodnie między własnym kluczem API, lokalnym modelem w Ollama a byphil Cloud.",
           "translatedAt": "2026-10-20T11:43:54.712Z",
           "model": "google/gemini-3.7-flash"
         },
         "th": {
-          "text": "สลับใช้งานได้สะดวกระหว่าง API key ของคุณเอง, โมเดล local ผ่าน Ollama หรือ byPhil Cloud",
+          "text": "สลับใช้งานได้สะดวกระหว่าง API key ของคุณเอง, โมเดล local ผ่าน Ollama หรือ byphil Cloud",
           "translatedAt": "2026-10-20T11:44:07.551Z",
           "model": "google/gemini-3.7-flash"
         },
         "ar": {
-          "text": "بدّل بين مفتاح API key الخاص بك، ونموذج محلي عبر Ollama، وbyPhil Cloud.",
+          "text": "بدّل بين مفتاح API key الخاص بك، ونموذج محلي عبر Ollama، وbyphil Cloud.",
           "translatedAt": "2026-10-20T11:44:19.537Z",
           "model": "google/gemini-3.7-flash"
         },
         "sv": {
-          "text": "Växla mellan din egen API key, en lokal modell med Ollama och byPhil Cloud.",
+          "text": "Växla mellan din egen API key, en lokal modell med Ollama och byphil Cloud.",
           "translatedAt": "2026-10-20T11:44:27.460Z",
           "model": "google/gemini-3.7-flash"
         },
         "da": {
-          "text": "Skift mellem din egen API key, en lokal model med Ollama og byPhil Cloud.",
+          "text": "Skift mellem din egen API key, en lokal model med Ollama og byphil Cloud.",
           "translatedAt": "2026-10-20T11:44:38.085Z",
           "model": "google/gemini-3.7-flash"
         },
         "no": {
-          "text": "Bytt sømløst mellom din egen API key, en lokal modell med Ollama og byPhil Cloud.",
+          "text": "Bytt sømløst mellom din egen API key, en lokal modell med Ollama og byphil Cloud.",
           "translatedAt": "2026-10-20T11:44:50.387Z",
           "model": "google/gemini-3.7-flash"
         },
         "fi": {
-          "text": "Vaihda saumattomasti oman API keyn, paikallisen Ollama-mallin ja byPhil Cloudin välillä.",
+          "text": "Vaihda saumattomasti oman API keyn, paikallisen Ollama-mallin ja byphil Cloudin välillä.",
           "translatedAt": "2026-10-20T11:45:00.113Z",
           "model": "google/gemini-3.7-flash"
         },
         "fil": {
-          "text": "Lumipat sa pagitan ng sarili mong API key, lokal na model gamit ang Ollama, at byPhil Cloud.",
+          "text": "Lumipat sa pagitan ng sarili mong API key, lokal na model gamit ang Ollama, at byphil Cloud.",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -96920,126 +96795,126 @@
         }
       }
     },
-    "a33ee2a481b75e880f0e635f1223e94d58a37de71fddeea960b593a09f687364": {
-      "en": "Video: switch between your own API key, a local model with Ollama, and byPhil Cloud.",
+    "1556772f6fd3038805ea06ca4b7bca2ee8492c193631149ffa7619633b1036ec": {
+      "en": "Video: switch between your own API key, a local model with Ollama, and byphil Cloud.",
       "translations": {
         "de": {
-          "text": "Video: Wechsle zwischen deinem eigenen API-Schlüssel, einem lokalen Modell mit Ollama und byPhil Cloud.",
+          "text": "Video: Wechsle zwischen deinem eigenen API-Schlüssel, einem lokalen Modell mit Ollama und byphil Cloud.",
           "translatedAt": "2026-12-01T17:55:03.451Z",
           "model": "claude-sonnet-5-5"
         },
         "fr": {
-          "text": "Vidéo : basculez entre votre propre clé API, un modèle local avec Ollama et byPhil Cloud.",
+          "text": "Vidéo : basculez entre votre propre clé API, un modèle local avec Ollama et byphil Cloud.",
           "translatedAt": "2026-10-20T11:54:48.475Z",
           "model": "google/gemini-3.7-flash"
         },
         "es": {
-          "text": "Video: alterna entre tu propia API key, un modelo local con Ollama y byPhil Cloud.",
+          "text": "Video: alterna entre tu propia API key, un modelo local con Ollama y byphil Cloud.",
           "translatedAt": "2026-10-20T11:54:53.578Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh": {
-          "text": "视频：在您自己的 API key、Ollama 本地模型与 byPhil Cloud 之间自由切换。",
+          "text": "视频：在您自己的 API key、Ollama 本地模型与 byphil Cloud 之间自由切换。",
           "translatedAt": "2026-10-20T11:54:56.954Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh-TW": {
-          "text": "影片：在自備的 API Key、Ollama 本地模型與 byPhil Cloud 之間自由切換。",
+          "text": "影片：在自備的 API Key、Ollama 本地模型與 byphil Cloud 之間自由切換。",
           "translatedAt": "2026-10-20T11:55:04.011Z",
           "model": "google/gemini-3.7-flash"
         },
         "ja": {
-          "text": "動画：ご自身のAPIキー、Ollamaによるローカルモデル、byPhil Cloudを切り替えてご利用いただけます。",
+          "text": "動画：ご自身のAPIキー、Ollamaによるローカルモデル、byphil Cloudを切り替えてご利用いただけます。",
           "translatedAt": "2026-10-20T11:55:08.042Z",
           "model": "google/gemini-3.7-flash"
         },
         "ko": {
-          "text": "동영상: 개인 API 키, Ollama 로컬 모델, byPhil Cloud 간에 자유롭게 전환해 보세요.",
+          "text": "동영상: 개인 API 키, Ollama 로컬 모델, byphil Cloud 간에 자유롭게 전환해 보세요.",
           "translatedAt": "2026-10-20T11:55:12.477Z",
           "model": "google/gemini-3.7-flash"
         },
         "pt": {
-          "text": "Vídeo: alterne entre sua própria chave de API, um modelo local com o Ollama e o byPhil Cloud.",
+          "text": "Vídeo: alterne entre sua própria chave de API, um modelo local com o Ollama e o byphil Cloud.",
           "translatedAt": "2026-10-20T11:55:17.411Z",
           "model": "google/gemini-3.7-flash"
         },
         "hi": {
-          "text": "Video: अपनी खुद की API key, Ollama के साथ local model, और byPhil Cloud के बीच स्विच करें।",
+          "text": "Video: अपनी खुद की API key, Ollama के साथ local model, और byphil Cloud के बीच स्विच करें।",
           "translatedAt": "2026-10-20T11:55:20.736Z",
           "model": "google/gemini-3.7-flash"
         },
         "vi": {
-          "text": "Video: chuyển đổi giữa API key riêng của bạn, mô hình cục bộ với Ollama và byPhil Cloud.",
+          "text": "Video: chuyển đổi giữa API key riêng của bạn, mô hình cục bộ với Ollama và byphil Cloud.",
           "translatedAt": "2026-10-20T11:55:26.005Z",
           "model": "google/gemini-3.7-flash"
         },
         "nl": {
-          "text": "Video: schakel tussen je eigen API-sleutel, een lokaal model met Ollama en byPhil Cloud.",
+          "text": "Video: schakel tussen je eigen API-sleutel, een lokaal model met Ollama en byphil Cloud.",
           "translatedAt": "2026-10-20T11:55:28.955Z",
           "model": "google/gemini-3.7-flash"
         },
         "it": {
-          "text": "Video: passa tra la tua chiave API personale, un modello locale con Ollama e byPhil Cloud.",
+          "text": "Video: passa tra la tua chiave API personale, un modello locale con Ollama e byphil Cloud.",
           "translatedAt": "2026-10-20T11:55:34.203Z",
           "model": "google/gemini-3.7-flash"
         },
         "ru": {
-          "text": "Видео: переключайтесь между собственным API key, локальной моделью с Ollama и byPhil Cloud.",
+          "text": "Видео: переключайтесь между собственным API key, локальной моделью с Ollama и byphil Cloud.",
           "translatedAt": "2026-10-20T11:55:38.140Z",
           "model": "google/gemini-3.7-flash"
         },
         "uk": {
-          "text": "Відео: перемикайтеся між власним API key, локальною моделлю через Ollama та byPhil Cloud.",
+          "text": "Відео: перемикайтеся між власним API key, локальною моделлю через Ollama та byphil Cloud.",
           "translatedAt": "2026-10-20T11:55:42.798Z",
           "model": "google/gemini-3.7-flash"
         },
         "tr": {
-          "text": "Video: Kendi API key'iniz, Ollama ile yerel model ve byPhil Cloud arasında geçiş yapın.",
+          "text": "Video: Kendi API key'iniz, Ollama ile yerel model ve byphil Cloud arasında geçiş yapın.",
           "translatedAt": "2026-10-20T11:55:46.702Z",
           "model": "google/gemini-3.7-flash"
         },
         "id": {
-          "text": "Video: beralih antara API key Anda sendiri, local model dengan Ollama, dan byPhil Cloud.",
+          "text": "Video: beralih antara API key Anda sendiri, local model dengan Ollama, dan byphil Cloud.",
           "translatedAt": "2026-10-20T11:55:51.275Z",
           "model": "google/gemini-3.7-flash"
         },
         "pl": {
-          "text": "Wideo: przełączaj się między własnym kluczem API, lokalnym modelem z Ollama a byPhil Cloud.",
+          "text": "Wideo: przełączaj się między własnym kluczem API, lokalnym modelem z Ollama a byphil Cloud.",
           "translatedAt": "2026-10-20T11:56:00.974Z",
           "model": "google/gemini-3.7-flash"
         },
         "th": {
-          "text": "วิดีโอ: สลับการใช้งานระหว่าง API key ของคุณเอง, โมเดล Local ด้วย Ollama และ byPhil Cloud",
+          "text": "วิดีโอ: สลับการใช้งานระหว่าง API key ของคุณเอง, โมเดล Local ด้วย Ollama และ byphil Cloud",
           "translatedAt": "2026-10-20T11:56:07.374Z",
           "model": "google/gemini-3.7-flash"
         },
         "ar": {
-          "text": "فيديو: التبديل بين مفتاح API key الخاص بك، ونموذج محلي عبر Ollama، وسحابة byPhil Cloud.",
+          "text": "فيديو: التبديل بين مفتاح API key الخاص بك، ونموذج محلي عبر Ollama، وسحابة byphil Cloud.",
           "translatedAt": "2026-10-20T11:56:11.943Z",
           "model": "google/gemini-3.7-flash"
         },
         "sv": {
-          "text": "Video: växla mellan din egen API key, en lokal modell med Ollama och byPhil Cloud.",
+          "text": "Video: växla mellan din egen API key, en lokal modell med Ollama och byphil Cloud.",
           "translatedAt": "2026-10-20T11:56:15.717Z",
           "model": "google/gemini-3.7-flash"
         },
         "da": {
-          "text": "Video: skift mellem din egen API key, en lokal model med Ollama og byPhil Cloud.",
+          "text": "Video: skift mellem din egen API key, en lokal model med Ollama og byphil Cloud.",
           "translatedAt": "2026-10-20T11:56:21.471Z",
           "model": "google/gemini-3.7-flash"
         },
         "no": {
-          "text": "Video: bytt mellom din egen API key, en lokal modell med Ollama og byPhil Cloud.",
+          "text": "Video: bytt mellom din egen API key, en lokal modell med Ollama og byphil Cloud.",
           "translatedAt": "2026-10-20T11:56:29.188Z",
           "model": "google/gemini-3.7-flash"
         },
         "fi": {
-          "text": "Video: vaihda oman API keyn, paikallisen Ollama-mallin ja byPhil Cloudin välillä.",
+          "text": "Video: vaihda oman API keyn, paikallisen Ollama-mallin ja byphil Cloudin välillä.",
           "translatedAt": "2026-10-20T11:56:34.150Z",
           "model": "google/gemini-3.7-flash"
         },
         "fil": {
-          "text": "Video: lumipat sa pagitan ng sarili mong API key, lokal na model gamit ang Ollama, at byPhil Cloud.",
+          "text": "Video: lumipat sa pagitan ng sarili mong API key, lokal na model gamit ang Ollama, at byphil Cloud.",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -98540,126 +98415,126 @@
         }
       }
     },
-    "54f63390ca393034f3c1461829efecce390c784d08232662139253c86a0dd7b7": {
-      "en": "Your own API key, a local model with Ollama, or byPhil Cloud.",
+    "9d90d8c3603365ceadfaf8c98c42015bc8e9e46ddcd551b880ce9980d002f245": {
+      "en": "Your own API key, a local model with Ollama, or byphil Cloud.",
       "translations": {
         "de": {
-          "text": "Dein eigener API-Schlüssel, ein lokales Modell via Ollama oder die byPhil Cloud.",
+          "text": "Dein eigener API-Schlüssel, ein lokales Modell via Ollama oder die byphil Cloud.",
           "translatedAt": "2026-12-01T17:55:03.451Z",
           "model": "claude-sonnet-5-5"
         },
         "fr": {
-          "text": "Votre propre clé d'API, un modèle local avec Ollama ou byPhil Cloud.",
+          "text": "Votre propre clé d'API, un modèle local avec Ollama ou byphil Cloud.",
           "translatedAt": "2026-10-20T13:42:16.561Z",
           "model": "google/gemini-3.7-flash"
         },
         "es": {
-          "text": "Tu propia clave de API, un modelo local con Ollama o byPhil Cloud.",
+          "text": "Tu propia clave de API, un modelo local con Ollama o byphil Cloud.",
           "translatedAt": "2026-10-20T13:42:26.606Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh": {
-          "text": "支持自带 API key、通过 Ollama 运行本地模型，或使用 byPhil Cloud。",
+          "text": "支持自带 API key、通过 Ollama 运行本地模型，或使用 byphil Cloud。",
           "translatedAt": "2026-10-20T13:42:34.491Z",
           "model": "google/gemini-3.7-flash"
         },
         "zh-TW": {
-          "text": "使用你自己的 API Key、透過 Ollama 運行本機模型，或選用 byPhil Cloud。",
+          "text": "使用你自己的 API Key、透過 Ollama 運行本機模型，或選用 byphil Cloud。",
           "translatedAt": "2026-10-20T13:42:47.236Z",
           "model": "google/gemini-3.7-flash"
         },
         "ja": {
-          "text": "ご自身のAPIキー、Ollamaを使ったローカルモデル、またはbyPhil Cloudを利用できます。",
+          "text": "ご自身のAPIキー、Ollamaを使ったローカルモデル、またはbyphil Cloudを利用できます。",
           "translatedAt": "2026-10-20T13:42:58.832Z",
           "model": "google/gemini-3.7-flash"
         },
         "ko": {
-          "text": "보유한 API 키, Ollama 기반 로컬 모델, 또는 byPhil Cloud까지 자유롭게 선택하세요.",
+          "text": "보유한 API 키, Ollama 기반 로컬 모델, 또는 byphil Cloud까지 자유롭게 선택하세요.",
           "translatedAt": "2026-10-20T13:43:05.794Z",
           "model": "google/gemini-3.7-flash"
         },
         "pt": {
-          "text": "Sua própria chave de API, um modelo local com Ollama ou byPhil Cloud.",
+          "text": "Sua própria chave de API, um modelo local com Ollama ou byphil Cloud.",
           "translatedAt": "2026-10-20T13:43:13.252Z",
           "model": "google/gemini-3.7-flash"
         },
         "hi": {
-          "text": "आपकी अपनी API key, Ollama के साथ 100% offline local model, या byPhil Cloud।",
+          "text": "आपकी अपनी API key, Ollama के साथ 100% offline local model, या byphil Cloud।",
           "translatedAt": "2026-10-20T13:43:23.582Z",
           "model": "google/gemini-3.7-flash"
         },
         "vi": {
-          "text": "Dùng khóa API riêng của bạn, mô hình AI cục bộ với Ollama, hoặc byPhil Cloud.",
+          "text": "Dùng khóa API riêng của bạn, mô hình AI cục bộ với Ollama, hoặc byphil Cloud.",
           "translatedAt": "2026-10-20T13:43:32.459Z",
           "model": "google/gemini-3.7-flash"
         },
         "nl": {
-          "text": "Je eigen API-sleutel, een lokaal model met Ollama of byPhil Cloud.",
+          "text": "Je eigen API-sleutel, een lokaal model met Ollama of byphil Cloud.",
           "translatedAt": "2026-10-20T13:43:42.737Z",
           "model": "google/gemini-3.7-flash"
         },
         "it": {
-          "text": "La tua chiave API, un modello locale con Ollama o byPhil Cloud.",
+          "text": "La tua chiave API, un modello locale con Ollama o byphil Cloud.",
           "translatedAt": "2026-10-20T13:43:52.055Z",
           "model": "google/gemini-3.7-flash"
         },
         "ru": {
-          "text": "Собственный API key, локальная модель с Ollama или byPhil Cloud.",
+          "text": "Собственный API key, локальная модель с Ollama или byphil Cloud.",
           "translatedAt": "2026-10-20T13:43:58.627Z",
           "model": "google/gemini-3.7-flash"
         },
         "uk": {
-          "text": "Власний API key, локальна модель з Ollama або byPhil Cloud.",
+          "text": "Власний API key, локальна модель з Ollama або byphil Cloud.",
           "translatedAt": "2026-10-20T13:44:06.605Z",
           "model": "google/gemini-3.7-flash"
         },
         "tr": {
-          "text": "Kendi API key'iniz, Ollama ile yerel bir model veya byPhil Cloud.",
+          "text": "Kendi API key'iniz, Ollama ile yerel bir model veya byphil Cloud.",
           "translatedAt": "2026-10-20T13:44:15.758Z",
           "model": "google/gemini-3.7-flash"
         },
         "id": {
-          "text": "API key Anda sendiri, model lokal dengan Ollama, atau byPhil Cloud.",
+          "text": "API key Anda sendiri, model lokal dengan Ollama, atau byphil Cloud.",
           "translatedAt": "2026-10-20T13:44:27.579Z",
           "model": "google/gemini-3.7-flash"
         },
         "pl": {
-          "text": "Własny klucz API, lokalny model z Ollama lub byPhil Cloud.",
+          "text": "Własny klucz API, lokalny model z Ollama lub byphil Cloud.",
           "translatedAt": "2026-10-20T13:44:36.678Z",
           "model": "google/gemini-3.7-flash"
         },
         "th": {
-          "text": "ใช้ API key ของคุณเอง, รันโมเดล Local ออฟไลน์ด้วย Ollama หรือใช้งานผ่าน byPhil Cloud",
+          "text": "ใช้ API key ของคุณเอง, รันโมเดล Local ออฟไลน์ด้วย Ollama หรือใช้งานผ่าน byphil Cloud",
           "translatedAt": "2026-10-20T13:44:45.816Z",
           "model": "google/gemini-3.7-flash"
         },
         "ar": {
-          "text": "مفتاح API key خاص بك، أو نموذج محلي عبر Ollama، أو byPhil Cloud.",
+          "text": "مفتاح API key خاص بك، أو نموذج محلي عبر Ollama، أو byphil Cloud.",
           "translatedAt": "2026-10-20T13:44:55.816Z",
           "model": "google/gemini-3.7-flash"
         },
         "sv": {
-          "text": "Din egen API key, en lokal modell med Ollama, eller byPhil Cloud.",
+          "text": "Din egen API key, en lokal modell med Ollama, eller byphil Cloud.",
           "translatedAt": "2026-10-20T13:45:05.677Z",
           "model": "google/gemini-3.7-flash"
         },
         "da": {
-          "text": "Din egen API key, en lokal model med Ollama eller byPhil Cloud.",
+          "text": "Din egen API key, en lokal model med Ollama eller byphil Cloud.",
           "translatedAt": "2026-10-20T13:45:15.885Z",
           "model": "google/gemini-3.7-flash"
         },
         "no": {
-          "text": "Din egen API key, en lokal modell med Ollama, eller byPhil Cloud.",
+          "text": "Din egen API key, en lokal modell med Ollama, eller byphil Cloud.",
           "translatedAt": "2026-10-20T13:45:26.451Z",
           "model": "google/gemini-3.7-flash"
         },
         "fi": {
-          "text": "Oma API key, paikallinen malli Ollamalla tai byPhil Cloud.",
+          "text": "Oma API key, paikallinen malli Ollamalla tai byphil Cloud.",
           "translatedAt": "2026-10-20T13:45:37.041Z",
           "model": "google/gemini-3.7-flash"
         },
         "fil": {
-          "text": "Sarili mong API key, lokal na model gamit ang Ollama, o byPhil Cloud.",
+          "text": "Sarili mong API key, lokal na model gamit ang Ollama, o byphil Cloud.",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -243470,126 +243345,126 @@
         }
       }
     },
-    "c21d60f86591c7d04eeda7fbd6c13b471679c21f2173c02a5ea7c2de0573d489": {
-      "en": "byPhil Cloud now speaks EU: one switch, honest labels",
+    "134a3a7e4ca3b5a63d6644ae51fad2e7c7cff710b6229cd46e6f098e56ef0805": {
+      "en": "byphil Cloud now speaks EU: one switch, honest labels",
       "translations": {
         "de": {
-          "text": "byPhil Cloud spricht jetzt EU: ein Schalter, ehrliche Labels",
+          "text": "byphil Cloud spricht jetzt EU: ein Schalter, ehrliche Labels",
           "translatedAt": "2026-11-03T14:42:57.084Z",
           "model": "deepseek/deepseek-v4.1-flash"
         },
         "fr": {
-          "text": "byPhil Cloud parle désormais UE : un interrupteur, des libellés honnêtes",
+          "text": "byphil Cloud parle désormais UE : un interrupteur, des libellés honnêtes",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "es": {
-          "text": "byPhil Cloud ahora habla UE: un interruptor y etiquetas honestas",
+          "text": "byphil Cloud ahora habla UE: un interruptor y etiquetas honestas",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "pt": {
-          "text": "byPhil Cloud agora fala UE: um interruptor e rótulos honestos",
+          "text": "byphil Cloud agora fala UE: um interruptor e rótulos honestos",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "it": {
-          "text": "byPhil Cloud ora parla UE: un interruttore, etichette oneste",
+          "text": "byphil Cloud ora parla UE: un interruttore, etichette oneste",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "nl": {
-          "text": "byPhil Cloud spreekt nu EU: één schakelaar, eerlijke labels",
+          "text": "byphil Cloud spreekt nu EU: één schakelaar, eerlijke labels",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "ja": {
-          "text": "byPhil CloudがEUに対応：スイッチひとつ、正直な表示",
+          "text": "byphil CloudがEUに対応：スイッチひとつ、正直な表示",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh": {
-          "text": "byPhil Cloud 现在支持欧盟模式：一个开关，如实标注",
+          "text": "byphil Cloud 现在支持欧盟模式：一个开关，如实标注",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh-TW": {
-          "text": "byPhil Cloud 現在支援歐盟模式：一個開關，誠實標示",
+          "text": "byphil Cloud 現在支援歐盟模式：一個開關，誠實標示",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "ko": {
-          "text": "byPhil Cloud, 이제 EU 모드 지원: 스위치 하나, 솔직한 표시",
+          "text": "byphil Cloud, 이제 EU 모드 지원: 스위치 하나, 솔직한 표시",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "sv": {
-          "text": "byPhil Cloud pratar nu EU: ett reglage, ärliga etiketter",
+          "text": "byphil Cloud pratar nu EU: ett reglage, ärliga etiketter",
           "translatedAt": "2026-11-26T18:38:00.682Z",
           "model": "claude-sonnet-5-5"
         },
         "da": {
-          "text": "byPhil Cloud taler nu EU: én kontakt, ærlige mærkater",
+          "text": "byphil Cloud taler nu EU: én kontakt, ærlige mærkater",
           "translatedAt": "2026-11-26T18:39:46.531Z",
           "model": "claude-sonnet-5-5"
         },
         "no": {
-          "text": "byPhil Cloud snakker nå EU: én bryter, ærlige merkelapper",
+          "text": "byphil Cloud snakker nå EU: én bryter, ærlige merkelapper",
           "translatedAt": "2026-11-26T18:41:31.274Z",
           "model": "claude-sonnet-5-5"
         },
         "fi": {
-          "text": "byPhil Cloud puhuu nyt EU:ta: yksi kytkin, rehelliset merkinnät",
+          "text": "byphil Cloud puhuu nyt EU:ta: yksi kytkin, rehelliset merkinnät",
           "translatedAt": "2026-11-26T18:45:14.515Z",
           "model": "claude-sonnet-5-5"
         },
         "id": {
-          "text": "byPhil Cloud kini berbahasa UE: satu sakelar, label yang jujur",
+          "text": "byphil Cloud kini berbahasa UE: satu sakelar, label yang jujur",
           "translatedAt": "2026-11-26T18:47:10.430Z",
           "model": "claude-sonnet-5-5"
         },
         "pl": {
-          "text": "byPhil Cloud mówi teraz po unijnemu: jeden przełącznik, uczciwe etykiety",
+          "text": "byphil Cloud mówi teraz po unijnemu: jeden przełącznik, uczciwe etykiety",
           "translatedAt": "2026-11-26T18:49:10.087Z",
           "model": "claude-sonnet-5-5"
         },
         "ru": {
-          "text": "byPhil Cloud теперь говорит на языке ЕС: один переключатель, честные пометки",
+          "text": "byphil Cloud теперь говорит на языке ЕС: один переключатель, честные пометки",
           "translatedAt": "2026-11-26T18:51:51.687Z",
           "model": "claude-sonnet-5-5"
         },
         "uk": {
-          "text": "byPhil Cloud тепер говорить мовою ЄС: один перемикач, чесні позначки",
+          "text": "byphil Cloud тепер говорить мовою ЄС: один перемикач, чесні позначки",
           "translatedAt": "2026-11-26T18:53:34.813Z",
           "model": "claude-sonnet-5-5"
         },
         "tr": {
-          "text": "byPhil Cloud artık AB dilini konuşuyor: tek anahtar, dürüst etiketler",
+          "text": "byphil Cloud artık AB dilini konuşuyor: tek anahtar, dürüst etiketler",
           "translatedAt": "2026-11-26T18:55:40.244Z",
           "model": "claude-sonnet-5-5"
         },
         "vi": {
-          "text": "byPhil Cloud nay có chế độ EU: một công tắc, nhãn trung thực",
+          "text": "byphil Cloud nay có chế độ EU: một công tắc, nhãn trung thực",
           "translatedAt": "2026-11-26T18:58:54.193Z",
           "model": "claude-sonnet-5-5"
         },
         "th": {
-          "text": "byPhil Cloud พูดภาษา EU แล้ว: สวิตช์เดียว ป้ายกำกับตรงไปตรงมา",
+          "text": "byphil Cloud พูดภาษา EU แล้ว: สวิตช์เดียว ป้ายกำกับตรงไปตรงมา",
           "translatedAt": "2026-11-26T19:01:36.803Z",
           "model": "claude-sonnet-5-5"
         },
         "hi": {
-          "text": "byPhil Cloud अब EU की भाषा बोलता है: एक switch, ईमानदार labels",
+          "text": "byphil Cloud अब EU की भाषा बोलता है: एक switch, ईमानदार labels",
           "translatedAt": "2026-11-26T19:03:38.731Z",
           "model": "claude-sonnet-5-5"
         },
         "ar": {
-          "text": "byPhil Cloud يتحدث الآن بلغة الاتحاد الأوروبي: مفتاح واحد وتسميات صادقة",
+          "text": "byphil Cloud يتحدث الآن بلغة الاتحاد الأوروبي: مفتاح واحد وتسميات صادقة",
           "translatedAt": "2026-11-26T19:06:00.775Z",
           "model": "claude-sonnet-5-5"
         },
         "fil": {
-          "text": "May EU option na ang byPhil Cloud: isang switch, tapat na label",
+          "text": "May EU option na ang byphil Cloud: isang switch, tapat na label",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -243845,126 +243720,126 @@
         }
       }
     },
-    "995cc8d056fe802aef791b80225f8ff42c775f1577a72bfd9d94bf95487f288a": {
-      "en": "byPhil Cloud now speaks EU",
+    "072bab3f40c04e244b2b3f1f9b1ac62d542cfd2c5aa99c2ef4ec62134616e7c1": {
+      "en": "byphil Cloud now speaks EU",
       "translations": {
         "de": {
-          "text": "byPhil Cloud spricht jetzt EU",
+          "text": "byphil Cloud spricht jetzt EU",
           "translatedAt": "2026-11-03T14:43:03.525Z",
           "model": "deepseek/deepseek-v4.1-flash"
         },
         "fr": {
-          "text": "byPhil Cloud parle désormais UE",
+          "text": "byphil Cloud parle désormais UE",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "es": {
-          "text": "byPhil Cloud ahora habla UE",
+          "text": "byphil Cloud ahora habla UE",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "pt": {
-          "text": "byPhil Cloud agora fala UE",
+          "text": "byphil Cloud agora fala UE",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "it": {
-          "text": "byPhil Cloud ora parla UE",
+          "text": "byphil Cloud ora parla UE",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "nl": {
-          "text": "byPhil Cloud spreekt nu EU",
+          "text": "byphil Cloud spreekt nu EU",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "ja": {
-          "text": "byPhil CloudがEUに対応",
+          "text": "byphil CloudがEUに対応",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh": {
-          "text": "byPhil Cloud 现在支持欧盟模式",
+          "text": "byphil Cloud 现在支持欧盟模式",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh-TW": {
-          "text": "byPhil Cloud 現在支援歐盟模式",
+          "text": "byphil Cloud 現在支援歐盟模式",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "ko": {
-          "text": "byPhil Cloud, 이제 EU 모드 지원",
+          "text": "byphil Cloud, 이제 EU 모드 지원",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "sv": {
-          "text": "byPhil Cloud pratar nu EU",
+          "text": "byphil Cloud pratar nu EU",
           "translatedAt": "2026-11-26T18:38:00.682Z",
           "model": "claude-sonnet-5-5"
         },
         "da": {
-          "text": "byPhil Cloud taler nu EU",
+          "text": "byphil Cloud taler nu EU",
           "translatedAt": "2026-11-26T18:39:46.531Z",
           "model": "claude-sonnet-5-5"
         },
         "no": {
-          "text": "byPhil Cloud snakker nå EU",
+          "text": "byphil Cloud snakker nå EU",
           "translatedAt": "2026-11-26T18:41:31.274Z",
           "model": "claude-sonnet-5-5"
         },
         "fi": {
-          "text": "byPhil Cloud puhuu nyt EU:ta",
+          "text": "byphil Cloud puhuu nyt EU:ta",
           "translatedAt": "2026-11-26T18:45:14.515Z",
           "model": "claude-sonnet-5-5"
         },
         "id": {
-          "text": "byPhil Cloud kini berbahasa UE",
+          "text": "byphil Cloud kini berbahasa UE",
           "translatedAt": "2026-11-26T18:47:10.430Z",
           "model": "claude-sonnet-5-5"
         },
         "pl": {
-          "text": "byPhil Cloud mówi teraz po unijnemu",
+          "text": "byphil Cloud mówi teraz po unijnemu",
           "translatedAt": "2026-11-26T18:49:10.087Z",
           "model": "claude-sonnet-5-5"
         },
         "ru": {
-          "text": "byPhil Cloud теперь говорит на языке ЕС",
+          "text": "byphil Cloud теперь говорит на языке ЕС",
           "translatedAt": "2026-11-26T18:51:51.687Z",
           "model": "claude-sonnet-5-5"
         },
         "uk": {
-          "text": "byPhil Cloud тепер говорить мовою ЄС",
+          "text": "byphil Cloud тепер говорить мовою ЄС",
           "translatedAt": "2026-11-26T18:53:34.813Z",
           "model": "claude-sonnet-5-5"
         },
         "tr": {
-          "text": "byPhil Cloud artık AB dilini konuşuyor",
+          "text": "byphil Cloud artık AB dilini konuşuyor",
           "translatedAt": "2026-11-26T18:55:40.244Z",
           "model": "claude-sonnet-5-5"
         },
         "vi": {
-          "text": "byPhil Cloud nay có chế độ EU",
+          "text": "byphil Cloud nay có chế độ EU",
           "translatedAt": "2026-11-26T18:58:54.193Z",
           "model": "claude-sonnet-5-5"
         },
         "th": {
-          "text": "byPhil Cloud พูดภาษา EU แล้ว",
+          "text": "byphil Cloud พูดภาษา EU แล้ว",
           "translatedAt": "2026-11-26T19:01:36.803Z",
           "model": "claude-sonnet-5-5"
         },
         "hi": {
-          "text": "byPhil Cloud अब EU की भाषा बोलता है",
+          "text": "byphil Cloud अब EU की भाषा बोलता है",
           "translatedAt": "2026-11-26T19:03:38.731Z",
           "model": "claude-sonnet-5-5"
         },
         "ar": {
-          "text": "byPhil Cloud يتحدث الآن بلغة الاتحاد الأوروبي",
+          "text": "byphil Cloud يتحدث الآن بلغة الاتحاد الأوروبي",
           "translatedAt": "2026-11-26T19:06:00.775Z",
           "model": "claude-sonnet-5-5"
         },
         "fil": {
-          "text": "May EU option na ang byPhil Cloud",
+          "text": "May EU option na ang byphil Cloud",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -244220,251 +244095,251 @@
         }
       }
     },
-    "b309230ec2f322514d06b436b0c4531d9d7299fe64e4275915a74f834ae73343": {
-      "en": "byPhil Cloud now routes to EU servers — AI Summary Helper",
+    "460beebcc0bb2cf23331edbc68d2c8dfe701a3c544a3481b6cccfcd911053f04": {
+      "en": "byphil Cloud now routes to EU servers — AI Summary Helper",
       "translations": {
         "de": {
-          "text": "byPhil Cloud leitet jetzt auf EU-Server um — AI Summary Helper",
+          "text": "byphil Cloud leitet jetzt auf EU-Server um — AI Summary Helper",
           "translatedAt": "2026-11-03T14:43:38.945Z",
           "model": "deepseek/deepseek-v4.1-flash"
         },
         "fr": {
-          "text": "byPhil Cloud achemine désormais vers des serveurs dans l’UE — AI Summary Helper",
+          "text": "byphil Cloud achemine désormais vers des serveurs dans l’UE — AI Summary Helper",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "es": {
-          "text": "byPhil Cloud ahora enruta a servidores en la UE — AI Summary Helper",
+          "text": "byphil Cloud ahora enruta a servidores en la UE — AI Summary Helper",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "pt": {
-          "text": "byPhil Cloud agora roteia para servidores na UE — AI Summary Helper",
+          "text": "byphil Cloud agora roteia para servidores na UE — AI Summary Helper",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "it": {
-          "text": "byPhil Cloud ora instrada verso server nell’UE — AI Summary Helper",
+          "text": "byphil Cloud ora instrada verso server nell’UE — AI Summary Helper",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "nl": {
-          "text": "byPhil Cloud stuurt nu naar EU-servers — AI Summary Helper",
+          "text": "byphil Cloud stuurt nu naar EU-servers — AI Summary Helper",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "ja": {
-          "text": "byPhil CloudがEUサーバーへのルーティングに対応 — AI Summary Helper",
+          "text": "byphil CloudがEUサーバーへのルーティングに対応 — AI Summary Helper",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh": {
-          "text": "byPhil Cloud 现在可路由到欧盟服务器 — AI Summary Helper",
+          "text": "byphil Cloud 现在可路由到欧盟服务器 — AI Summary Helper",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh-TW": {
-          "text": "byPhil Cloud 現在可路由至歐盟伺服器 — AI Summary Helper",
+          "text": "byphil Cloud 現在可路由至歐盟伺服器 — AI Summary Helper",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "ko": {
-          "text": "byPhil Cloud, 이제 EU 서버로 라우팅 — AI Summary Helper",
+          "text": "byphil Cloud, 이제 EU 서버로 라우팅 — AI Summary Helper",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "sv": {
-          "text": "byPhil Cloud kan nu dirigera till EU-servrar — AI Summary Helper",
+          "text": "byphil Cloud kan nu dirigera till EU-servrar — AI Summary Helper",
           "translatedAt": "2026-11-26T18:38:00.682Z",
           "model": "claude-sonnet-5-5"
         },
         "da": {
-          "text": "byPhil Cloud kan nu dirigere til EU-servere — AI Summary Helper",
+          "text": "byphil Cloud kan nu dirigere til EU-servere — AI Summary Helper",
           "translatedAt": "2026-11-26T18:39:46.531Z",
           "model": "claude-sonnet-5-5"
         },
         "no": {
-          "text": "byPhil Cloud kan nå rute til EU-servere — AI Summary Helper",
+          "text": "byphil Cloud kan nå rute til EU-servere — AI Summary Helper",
           "translatedAt": "2026-11-26T18:41:31.274Z",
           "model": "claude-sonnet-5-5"
         },
         "fi": {
-          "text": "byPhil Cloud reitittää nyt EU-palvelimille — AI Summary Helper",
+          "text": "byphil Cloud reitittää nyt EU-palvelimille — AI Summary Helper",
           "translatedAt": "2026-11-26T18:45:14.515Z",
           "model": "claude-sonnet-5-5"
         },
         "id": {
-          "text": "byPhil Cloud kini merutekan ke server UE — AI Summary Helper",
+          "text": "byphil Cloud kini merutekan ke server UE — AI Summary Helper",
           "translatedAt": "2026-11-26T18:47:10.430Z",
           "model": "claude-sonnet-5-5"
         },
         "pl": {
-          "text": "byPhil Cloud kieruje teraz ruch na serwery w UE — AI Summary Helper",
+          "text": "byphil Cloud kieruje teraz ruch na serwery w UE — AI Summary Helper",
           "translatedAt": "2026-11-26T18:49:10.087Z",
           "model": "claude-sonnet-5-5"
         },
         "ru": {
-          "text": "byPhil Cloud теперь направляет запросы на серверы в ЕС — AI Summary Helper",
+          "text": "byphil Cloud теперь направляет запросы на серверы в ЕС — AI Summary Helper",
           "translatedAt": "2026-11-26T18:51:51.687Z",
           "model": "claude-sonnet-5-5"
         },
         "uk": {
-          "text": "byPhil Cloud тепер спрямовує запити на сервери в ЄС — AI Summary Helper",
+          "text": "byphil Cloud тепер спрямовує запити на сервери в ЄС — AI Summary Helper",
           "translatedAt": "2026-11-26T18:53:34.813Z",
           "model": "claude-sonnet-5-5"
         },
         "tr": {
-          "text": "byPhil Cloud artık AB sunucularına yönlendiriyor — AI Summary Helper",
+          "text": "byphil Cloud artık AB sunucularına yönlendiriyor — AI Summary Helper",
           "translatedAt": "2026-11-26T18:55:40.244Z",
           "model": "claude-sonnet-5-5"
         },
         "vi": {
-          "text": "byPhil Cloud nay định tuyến tới máy chủ EU — AI Summary Helper",
+          "text": "byphil Cloud nay định tuyến tới máy chủ EU — AI Summary Helper",
           "translatedAt": "2026-11-26T18:58:54.193Z",
           "model": "claude-sonnet-5-5"
         },
         "th": {
-          "text": "byPhil Cloud ส่งคำขอไปยังเซิร์ฟเวอร์ใน EU ได้แล้ว — AI Summary Helper",
+          "text": "byphil Cloud ส่งคำขอไปยังเซิร์ฟเวอร์ใน EU ได้แล้ว — AI Summary Helper",
           "translatedAt": "2026-11-26T19:01:36.803Z",
           "model": "claude-sonnet-5-5"
         },
         "hi": {
-          "text": "byPhil Cloud अब EU servers पर route करता है — AI Summary Helper",
+          "text": "byphil Cloud अब EU servers पर route करता है — AI Summary Helper",
           "translatedAt": "2026-11-26T19:03:38.731Z",
           "model": "claude-sonnet-5-5"
         },
         "ar": {
-          "text": "byPhil Cloud يوجّه الآن إلى خوادم أوروبية — AI Summary Helper",
+          "text": "byphil Cloud يوجّه الآن إلى خوادم أوروبية — AI Summary Helper",
           "translatedAt": "2026-11-26T19:06:00.775Z",
           "model": "claude-sonnet-5-5"
         },
         "fil": {
-          "text": "Dumadaan na ngayon ang byPhil Cloud sa mga EU server — AI Summary Helper",
+          "text": "Dumadaan na ngayon ang byphil Cloud sa mga EU server — AI Summary Helper",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
       }
     },
-    "654074429cfd64dbb3bd09197133a44d2f42180c91b25bc4335323fa8d12b267": {
-      "en": "byPhil Cloud now has an EU mode: one switch, Auto presets per provider, and clear labels for EU company versus EU servers. What it gives you, and what it does not.",
+    "71f0186ffe96ae7665c1b93fd9d902a23eeeadbe60a3b78f23b45a600de29ebe": {
+      "en": "byphil Cloud now has an EU mode: one switch, Auto presets per provider, and clear labels for EU company versus EU servers. What it gives you, and what it does not.",
       "translations": {
         "de": {
-          "text": "byPhil Cloud hat jetzt einen EU-Modus: ein Schalter, Auto-Presets pro Anbieter und klare Kennzeichnungen für EU-Unternehmen versus EU-Server. Was er dir bietet – und was nicht.",
+          "text": "byphil Cloud hat jetzt einen EU-Modus: ein Schalter, Auto-Presets pro Anbieter und klare Kennzeichnungen für EU-Unternehmen versus EU-Server. Was er dir bietet – und was nicht.",
           "translatedAt": "2026-11-03T14:43:38.945Z",
           "model": "deepseek/deepseek-v4.1-flash"
         },
         "fr": {
-          "text": "byPhil Cloud propose désormais un mode UE : un interrupteur, des préréglages Auto par fournisseur et des libellés clairs entre entreprise de l’UE et serveurs dans l’UE. Ce qu’il vous apporte, et ce qu’il n’apporte pas.",
+          "text": "byphil Cloud propose désormais un mode UE : un interrupteur, des préréglages Auto par fournisseur et des libellés clairs entre entreprise de l’UE et serveurs dans l’UE. Ce qu’il vous apporte, et ce qu’il n’apporte pas.",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "es": {
-          "text": "byPhil Cloud ahora tiene un modo UE: un interruptor, ajustes Auto por proveedor y etiquetas claras que distinguen empresa de la UE y servidores en la UE. Qué te ofrece y qué no.",
+          "text": "byphil Cloud ahora tiene un modo UE: un interruptor, ajustes Auto por proveedor y etiquetas claras que distinguen empresa de la UE y servidores en la UE. Qué te ofrece y qué no.",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "pt": {
-          "text": "byPhil Cloud agora tem um modo UE: um interruptor, predefinições Auto por provedor e rótulos claros que separam empresa da UE de servidores na UE. O que ele oferece e o que não oferece.",
+          "text": "byphil Cloud agora tem um modo UE: um interruptor, predefinições Auto por provedor e rótulos claros que separam empresa da UE de servidores na UE. O que ele oferece e o que não oferece.",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "it": {
-          "text": "byPhil Cloud ora ha una modalità UE: un interruttore, preimpostazioni Auto per fornitore ed etichette chiare che distinguono azienda UE e server UE. Cosa ti offre e cosa no.",
+          "text": "byphil Cloud ora ha una modalità UE: un interruttore, preimpostazioni Auto per fornitore ed etichette chiare che distinguono azienda UE e server UE. Cosa ti offre e cosa no.",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "nl": {
-          "text": "byPhil Cloud heeft nu een EU-modus: één schakelaar, Auto-voorinstellingen per aanbieder en duidelijke labels voor EU-bedrijf tegenover EU-servers. Wat je ervan krijgt, en wat niet.",
+          "text": "byphil Cloud heeft nu een EU-modus: één schakelaar, Auto-voorinstellingen per aanbieder en duidelijke labels voor EU-bedrijf tegenover EU-servers. Wat je ervan krijgt, en wat niet.",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "ja": {
-          "text": "byPhil CloudにEUモードが加わりました。スイッチひとつ、プロバイダー別のAutoプリセット、EU企業とEUサーバーを区別する明確な表示。できることと、できないことを説明します。",
+          "text": "byphil CloudにEUモードが加わりました。スイッチひとつ、プロバイダー別のAutoプリセット、EU企業とEUサーバーを区別する明確な表示。できることと、できないことを説明します。",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh": {
-          "text": "byPhil Cloud 现在提供欧盟模式：一个开关、按服务商划分的 Auto 预设，以及区分欧盟公司与欧盟服务器的清晰标注。它能带来什么，不能带来什么。",
+          "text": "byphil Cloud 现在提供欧盟模式：一个开关、按服务商划分的 Auto 预设，以及区分欧盟公司与欧盟服务器的清晰标注。它能带来什么，不能带来什么。",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh-TW": {
-          "text": "byPhil Cloud 現在提供歐盟模式：一個開關、依供應商區分的 Auto 預設，以及清楚區分歐盟企業與歐盟伺服器的標示。它能帶來什麼，又做不到什麼。",
+          "text": "byphil Cloud 現在提供歐盟模式：一個開關、依供應商區分的 Auto 預設，以及清楚區分歐盟企業與歐盟伺服器的標示。它能帶來什麼，又做不到什麼。",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "ko": {
-          "text": "byPhil Cloud에 EU 모드가 생겼어요. 스위치 하나, 제공업체별 Auto 프리셋, EU 기업과 EU 서버를 구분하는 명확한 표시. 무엇을 해 주고 무엇은 해 주지 않는지 알려 드려요.",
+          "text": "byphil Cloud에 EU 모드가 생겼어요. 스위치 하나, 제공업체별 Auto 프리셋, EU 기업과 EU 서버를 구분하는 명확한 표시. 무엇을 해 주고 무엇은 해 주지 않는지 알려 드려요.",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "sv": {
-          "text": "byPhil Cloud har nu ett EU-läge: ett reglage, Auto-förval per leverantör och tydliga etiketter för EU-företag respektive EU-servrar. Vad det ger dig, och vad det inte gör.",
+          "text": "byphil Cloud har nu ett EU-läge: ett reglage, Auto-förval per leverantör och tydliga etiketter för EU-företag respektive EU-servrar. Vad det ger dig, och vad det inte gör.",
           "translatedAt": "2026-11-26T18:38:00.682Z",
           "model": "claude-sonnet-5-5"
         },
         "da": {
-          "text": "byPhil Cloud har nu en EU-tilstand: én kontakt, Auto-forudindstillinger pr. udbyder og tydelige mærkater for EU-firma kontra EU-servere. Hvad det giver dig, og hvad det ikke gør.",
+          "text": "byphil Cloud har nu en EU-tilstand: én kontakt, Auto-forudindstillinger pr. udbyder og tydelige mærkater for EU-firma kontra EU-servere. Hvad det giver dig, og hvad det ikke gør.",
           "translatedAt": "2026-11-26T18:39:46.531Z",
           "model": "claude-sonnet-5-5"
         },
         "no": {
-          "text": "byPhil Cloud har nå en EU-modus: én bryter, Auto-forhåndsvalg per leverandør og tydelige merkelapper for EU-selskap kontra EU-servere. Hva den gir deg, og hva den ikke gjør.",
+          "text": "byphil Cloud har nå en EU-modus: én bryter, Auto-forhåndsvalg per leverandør og tydelige merkelapper for EU-selskap kontra EU-servere. Hva den gir deg, og hva den ikke gjør.",
           "translatedAt": "2026-11-26T18:41:31.274Z",
           "model": "claude-sonnet-5-5"
         },
         "fi": {
-          "text": "byPhil Cloudissa on nyt EU-tila: yksi kytkin, Auto-esiasetukset palveluntarjoajittain ja selkeät merkinnät, jotka erottavat EU-yrityksen EU-palvelimista. Mitä se antaa ja mitä se ei tee.",
+          "text": "byphil Cloudissa on nyt EU-tila: yksi kytkin, Auto-esiasetukset palveluntarjoajittain ja selkeät merkinnät, jotka erottavat EU-yrityksen EU-palvelimista. Mitä se antaa ja mitä se ei tee.",
           "translatedAt": "2026-11-26T18:45:14.515Z",
           "model": "claude-sonnet-5-5"
         },
         "id": {
-          "text": "byPhil Cloud kini punya mode UE: satu sakelar, preset Auto per penyedia, dan label jelas yang membedakan perusahaan UE dan server UE. Apa yang Anda dapatkan, dan apa yang tidak.",
+          "text": "byphil Cloud kini punya mode UE: satu sakelar, preset Auto per penyedia, dan label jelas yang membedakan perusahaan UE dan server UE. Apa yang Anda dapatkan, dan apa yang tidak.",
           "translatedAt": "2026-11-26T18:47:10.430Z",
           "model": "claude-sonnet-5-5"
         },
         "pl": {
-          "text": "byPhil Cloud ma teraz tryb UE: jeden przełącznik, ustawienia Auto dla dostawców i czytelne etykiety odróżniające firmę z UE od serwerów w UE. Co to daje, a czego nie.",
+          "text": "byphil Cloud ma teraz tryb UE: jeden przełącznik, ustawienia Auto dla dostawców i czytelne etykiety odróżniające firmę z UE od serwerów w UE. Co to daje, a czego nie.",
           "translatedAt": "2026-11-26T18:49:10.087Z",
           "model": "claude-sonnet-5-5"
         },
         "ru": {
-          "text": "В byPhil Cloud появился режим ЕС: один переключатель, пресеты Auto по провайдерам и понятные пометки, отличающие компанию из ЕС от серверов в ЕС. Что он даёт и чего не даёт.",
+          "text": "В byphil Cloud появился режим ЕС: один переключатель, пресеты Auto по провайдерам и понятные пометки, отличающие компанию из ЕС от серверов в ЕС. Что он даёт и чего не даёт.",
           "translatedAt": "2026-11-26T18:51:51.687Z",
           "model": "claude-sonnet-5-5"
         },
         "uk": {
-          "text": "У byPhil Cloud з’явився режим ЄС: один перемикач, пресети Auto за провайдерами та зрозумілі позначки, що відрізняють компанію з ЄС від серверів у ЄС. Що він дає і чого не дає.",
+          "text": "У byphil Cloud з’явився режим ЄС: один перемикач, пресети Auto за провайдерами та зрозумілі позначки, що відрізняють компанію з ЄС від серверів у ЄС. Що він дає і чого не дає.",
           "translatedAt": "2026-11-26T18:53:34.813Z",
           "model": "claude-sonnet-5-5"
         },
         "tr": {
-          "text": "byPhil Cloud'da artık AB modu var: tek anahtar, sağlayıcı başına Auto ön ayarları ve AB şirketi ile AB sunucularını ayıran net etiketler. Size ne sağlar, ne sağlamaz.",
+          "text": "byphil Cloud'da artık AB modu var: tek anahtar, sağlayıcı başına Auto ön ayarları ve AB şirketi ile AB sunucularını ayıran net etiketler. Size ne sağlar, ne sağlamaz.",
           "translatedAt": "2026-11-26T18:55:40.244Z",
           "model": "claude-sonnet-5-5"
         },
         "vi": {
-          "text": "byPhil Cloud nay có chế độ EU: một công tắc, thiết lập Auto theo nhà cung cấp, và nhãn rõ ràng phân biệt công ty EU với máy chủ EU. Nó mang lại gì và không làm được gì.",
+          "text": "byphil Cloud nay có chế độ EU: một công tắc, thiết lập Auto theo nhà cung cấp, và nhãn rõ ràng phân biệt công ty EU với máy chủ EU. Nó mang lại gì và không làm được gì.",
           "translatedAt": "2026-11-26T18:58:54.193Z",
           "model": "claude-sonnet-5-5"
         },
         "th": {
-          "text": "byPhil Cloud มีโหมด EU แล้ว: สวิตช์เดียว ค่าที่ตั้งล่วงหน้า Auto แยกตามผู้ให้บริการ และป้ายกำกับชัดเจนที่แยกบริษัท EU กับเซิร์ฟเวอร์ใน EU สิ่งที่ได้ และสิ่งที่ทำไม่ได้",
+          "text": "byphil Cloud มีโหมด EU แล้ว: สวิตช์เดียว ค่าที่ตั้งล่วงหน้า Auto แยกตามผู้ให้บริการ และป้ายกำกับชัดเจนที่แยกบริษัท EU กับเซิร์ฟเวอร์ใน EU สิ่งที่ได้ และสิ่งที่ทำไม่ได้",
           "translatedAt": "2026-11-26T19:01:36.803Z",
           "model": "claude-sonnet-5-5"
         },
         "hi": {
-          "text": "byPhil Cloud में अब EU mode है: एक switch, हर provider के Auto presets, और EU company बनाम EU servers के साफ़ labels। इससे क्या मिलता है, और क्या नहीं।",
+          "text": "byphil Cloud में अब EU mode है: एक switch, हर provider के Auto presets, और EU company बनाम EU servers के साफ़ labels। इससे क्या मिलता है, और क्या नहीं।",
           "translatedAt": "2026-11-26T19:03:38.731Z",
           "model": "claude-sonnet-5-5"
         },
         "ar": {
-          "text": "صار في byPhil Cloud وضع أوروبي: مفتاح واحد، وإعدادات Auto مسبقة لكل مزوّد، وتسميات واضحة تفرّق بين الشركة الأوروبية والخوادم الأوروبية. ما الذي يمنحك إياه وما الذي لا يفعله.",
+          "text": "صار في byphil Cloud وضع أوروبي: مفتاح واحد، وإعدادات Auto مسبقة لكل مزوّد، وتسميات واضحة تفرّق بين الشركة الأوروبية والخوادم الأوروبية. ما الذي يمنحك إياه وما الذي لا يفعله.",
           "translatedAt": "2026-11-26T19:06:00.775Z",
           "model": "claude-sonnet-5-5"
         },
         "fil": {
-          "text": "May EU mode na ngayon ang byPhil Cloud: isang switch, mga Auto preset kada provider, at malinaw na label para sa EU company kumpara sa EU servers. Ano ang ibinibigay nito sa iyo, at ano ang hindi.",
+          "text": "May EU mode na ngayon ang byphil Cloud: isang switch, mga Auto preset kada provider, at malinaw na label para sa EU company kumpara sa EU servers. Ano ang ibinibigay nito sa iyo, at ano ang hindi.",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -244720,126 +244595,126 @@
         }
       }
     },
-    "5d2366ed7b646d0628b4d87860e2a6c64cef21ff6a6838f5d319b0e688d2f83c": {
-      "en": "If you use byPhil Cloud, you can now turn on",
+    "5578b910a2b15855aaa6a1a51f44e2efd13896863a5321927333d83a51d58fe9": {
+      "en": "If you use byphil Cloud, you can now turn on",
       "translations": {
         "de": {
-          "text": "Wenn du byPhil Cloud nutzt, kannst du jetzt",
+          "text": "Wenn du byphil Cloud nutzt, kannst du jetzt",
           "translatedAt": "2026-11-03T14:43:38.945Z",
           "model": "deepseek/deepseek-v4.1-flash"
         },
         "fr": {
-          "text": "Si vous utilisez byPhil Cloud, vous pouvez désormais activer",
+          "text": "Si vous utilisez byphil Cloud, vous pouvez désormais activer",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "es": {
-          "text": "Si usas byPhil Cloud, ahora puedes activar",
+          "text": "Si usas byphil Cloud, ahora puedes activar",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "pt": {
-          "text": "Se você usa o byPhil Cloud, agora pode ativar",
+          "text": "Se você usa o byphil Cloud, agora pode ativar",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "it": {
-          "text": "Se usi byPhil Cloud, ora puoi attivare",
+          "text": "Se usi byphil Cloud, ora puoi attivare",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "nl": {
-          "text": "Gebruik je byPhil Cloud, dan kun je nu dit aanzetten:",
+          "text": "Gebruik je byphil Cloud, dan kun je nu dit aanzetten:",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "ja": {
-          "text": "byPhil Cloudをご利用の場合は、",
+          "text": "byphil Cloudをご利用の場合は、",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh": {
-          "text": "如果您使用 byPhil Cloud，现在可以开启",
+          "text": "如果您使用 byphil Cloud，现在可以开启",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh-TW": {
-          "text": "如果您使用 byPhil Cloud，現在可以開啟",
+          "text": "如果您使用 byphil Cloud，現在可以開啟",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "ko": {
-          "text": "byPhil Cloud를 사용한다면 이제 다음을 켤 수 있어요:",
+          "text": "byphil Cloud를 사용한다면 이제 다음을 켤 수 있어요:",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "sv": {
-          "text": "Om du använder byPhil Cloud kan du nu slå på",
+          "text": "Om du använder byphil Cloud kan du nu slå på",
           "translatedAt": "2026-11-26T18:38:00.682Z",
           "model": "claude-sonnet-5-5"
         },
         "da": {
-          "text": "Hvis du bruger byPhil Cloud, kan du nu slå dette til:",
+          "text": "Hvis du bruger byphil Cloud, kan du nu slå dette til:",
           "translatedAt": "2026-11-26T18:39:46.531Z",
           "model": "claude-sonnet-5-5"
         },
         "no": {
-          "text": "Hvis du bruker byPhil Cloud, kan du nå slå på",
+          "text": "Hvis du bruker byphil Cloud, kan du nå slå på",
           "translatedAt": "2026-11-26T18:41:31.274Z",
           "model": "claude-sonnet-5-5"
         },
         "fi": {
-          "text": "Jos käytät byPhil Cloudia, voit nyt ottaa käyttöön asetuksen",
+          "text": "Jos käytät byphil Cloudia, voit nyt ottaa käyttöön asetuksen",
           "translatedAt": "2026-11-26T18:45:14.515Z",
           "model": "claude-sonnet-5-5"
         },
         "id": {
-          "text": "Jika Anda memakai byPhil Cloud, kini Anda bisa mengaktifkan",
+          "text": "Jika Anda memakai byphil Cloud, kini Anda bisa mengaktifkan",
           "translatedAt": "2026-11-26T18:47:10.430Z",
           "model": "claude-sonnet-5-5"
         },
         "pl": {
-          "text": "Jeśli korzystasz z byPhil Cloud, możesz teraz włączyć opcję",
+          "text": "Jeśli korzystasz z byphil Cloud, możesz teraz włączyć opcję",
           "translatedAt": "2026-11-26T18:49:10.087Z",
           "model": "claude-sonnet-5-5"
         },
         "ru": {
-          "text": "Если вы пользуетесь byPhil Cloud, теперь можно включить",
+          "text": "Если вы пользуетесь byphil Cloud, теперь можно включить",
           "translatedAt": "2026-11-26T18:51:51.687Z",
           "model": "claude-sonnet-5-5"
         },
         "uk": {
-          "text": "Якщо ви користуєтеся byPhil Cloud, тепер можна ввімкнути",
+          "text": "Якщо ви користуєтеся byphil Cloud, тепер можна ввімкнути",
           "translatedAt": "2026-11-26T18:53:34.813Z",
           "model": "claude-sonnet-5-5"
         },
         "tr": {
-          "text": "byPhil Cloud kullanıyorsanız artık şu seçeneği açabilirsiniz:",
+          "text": "byphil Cloud kullanıyorsanız artık şu seçeneği açabilirsiniz:",
           "translatedAt": "2026-11-26T18:55:40.244Z",
           "model": "claude-sonnet-5-5"
         },
         "vi": {
-          "text": "Nếu dùng byPhil Cloud, giờ bạn có thể bật",
+          "text": "Nếu dùng byphil Cloud, giờ bạn có thể bật",
           "translatedAt": "2026-11-26T18:58:54.193Z",
           "model": "claude-sonnet-5-5"
         },
         "th": {
-          "text": "ถ้าใช้ byPhil Cloud ตอนนี้เปิดตัวเลือกนี้ได้:",
+          "text": "ถ้าใช้ byphil Cloud ตอนนี้เปิดตัวเลือกนี้ได้:",
           "translatedAt": "2026-11-26T19:01:36.803Z",
           "model": "claude-sonnet-5-5"
         },
         "hi": {
-          "text": "अगर आप byPhil Cloud इस्तेमाल करते हैं, तो अब आप चालू कर सकते हैं",
+          "text": "अगर आप byphil Cloud इस्तेमाल करते हैं, तो अब आप चालू कर सकते हैं",
           "translatedAt": "2026-11-26T19:03:38.731Z",
           "model": "claude-sonnet-5-5"
         },
         "ar": {
-          "text": "إذا كنت تستخدم byPhil Cloud، يمكنك الآن تفعيل",
+          "text": "إذا كنت تستخدم byphil Cloud، يمكنك الآن تفعيل",
           "translatedAt": "2026-11-26T19:06:00.775Z",
           "model": "claude-sonnet-5-5"
         },
         "fil": {
-          "text": "Kung gumagamit ka ng byPhil Cloud, maaari mo nang i-on ang",
+          "text": "Kung gumagamit ka ng byphil Cloud, maaari mo nang i-on ang",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -245470,126 +245345,126 @@
         }
       }
     },
-    "850c6a36d89c2fd46858c2564ddb32e90790028a58d1dd87831c5e5c3ae4bb81": {
-      "en": "byPhil Cloud is the optional hosted way to use AI Summary Helper: it is included in your byPhil account, so you need no API key. Until now you picked a model and the routing was whatever was cheapest and fastest. Now the model picker has an EU mode and a clearer layout:",
+    "8e1c5e6533e5ab563cc35ec40c646b41f2431607235317a18a901804a7866076": {
+      "en": "byphil Cloud is the optional hosted way to use AI Summary Helper: it is included in your byphil account, so you need no API key. Until now you picked a model and the routing was whatever was cheapest and fastest. Now the model picker has an EU mode and a clearer layout:",
       "translations": {
         "de": {
-          "text": "byPhil Cloud ist der optionale gehostete Weg, AI Summary Helper zu nutzen: Es ist in deinem byPhil-Konto enthalten, du brauchst also keinen API-Schlüssel. Bisher hast du ein Modell ausgewählt und das Routing war, was am günstigsten und schnellsten war. Jetzt hat die Modellauswahl einen EU-Modus und ein klareres Layout:",
+          "text": "byphil Cloud ist der optionale gehostete Weg, AI Summary Helper zu nutzen: Es ist in deinem byphil-Konto enthalten, du brauchst also keinen API-Schlüssel. Bisher hast du ein Modell ausgewählt und das Routing war, was am günstigsten und schnellsten war. Jetzt hat die Modellauswahl einen EU-Modus und ein klareres Layout:",
           "translatedAt": "2026-11-03T14:43:38.945Z",
           "model": "deepseek/deepseek-v4.1-flash"
         },
         "fr": {
-          "text": "byPhil Cloud est la façon hébergée, et facultative, d’utiliser AI Summary Helper : il est inclus dans votre compte byPhil, vous n’avez donc besoin d’aucune clé API. Jusqu’ici, vous choisissiez un modèle et le routage prenait ce qui était le moins cher et le plus rapide. Désormais, le sélecteur a un mode UE et une présentation plus claire :",
+          "text": "byphil Cloud est la façon hébergée, et facultative, d’utiliser AI Summary Helper : il est inclus dans votre compte byphil, vous n’avez donc besoin d’aucune clé API. Jusqu’ici, vous choisissiez un modèle et le routage prenait ce qui était le moins cher et le plus rapide. Désormais, le sélecteur a un mode UE et une présentation plus claire :",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "es": {
-          "text": "byPhil Cloud es la forma alojada y opcional de usar AI Summary Helper: está incluida en tu cuenta byPhil, así que no necesitas clave API. Hasta ahora elegías un modelo y el enrutamiento tomaba lo más barato y rápido. Ahora el selector tiene un modo UE y una disposición más clara:",
+          "text": "byphil Cloud es la forma alojada y opcional de usar AI Summary Helper: está incluida en tu cuenta byphil, así que no necesitas clave API. Hasta ahora elegías un modelo y el enrutamiento tomaba lo más barato y rápido. Ahora el selector tiene un modo UE y una disposición más clara:",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "pt": {
-          "text": "byPhil Cloud é a forma hospedada e opcional de usar o AI Summary Helper: está incluído na sua conta byPhil, então você não precisa de chave de API. Até agora você escolhia um modelo e o roteamento pegava o que fosse mais barato e rápido. Agora o seletor tem um modo UE e um layout mais claro:",
+          "text": "byphil Cloud é a forma hospedada e opcional de usar o AI Summary Helper: está incluído na sua conta byphil, então você não precisa de chave de API. Até agora você escolhia um modelo e o roteamento pegava o que fosse mais barato e rápido. Agora o seletor tem um modo UE e um layout mais claro:",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "it": {
-          "text": "byPhil Cloud è il modo ospitato e facoltativo di usare AI Summary Helper: è incluso nel tuo account byPhil, quindi non ti serve una chiave API. Finora sceglievi un modello e l’instradamento prendeva ciò che era più economico e veloce. Ora il selettore ha una modalità UE e una disposizione più chiara:",
+          "text": "byphil Cloud è il modo ospitato e facoltativo di usare AI Summary Helper: è incluso nel tuo account byphil, quindi non ti serve una chiave API. Finora sceglievi un modello e l’instradamento prendeva ciò che era più economico e veloce. Ora il selettore ha una modalità UE e una disposizione più chiara:",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "nl": {
-          "text": "byPhil Cloud is de optionele gehoste manier om AI Summary Helper te gebruiken: het zit in je byPhil-account, dus je hebt geen API-sleutel nodig. Tot nu toe koos je een model en nam de routering wat het goedkoopst en snelst was. Nu heeft de modelkiezer een EU-modus en een duidelijkere indeling:",
+          "text": "byphil Cloud is de optionele gehoste manier om AI Summary Helper te gebruiken: het zit in je byphil-account, dus je hebt geen API-sleutel nodig. Tot nu toe koos je een model en nam de routering wat het goedkoopst en snelst was. Nu heeft de modelkiezer een EU-modus en een duidelijkere indeling:",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "ja": {
-          "text": "byPhil Cloudは、AI Summary Helperを利用するための任意のホスト型の方法です。byPhilアカウントに含まれているため、APIキーは不要です。これまではモデルを選ぶと、最も安く速い経路が使われていました。今後はモデル選択画面にEUモードと、よりわかりやすい構成が加わります：",
+          "text": "byphil Cloudは、AI Summary Helperを利用するための任意のホスト型の方法です。byphilアカウントに含まれているため、APIキーは不要です。これまではモデルを選ぶと、最も安く速い経路が使われていました。今後はモデル選択画面にEUモードと、よりわかりやすい構成が加わります：",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh": {
-          "text": "byPhil Cloud 是使用 AI Summary Helper 的可选托管方式：它包含在您的 byPhil 账户中，因此无需 API key。此前您选好模型后，路由会挑最便宜、最快的线路。现在模型选择器新增了欧盟模式，布局也更清晰：",
+          "text": "byphil Cloud 是使用 AI Summary Helper 的可选托管方式：它包含在您的 byphil 账户中，因此无需 API key。此前您选好模型后，路由会挑最便宜、最快的线路。现在模型选择器新增了欧盟模式，布局也更清晰：",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh-TW": {
-          "text": "byPhil Cloud 是使用 AI Summary Helper 的選用託管方式：它包含在您的 byPhil 帳戶中，因此不需要 API Key。以往您選好模型後，路由會挑最便宜、最快的路徑。現在模型選擇器新增了歐盟模式，版面也更清楚：",
+          "text": "byphil Cloud 是使用 AI Summary Helper 的選用託管方式：它包含在您的 byphil 帳戶中，因此不需要 API Key。以往您選好模型後，路由會挑最便宜、最快的路徑。現在模型選擇器新增了歐盟模式，版面也更清楚：",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "ko": {
-          "text": "byPhil Cloud는 AI Summary Helper를 사용하는 선택형 호스팅 방식이에요. byPhil 계정에 포함되어 있어 API 키가 필요 없어요. 지금까지는 모델을 고르면 가장 저렴하고 빠른 경로가 사용됐어요. 이제 모델 선택기에 EU 모드와 더 명확한 구성이 생겼어요:",
+          "text": "byphil Cloud는 AI Summary Helper를 사용하는 선택형 호스팅 방식이에요. byphil 계정에 포함되어 있어 API 키가 필요 없어요. 지금까지는 모델을 고르면 가장 저렴하고 빠른 경로가 사용됐어요. 이제 모델 선택기에 EU 모드와 더 명확한 구성이 생겼어요:",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "sv": {
-          "text": "byPhil Cloud är det valfria hostade sättet att använda AI Summary Helper: det ingår i ditt byPhil-konto, så du behöver ingen API-nyckel. Hittills valde du en modell och dirigeringen tog det som var billigast och snabbast. Nu har modellväljaren ett EU-läge och en tydligare layout:",
+          "text": "byphil Cloud är det valfria hostade sättet att använda AI Summary Helper: det ingår i ditt byphil-konto, så du behöver ingen API-nyckel. Hittills valde du en modell och dirigeringen tog det som var billigast och snabbast. Nu har modellväljaren ett EU-läge och en tydligare layout:",
           "translatedAt": "2026-11-26T18:38:00.682Z",
           "model": "claude-sonnet-5-5"
         },
         "da": {
-          "text": "byPhil Cloud er den valgfri hostede måde at bruge AI Summary Helper på: den er med i din byPhil-konto, så du behøver ingen API-nøgle. Indtil nu valgte du en model, og dirigeringen tog det billigste og hurtigste. Nu har modelvælgeren en EU-tilstand og et klarere layout:",
+          "text": "byphil Cloud er den valgfri hostede måde at bruge AI Summary Helper på: den er med i din byphil-konto, så du behøver ingen API-nøgle. Indtil nu valgte du en model, og dirigeringen tog det billigste og hurtigste. Nu har modelvælgeren en EU-tilstand og et klarere layout:",
           "translatedAt": "2026-11-26T18:39:46.531Z",
           "model": "claude-sonnet-5-5"
         },
         "no": {
-          "text": "byPhil Cloud er den valgfrie vertsbaserte måten å bruke AI Summary Helper på: den følger med byPhil-kontoen din, så du trenger ingen API-nøkkel. Fram til nå valgte du en modell, og rutingen tok det som var billigst og raskest. Nå har modellvelgeren en EU-modus og et tydeligere oppsett:",
+          "text": "byphil Cloud er den valgfrie vertsbaserte måten å bruke AI Summary Helper på: den følger med byphil-kontoen din, så du trenger ingen API-nøkkel. Fram til nå valgte du en modell, og rutingen tok det som var billigst og raskest. Nå har modellvelgeren en EU-modus og et tydeligere oppsett:",
           "translatedAt": "2026-11-26T18:41:31.274Z",
           "model": "claude-sonnet-5-5"
         },
         "fi": {
-          "text": "byPhil Cloud on valinnainen isännöity tapa käyttää AI Summary Helperiä: se sisältyy byPhil-tiliisi, joten et tarvitse API-avainta. Tähän asti valitsit mallin ja reititys otti halvimman ja nopeimman. Nyt mallivalitsimessa on EU-tila ja selkeämpi asettelu:",
+          "text": "byphil Cloud on valinnainen isännöity tapa käyttää AI Summary Helperiä: se sisältyy byphil-tiliisi, joten et tarvitse API-avainta. Tähän asti valitsit mallin ja reititys otti halvimman ja nopeimman. Nyt mallivalitsimessa on EU-tila ja selkeämpi asettelu:",
           "translatedAt": "2026-11-26T18:45:14.515Z",
           "model": "claude-sonnet-5-5"
         },
         "id": {
-          "text": "byPhil Cloud adalah cara terhosting yang opsional untuk memakai AI Summary Helper: sudah termasuk dalam akun byPhil Anda, jadi tidak perlu kunci API. Sebelumnya Anda memilih model dan perutean mengambil yang termurah dan tercepat. Kini pemilih model punya mode UE dan tata letak yang lebih jelas:",
+          "text": "byphil Cloud adalah cara terhosting yang opsional untuk memakai AI Summary Helper: sudah termasuk dalam akun byphil Anda, jadi tidak perlu kunci API. Sebelumnya Anda memilih model dan perutean mengambil yang termurah dan tercepat. Kini pemilih model punya mode UE dan tata letak yang lebih jelas:",
           "translatedAt": "2026-11-26T18:47:10.430Z",
           "model": "claude-sonnet-5-5"
         },
         "pl": {
-          "text": "byPhil Cloud to opcjonalny, hostowany sposób korzystania z AI Summary Helper: jest zawarty w koncie byPhil, więc nie potrzebujesz klucza API. Dotąd wybierałeś model, a trasowanie brało to, co najtańsze i najszybsze. Teraz wybór modelu ma tryb UE i czytelniejszy układ:",
+          "text": "byphil Cloud to opcjonalny, hostowany sposób korzystania z AI Summary Helper: jest zawarty w koncie byphil, więc nie potrzebujesz klucza API. Dotąd wybierałeś model, a trasowanie brało to, co najtańsze i najszybsze. Teraz wybór modelu ma tryb UE i czytelniejszy układ:",
           "translatedAt": "2026-11-26T18:49:10.087Z",
           "model": "claude-sonnet-5-5"
         },
         "ru": {
-          "text": "byPhil Cloud — необязательный размещённый способ пользоваться AI Summary Helper: он входит в аккаунт byPhil, поэтому API-ключ не нужен. Раньше вы выбирали модель, а маршрутизация брала самое дешёвое и быстрое. Теперь в выборе модели есть режим ЕС и более понятная компоновка:",
+          "text": "byphil Cloud — необязательный размещённый способ пользоваться AI Summary Helper: он входит в аккаунт byphil, поэтому API-ключ не нужен. Раньше вы выбирали модель, а маршрутизация брала самое дешёвое и быстрое. Теперь в выборе модели есть режим ЕС и более понятная компоновка:",
           "translatedAt": "2026-11-26T18:51:51.687Z",
           "model": "claude-sonnet-5-5"
         },
         "uk": {
-          "text": "byPhil Cloud — необов’язковий розміщений спосіб користуватися AI Summary Helper: він входить до облікового запису byPhil, тож API-ключ не потрібен. Раніше ви обирали модель, а маршрутизація брала найдешевше й найшвидше. Тепер у виборі моделі є режим ЄС і зрозуміліше компонування:",
+          "text": "byphil Cloud — необов’язковий розміщений спосіб користуватися AI Summary Helper: він входить до облікового запису byphil, тож API-ключ не потрібен. Раніше ви обирали модель, а маршрутизація брала найдешевше й найшвидше. Тепер у виборі моделі є режим ЄС і зрозуміліше компонування:",
           "translatedAt": "2026-11-26T18:53:34.813Z",
           "model": "claude-sonnet-5-5"
         },
         "tr": {
-          "text": "byPhil Cloud, AI Summary Helper'ı kullanmanın isteğe bağlı barındırılan yoludur: byPhil hesabınıza dahildir, dolayısıyla API anahtarı gerekmez. Şimdiye kadar bir model seçiyordunuz ve yönlendirme en ucuz ve en hızlı olanı alıyordu. Artık model seçicide bir AB modu ve daha net bir düzen var:",
+          "text": "byphil Cloud, AI Summary Helper'ı kullanmanın isteğe bağlı barındırılan yoludur: byphil hesabınıza dahildir, dolayısıyla API anahtarı gerekmez. Şimdiye kadar bir model seçiyordunuz ve yönlendirme en ucuz ve en hızlı olanı alıyordu. Artık model seçicide bir AB modu ve daha net bir düzen var:",
           "translatedAt": "2026-11-26T18:55:40.244Z",
           "model": "claude-sonnet-5-5"
         },
         "vi": {
-          "text": "byPhil Cloud là cách dùng AI Summary Helper qua dịch vụ lưu trữ tùy chọn: nó đi kèm tài khoản byPhil nên bạn không cần khóa API. Trước đây bạn chọn mô hình và hệ thống định tuyến lấy đường rẻ và nhanh nhất. Nay bộ chọn mô hình có chế độ EU và bố cục rõ hơn:",
+          "text": "byphil Cloud là cách dùng AI Summary Helper qua dịch vụ lưu trữ tùy chọn: nó đi kèm tài khoản byphil nên bạn không cần khóa API. Trước đây bạn chọn mô hình và hệ thống định tuyến lấy đường rẻ và nhanh nhất. Nay bộ chọn mô hình có chế độ EU và bố cục rõ hơn:",
           "translatedAt": "2026-11-26T18:58:54.193Z",
           "model": "claude-sonnet-5-5"
         },
         "th": {
-          "text": "byPhil Cloud คือวิธีใช้ AI Summary Helper ผ่านบริการโฮสต์ซึ่งเป็นทางเลือก รวมอยู่ในบัญชี byPhil จึงไม่ต้องใช้ API key ก่อนหน้านี้คุณเลือกโมเดลแล้วระบบจะเลือกเส้นทางที่ถูกและเร็วที่สุด ตอนนี้ตัวเลือกโมเดลมีโหมด EU และจัดวางชัดเจนขึ้น:",
+          "text": "byphil Cloud คือวิธีใช้ AI Summary Helper ผ่านบริการโฮสต์ซึ่งเป็นทางเลือก รวมอยู่ในบัญชี byphil จึงไม่ต้องใช้ API key ก่อนหน้านี้คุณเลือกโมเดลแล้วระบบจะเลือกเส้นทางที่ถูกและเร็วที่สุด ตอนนี้ตัวเลือกโมเดลมีโหมด EU และจัดวางชัดเจนขึ้น:",
           "translatedAt": "2026-11-26T19:01:36.803Z",
           "model": "claude-sonnet-5-5"
         },
         "hi": {
-          "text": "byPhil Cloud, AI Summary Helper इस्तेमाल करने का optional hosted तरीका है: यह आपके byPhil account में शामिल है, इसलिए API key नहीं चाहिए। अब तक आप model चुनते थे और routing सबसे सस्ता और तेज़ रास्ता लेती थी। अब model picker में EU mode और ज़्यादा साफ़ layout है:",
+          "text": "byphil Cloud, AI Summary Helper इस्तेमाल करने का optional hosted तरीका है: यह आपके byphil account में शामिल है, इसलिए API key नहीं चाहिए। अब तक आप model चुनते थे और routing सबसे सस्ता और तेज़ रास्ता लेती थी। अब model picker में EU mode और ज़्यादा साफ़ layout है:",
           "translatedAt": "2026-11-26T19:03:38.731Z",
           "model": "claude-sonnet-5-5"
         },
         "ar": {
-          "text": "byPhil Cloud هي الطريقة المستضافة الاختيارية لاستخدام AI Summary Helper: وهي مشمولة في حساب byPhil، فلا تحتاج إلى مفتاح API. كنت حتى الآن تختار نموذجًا فيأخذ التوجيه الأرخص والأسرع. أما الآن ففي منتقي النماذج وضع أوروبي وتخطيط أوضح:",
+          "text": "byphil Cloud هي الطريقة المستضافة الاختيارية لاستخدام AI Summary Helper: وهي مشمولة في حساب byphil، فلا تحتاج إلى مفتاح API. كنت حتى الآن تختار نموذجًا فيأخذ التوجيه الأرخص والأسرع. أما الآن ففي منتقي النماذج وضع أوروبي وتخطيط أوضح:",
           "translatedAt": "2026-11-26T19:06:00.775Z",
           "model": "claude-sonnet-5-5"
         },
         "fil": {
-          "text": "Ang byPhil Cloud ay ang opsyonal na hosted na paraan para gamitin ang AI Summary Helper: kasama ito sa iyong byPhil account, kaya hindi mo kailangan ng API key. Hanggang ngayon, pumipili ka ng model at ang routing ay kung ano ang pinakamura at pinakamabilis. Ngayon, may EU mode at mas malinaw na layout ang model picker:",
+          "text": "Ang byphil Cloud ay ang opsyonal na hosted na paraan para gamitin ang AI Summary Helper: kasama ito sa iyong byphil account, kaya hindi mo kailangan ng API key. Hanggang ngayon, pumipili ka ng model at ang routing ay kung ano ang pinakamura at pinakamabilis. Ngayon, may EU mode at mas malinaw na layout ang model picker:",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -251095,376 +250970,376 @@
         }
       }
     },
-    "a79d5a81bd930ede5bd2838ed9c4414e4dc4eb361c51c1b8c3c8638c56696a91": {
-      "en": "Do I need an API key for byPhil Cloud?",
+    "daf40e7dbc8890070c5da2a0aad89107b1cf01c2e565badd54076d59d5f76f68": {
+      "en": "Do I need an API key for byphil Cloud?",
       "translations": {
         "de": {
-          "text": "Brauche ich einen API-Schlüssel für byPhil Cloud?",
+          "text": "Brauche ich einen API-Schlüssel für byphil Cloud?",
           "translatedAt": "2026-11-03T14:43:38.945Z",
           "model": "deepseek/deepseek-v4.1-flash"
         },
         "fr": {
-          "text": "Ai-je besoin d’une clé API pour byPhil Cloud ?",
+          "text": "Ai-je besoin d’une clé API pour byphil Cloud ?",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "es": {
-          "text": "¿Necesito una clave API para byPhil Cloud?",
+          "text": "¿Necesito una clave API para byphil Cloud?",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "pt": {
-          "text": "Preciso de uma chave de API para o byPhil Cloud?",
+          "text": "Preciso de uma chave de API para o byphil Cloud?",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "it": {
-          "text": "Mi serve una chiave API per byPhil Cloud?",
+          "text": "Mi serve una chiave API per byphil Cloud?",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "nl": {
-          "text": "Heb ik een API-sleutel nodig voor byPhil Cloud?",
+          "text": "Heb ik een API-sleutel nodig voor byphil Cloud?",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "ja": {
-          "text": "byPhil CloudにはAPIキーが必要ですか？",
+          "text": "byphil CloudにはAPIキーが必要ですか？",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh": {
-          "text": "使用 byPhil Cloud 需要 API key 吗？",
+          "text": "使用 byphil Cloud 需要 API key 吗？",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh-TW": {
-          "text": "使用 byPhil Cloud 需要 API Key 嗎？",
+          "text": "使用 byphil Cloud 需要 API Key 嗎？",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "ko": {
-          "text": "byPhil Cloud에는 API 키가 필요한가요?",
+          "text": "byphil Cloud에는 API 키가 필요한가요?",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "sv": {
-          "text": "Behöver jag en API-nyckel för byPhil Cloud?",
+          "text": "Behöver jag en API-nyckel för byphil Cloud?",
           "translatedAt": "2026-11-26T18:38:00.682Z",
           "model": "claude-sonnet-5-5"
         },
         "da": {
-          "text": "Skal jeg bruge en API-nøgle til byPhil Cloud?",
+          "text": "Skal jeg bruge en API-nøgle til byphil Cloud?",
           "translatedAt": "2026-11-26T18:39:46.531Z",
           "model": "claude-sonnet-5-5"
         },
         "no": {
-          "text": "Trenger jeg en API-nøkkel for byPhil Cloud?",
+          "text": "Trenger jeg en API-nøkkel for byphil Cloud?",
           "translatedAt": "2026-11-26T18:41:31.274Z",
           "model": "claude-sonnet-5-5"
         },
         "fi": {
-          "text": "Tarvitsenko API-avaimen byPhil Cloudiin?",
+          "text": "Tarvitsenko API-avaimen byphil Cloudiin?",
           "translatedAt": "2026-11-26T18:45:14.515Z",
           "model": "claude-sonnet-5-5"
         },
         "id": {
-          "text": "Apakah saya perlu kunci API untuk byPhil Cloud?",
+          "text": "Apakah saya perlu kunci API untuk byphil Cloud?",
           "translatedAt": "2026-11-26T18:47:10.430Z",
           "model": "claude-sonnet-5-5"
         },
         "pl": {
-          "text": "Czy do byPhil Cloud potrzebuję klucza API?",
+          "text": "Czy do byphil Cloud potrzebuję klucza API?",
           "translatedAt": "2026-11-26T18:49:10.087Z",
           "model": "claude-sonnet-5-5"
         },
         "ru": {
-          "text": "Нужен ли API-ключ для byPhil Cloud?",
+          "text": "Нужен ли API-ключ для byphil Cloud?",
           "translatedAt": "2026-11-26T18:51:51.687Z",
           "model": "claude-sonnet-5-5"
         },
         "uk": {
-          "text": "Чи потрібен API-ключ для byPhil Cloud?",
+          "text": "Чи потрібен API-ключ для byphil Cloud?",
           "translatedAt": "2026-11-26T18:53:34.813Z",
           "model": "claude-sonnet-5-5"
         },
         "tr": {
-          "text": "byPhil Cloud için API anahtarı gerekir mi?",
+          "text": "byphil Cloud için API anahtarı gerekir mi?",
           "translatedAt": "2026-11-26T18:55:40.244Z",
           "model": "claude-sonnet-5-5"
         },
         "vi": {
-          "text": "Tôi có cần khóa API cho byPhil Cloud không?",
+          "text": "Tôi có cần khóa API cho byphil Cloud không?",
           "translatedAt": "2026-11-26T18:58:54.193Z",
           "model": "claude-sonnet-5-5"
         },
         "th": {
-          "text": "ต้องใช้ API key สำหรับ byPhil Cloud หรือไม่",
+          "text": "ต้องใช้ API key สำหรับ byphil Cloud หรือไม่",
           "translatedAt": "2026-11-26T19:01:36.803Z",
           "model": "claude-sonnet-5-5"
         },
         "hi": {
-          "text": "क्या byPhil Cloud के लिए API key चाहिए?",
+          "text": "क्या byphil Cloud के लिए API key चाहिए?",
           "translatedAt": "2026-11-26T19:03:38.731Z",
           "model": "claude-sonnet-5-5"
         },
         "ar": {
-          "text": "هل أحتاج إلى مفتاح API لاستخدام byPhil Cloud؟",
+          "text": "هل أحتاج إلى مفتاح API لاستخدام byphil Cloud؟",
           "translatedAt": "2026-11-26T19:06:00.775Z",
           "model": "claude-sonnet-5-5"
         },
         "fil": {
-          "text": "Kailangan ko ba ng API key para sa byPhil Cloud?",
+          "text": "Kailangan ko ba ng API key para sa byphil Cloud?",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
       }
     },
-    "371d460bc03b0142f463391435683da879164f5328cd64803d2746dcfbb02259": {
-      "en": "No. It is included in your byPhil account. If you prefer, you can still use your own key or a local model instead.",
+    "d53bf834abd9ec4b191348465ec6ae1e67605c69074ca773c2fd3375fae1abd0": {
+      "en": "No. It is included in your byphil account. If you prefer, you can still use your own key or a local model instead.",
       "translations": {
         "de": {
-          "text": "Nein. Es ist in deinem byPhil-Konto enthalten. Wenn du möchtest, kannst du stattdessen weiterhin deinen eigenen Schlüssel oder ein lokales Modell verwenden.",
+          "text": "Nein. Es ist in deinem byphil-Konto enthalten. Wenn du möchtest, kannst du stattdessen weiterhin deinen eigenen Schlüssel oder ein lokales Modell verwenden.",
           "translatedAt": "2026-11-03T14:43:38.945Z",
           "model": "deepseek/deepseek-v4.1-flash"
         },
         "fr": {
-          "text": "Non. Il est inclus dans votre compte byPhil. Si vous préférez, vous pouvez toujours utiliser votre propre clé ou un modèle local.",
+          "text": "Non. Il est inclus dans votre compte byphil. Si vous préférez, vous pouvez toujours utiliser votre propre clé ou un modèle local.",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "es": {
-          "text": "No. Está incluido en tu cuenta byPhil. Si lo prefieres, puedes seguir usando tu propia clave o un modelo local.",
+          "text": "No. Está incluido en tu cuenta byphil. Si lo prefieres, puedes seguir usando tu propia clave o un modelo local.",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "pt": {
-          "text": "Não. Está incluído na sua conta byPhil. Se preferir, você ainda pode usar sua própria chave ou um modelo local.",
+          "text": "Não. Está incluído na sua conta byphil. Se preferir, você ainda pode usar sua própria chave ou um modelo local.",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "it": {
-          "text": "No. È incluso nel tuo account byPhil. Se preferisci, puoi comunque usare la tua chiave o un modello locale.",
+          "text": "No. È incluso nel tuo account byphil. Se preferisci, puoi comunque usare la tua chiave o un modello locale.",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "nl": {
-          "text": "Nee. Het zit in je byPhil-account. Als je wilt, kun je nog steeds je eigen sleutel of een lokaal model gebruiken.",
+          "text": "Nee. Het zit in je byphil-account. Als je wilt, kun je nog steeds je eigen sleutel of een lokaal model gebruiken.",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "ja": {
-          "text": "いいえ。byPhilアカウントに含まれています。ご希望であれば、ご自身のキーやローカルモデルも引き続き使えます。",
+          "text": "いいえ。byphilアカウントに含まれています。ご希望であれば、ご自身のキーやローカルモデルも引き続き使えます。",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh": {
-          "text": "不需要。它包含在您的 byPhil 账户中。如果您愿意，仍然可以使用自己的 key 或本地模型。",
+          "text": "不需要。它包含在您的 byphil 账户中。如果您愿意，仍然可以使用自己的 key 或本地模型。",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh-TW": {
-          "text": "不需要。它包含在您的 byPhil 帳戶中。如果您願意，仍可使用自己的金鑰或本機模型。",
+          "text": "不需要。它包含在您的 byphil 帳戶中。如果您願意，仍可使用自己的金鑰或本機模型。",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "ko": {
-          "text": "아니요. byPhil 계정에 포함되어 있어요. 원한다면 직접 발급한 키나 로컬 모델도 계속 사용할 수 있어요.",
+          "text": "아니요. byphil 계정에 포함되어 있어요. 원한다면 직접 발급한 키나 로컬 모델도 계속 사용할 수 있어요.",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "sv": {
-          "text": "Nej. Det ingår i ditt byPhil-konto. Vill du kan du fortfarande använda din egen nyckel eller en lokal modell.",
+          "text": "Nej. Det ingår i ditt byphil-konto. Vill du kan du fortfarande använda din egen nyckel eller en lokal modell.",
           "translatedAt": "2026-11-26T18:38:00.682Z",
           "model": "claude-sonnet-5-5"
         },
         "da": {
-          "text": "Nej. Den er med i din byPhil-konto. Hvis du vil, kan du stadig bruge din egen nøgle eller en lokal model.",
+          "text": "Nej. Den er med i din byphil-konto. Hvis du vil, kan du stadig bruge din egen nøgle eller en lokal model.",
           "translatedAt": "2026-11-26T18:39:46.531Z",
           "model": "claude-sonnet-5-5"
         },
         "no": {
-          "text": "Nei. Den følger med byPhil-kontoen din. Vil du, kan du fortsatt bruke egen nøkkel eller en lokal modell.",
+          "text": "Nei. Den følger med byphil-kontoen din. Vil du, kan du fortsatt bruke egen nøkkel eller en lokal modell.",
           "translatedAt": "2026-11-26T18:41:31.274Z",
           "model": "claude-sonnet-5-5"
         },
         "fi": {
-          "text": "Et. Se sisältyy byPhil-tiliisi. Halutessasi voit silti käyttää omaa avaintasi tai paikallista mallia.",
+          "text": "Et. Se sisältyy byphil-tiliisi. Halutessasi voit silti käyttää omaa avaintasi tai paikallista mallia.",
           "translatedAt": "2026-11-26T18:45:14.515Z",
           "model": "claude-sonnet-5-5"
         },
         "id": {
-          "text": "Tidak. Sudah termasuk dalam akun byPhil Anda. Jika mau, Anda tetap bisa memakai kunci sendiri atau model lokal.",
+          "text": "Tidak. Sudah termasuk dalam akun byphil Anda. Jika mau, Anda tetap bisa memakai kunci sendiri atau model lokal.",
           "translatedAt": "2026-11-26T18:47:10.430Z",
           "model": "claude-sonnet-5-5"
         },
         "pl": {
-          "text": "Nie. Jest zawarty w Twoim koncie byPhil. Jeśli wolisz, nadal możesz używać własnego klucza lub modelu lokalnego.",
+          "text": "Nie. Jest zawarty w Twoim koncie byphil. Jeśli wolisz, nadal możesz używać własnego klucza lub modelu lokalnego.",
           "translatedAt": "2026-11-26T18:49:10.087Z",
           "model": "claude-sonnet-5-5"
         },
         "ru": {
-          "text": "Нет. Он входит в аккаунт byPhil. При желании можно по-прежнему использовать свой ключ или локальную модель.",
+          "text": "Нет. Он входит в аккаунт byphil. При желании можно по-прежнему использовать свой ключ или локальную модель.",
           "translatedAt": "2026-11-26T18:51:51.687Z",
           "model": "claude-sonnet-5-5"
         },
         "uk": {
-          "text": "Ні. Він входить до вашого облікового запису byPhil. За бажанням можна й далі користуватися власним ключем або локальною моделлю.",
+          "text": "Ні. Він входить до вашого облікового запису byphil. За бажанням можна й далі користуватися власним ключем або локальною моделлю.",
           "translatedAt": "2026-11-26T18:53:34.813Z",
           "model": "claude-sonnet-5-5"
         },
         "tr": {
-          "text": "Hayır. byPhil hesabınıza dahildir. Dilerseniz yine kendi anahtarınızı veya yerel bir modeli kullanabilirsiniz.",
+          "text": "Hayır. byphil hesabınıza dahildir. Dilerseniz yine kendi anahtarınızı veya yerel bir modeli kullanabilirsiniz.",
           "translatedAt": "2026-11-26T18:55:40.244Z",
           "model": "claude-sonnet-5-5"
         },
         "vi": {
-          "text": "Không. Nó đi kèm tài khoản byPhil của bạn. Nếu muốn, bạn vẫn có thể dùng khóa riêng hoặc mô hình tại máy.",
+          "text": "Không. Nó đi kèm tài khoản byphil của bạn. Nếu muốn, bạn vẫn có thể dùng khóa riêng hoặc mô hình tại máy.",
           "translatedAt": "2026-11-26T18:58:54.193Z",
           "model": "claude-sonnet-5-5"
         },
         "th": {
-          "text": "ไม่ต้อง รวมอยู่ในบัญชี byPhil แล้ว หากต้องการ ยังใช้คีย์ของตัวเองหรือโมเดลในเครื่องได้",
+          "text": "ไม่ต้อง รวมอยู่ในบัญชี byphil แล้ว หากต้องการ ยังใช้คีย์ของตัวเองหรือโมเดลในเครื่องได้",
           "translatedAt": "2026-11-26T19:01:36.803Z",
           "model": "claude-sonnet-5-5"
         },
         "hi": {
-          "text": "नहीं। यह आपके byPhil account में शामिल है। चाहें तो आप अपनी key या local model भी इस्तेमाल कर सकते हैं।",
+          "text": "नहीं। यह आपके byphil account में शामिल है। चाहें तो आप अपनी key या local model भी इस्तेमाल कर सकते हैं।",
           "translatedAt": "2026-11-26T19:03:38.731Z",
           "model": "claude-sonnet-5-5"
         },
         "ar": {
-          "text": "لا. إنها مشمولة في حساب byPhil. ويمكنك إن شئت مواصلة استخدام مفتاحك أو نموذج محلي.",
+          "text": "لا. إنها مشمولة في حساب byphil. ويمكنك إن شئت مواصلة استخدام مفتاحك أو نموذج محلي.",
           "translatedAt": "2026-11-26T19:06:00.775Z",
           "model": "claude-sonnet-5-5"
         },
         "fil": {
-          "text": "Hindi. Kasama ito sa iyong byPhil account. Kung gusto mo, maaari mo pa ring gamitin ang sarili mong key o isang lokal na model.",
+          "text": "Hindi. Kasama ito sa iyong byphil account. Kung gusto mo, maaari mo pa ring gamitin ang sarili mong key o isang lokal na model.",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
       }
     },
-    "4f9878ebab549e2e81f3edb6d9f71e6baa7f662ad55a3d99a7797f26f73f0d80": {
-      "en": "Is byPhil Cloud the sovereign choice?",
+    "6dc1e3418f61adb6fbdb1e65e7f20978e23aa3fb2850c6bc0526eb15686d2acf": {
+      "en": "Is byphil Cloud the sovereign choice?",
       "translations": {
         "de": {
-          "text": "Ist byPhil Cloud die souveräne Wahl?",
+          "text": "Ist byphil Cloud die souveräne Wahl?",
           "translatedAt": "2026-11-03T14:43:38.945Z",
           "model": "deepseek/deepseek-v4.1-flash"
         },
         "fr": {
-          "text": "byPhil Cloud est-il le choix souverain ?",
+          "text": "byphil Cloud est-il le choix souverain ?",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "es": {
-          "text": "¿Es byPhil Cloud la opción soberana?",
+          "text": "¿Es byphil Cloud la opción soberana?",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "pt": {
-          "text": "O byPhil Cloud é a escolha soberana?",
+          "text": "O byphil Cloud é a escolha soberana?",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "it": {
-          "text": "byPhil Cloud è la scelta sovrana?",
+          "text": "byphil Cloud è la scelta sovrana?",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "nl": {
-          "text": "Is byPhil Cloud de soevereine keuze?",
+          "text": "Is byphil Cloud de soevereine keuze?",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "ja": {
-          "text": "byPhil Cloudは主権的な選択肢ですか？",
+          "text": "byphil Cloudは主権的な選択肢ですか？",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh": {
-          "text": "byPhil Cloud 是主权自主的选择吗？",
+          "text": "byphil Cloud 是主权自主的选择吗？",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh-TW": {
-          "text": "byPhil Cloud 是自主主權的選擇嗎？",
+          "text": "byphil Cloud 是自主主權的選擇嗎？",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "ko": {
-          "text": "byPhil Cloud는 주권적인 선택인가요?",
+          "text": "byphil Cloud는 주권적인 선택인가요?",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "sv": {
-          "text": "Är byPhil Cloud det suveräna valet?",
+          "text": "Är byphil Cloud det suveräna valet?",
           "translatedAt": "2026-11-26T18:38:00.682Z",
           "model": "claude-sonnet-5-5"
         },
         "da": {
-          "text": "Er byPhil Cloud det suveræne valg?",
+          "text": "Er byphil Cloud det suveræne valg?",
           "translatedAt": "2026-11-26T18:39:46.531Z",
           "model": "claude-sonnet-5-5"
         },
         "no": {
-          "text": "Er byPhil Cloud det suverene valget?",
+          "text": "Er byphil Cloud det suverene valget?",
           "translatedAt": "2026-11-26T18:41:31.274Z",
           "model": "claude-sonnet-5-5"
         },
         "fi": {
-          "text": "Onko byPhil Cloud suvereeni valinta?",
+          "text": "Onko byphil Cloud suvereeni valinta?",
           "translatedAt": "2026-11-26T18:45:14.515Z",
           "model": "claude-sonnet-5-5"
         },
         "id": {
-          "text": "Apakah byPhil Cloud pilihan yang berdaulat?",
+          "text": "Apakah byphil Cloud pilihan yang berdaulat?",
           "translatedAt": "2026-11-26T18:47:10.430Z",
           "model": "claude-sonnet-5-5"
         },
         "pl": {
-          "text": "Czy byPhil Cloud to suwerenny wybór?",
+          "text": "Czy byphil Cloud to suwerenny wybór?",
           "translatedAt": "2026-11-26T18:49:10.087Z",
           "model": "claude-sonnet-5-5"
         },
         "ru": {
-          "text": "Является ли byPhil Cloud суверенным выбором?",
+          "text": "Является ли byphil Cloud суверенным выбором?",
           "translatedAt": "2026-11-26T18:51:51.687Z",
           "model": "claude-sonnet-5-5"
         },
         "uk": {
-          "text": "Чи є byPhil Cloud суверенним вибором?",
+          "text": "Чи є byphil Cloud суверенним вибором?",
           "translatedAt": "2026-11-26T18:53:34.813Z",
           "model": "claude-sonnet-5-5"
         },
         "tr": {
-          "text": "byPhil Cloud egemen seçenek mi?",
+          "text": "byphil Cloud egemen seçenek mi?",
           "translatedAt": "2026-11-26T18:55:40.244Z",
           "model": "claude-sonnet-5-5"
         },
         "vi": {
-          "text": "byPhil Cloud có phải lựa chọn tự chủ không?",
+          "text": "byphil Cloud có phải lựa chọn tự chủ không?",
           "translatedAt": "2026-11-26T18:58:54.193Z",
           "model": "claude-sonnet-5-5"
         },
         "th": {
-          "text": "byPhil Cloud คือทางเลือกที่มีอธิปไตยหรือไม่",
+          "text": "byphil Cloud คือทางเลือกที่มีอธิปไตยหรือไม่",
           "translatedAt": "2026-11-26T19:01:36.803Z",
           "model": "claude-sonnet-5-5"
         },
         "hi": {
-          "text": "क्या byPhil Cloud sovereign विकल्प है?",
+          "text": "क्या byphil Cloud sovereign विकल्प है?",
           "translatedAt": "2026-11-26T19:03:38.731Z",
           "model": "claude-sonnet-5-5"
         },
         "ar": {
-          "text": "هل byPhil Cloud هي الخيار السيادي؟",
+          "text": "هل byphil Cloud هي الخيار السيادي؟",
           "translatedAt": "2026-11-26T19:06:00.775Z",
           "model": "claude-sonnet-5-5"
         },
         "fil": {
-          "text": "Ang byPhil Cloud ba ang sovereign na pagpipilian?",
+          "text": "Ang byphil Cloud ba ang sovereign na pagpipilian?",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -252220,126 +252095,126 @@
         }
       }
     },
-    "a05d92fd78524fea27b2efdff20570fc52bc36be1aac335fcf0cd4d570d33424": {
-      "en": "AI Summary Helper is a free, open-source browser extension. Bring your own key, run a local model, or use byPhil Cloud.",
+    "cd4be4b1d18445a50c98bb6f3438ddee08fac7496f10abb42acffb5f5f0676e2": {
+      "en": "AI Summary Helper is a free, open-source browser extension. Bring your own key, run a local model, or use byphil Cloud.",
       "translations": {
         "de": {
-          "text": "AI Summary Helper ist eine kostenlose, quelloffene Browser-Erweiterung. Nutze deinen eigenen Schlüssel, führe ein lokales Modell aus oder verwende byPhil Cloud.",
+          "text": "AI Summary Helper ist eine kostenlose, quelloffene Browser-Erweiterung. Nutze deinen eigenen Schlüssel, führe ein lokales Modell aus oder verwende byphil Cloud.",
           "translatedAt": "2026-11-03T14:43:38.945Z",
           "model": "deepseek/deepseek-v4.1-flash"
         },
         "fr": {
-          "text": "AI Summary Helper est une extension de navigateur gratuite et open source. Apportez votre propre clé, faites tourner un modèle local ou utilisez byPhil Cloud.",
+          "text": "AI Summary Helper est une extension de navigateur gratuite et open source. Apportez votre propre clé, faites tourner un modèle local ou utilisez byphil Cloud.",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "es": {
-          "text": "AI Summary Helper es una extensión de navegador gratuita y de código abierto. Trae tu propia clave, ejecuta un modelo local o usa byPhil Cloud.",
+          "text": "AI Summary Helper es una extensión de navegador gratuita y de código abierto. Trae tu propia clave, ejecuta un modelo local o usa byphil Cloud.",
           "translatedAt": "2026-11-26T17:44:05.575Z",
           "model": "claude-sonnet-5-5"
         },
         "pt": {
-          "text": "AI Summary Helper é uma extensão de navegador gratuita e de código aberto. Traga sua própria chave, rode um modelo local ou use o byPhil Cloud.",
+          "text": "AI Summary Helper é uma extensão de navegador gratuita e de código aberto. Traga sua própria chave, rode um modelo local ou use o byphil Cloud.",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "it": {
-          "text": "AI Summary Helper è un’estensione del browser gratuita e open source. Porta la tua chiave, usa un modello locale o byPhil Cloud.",
+          "text": "AI Summary Helper è un’estensione del browser gratuita e open source. Porta la tua chiave, usa un modello locale o byphil Cloud.",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "nl": {
-          "text": "AI Summary Helper is een gratis, opensource browserextensie. Neem je eigen sleutel mee, draai een lokaal model of gebruik byPhil Cloud.",
+          "text": "AI Summary Helper is een gratis, opensource browserextensie. Neem je eigen sleutel mee, draai een lokaal model of gebruik byphil Cloud.",
           "translatedAt": "2026-11-26T17:45:30.361Z",
           "model": "claude-sonnet-5-5"
         },
         "ja": {
-          "text": "AI Summary Helperは無料のオープンソースのブラウザ拡張機能です。ご自身のキー、ローカルモデル、byPhil Cloudから選べます。",
+          "text": "AI Summary Helperは無料のオープンソースのブラウザ拡張機能です。ご自身のキー、ローカルモデル、byphil Cloudから選べます。",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh": {
-          "text": "AI Summary Helper 是一款免费、开源的浏览器扩展。可使用自己的 key、运行本地模型，或使用 byPhil Cloud。",
+          "text": "AI Summary Helper 是一款免费、开源的浏览器扩展。可使用自己的 key、运行本地模型，或使用 byphil Cloud。",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "zh-TW": {
-          "text": "AI Summary Helper 是免費的開源瀏覽器擴充功能。可使用自己的金鑰、執行本機模型，或使用 byPhil Cloud。",
+          "text": "AI Summary Helper 是免費的開源瀏覽器擴充功能。可使用自己的金鑰、執行本機模型，或使用 byphil Cloud。",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "ko": {
-          "text": "AI Summary Helper는 무료 오픈 소스 브라우저 확장 프로그램이에요. 직접 발급한 키, 로컬 모델, 또는 byPhil Cloud를 사용하세요.",
+          "text": "AI Summary Helper는 무료 오픈 소스 브라우저 확장 프로그램이에요. 직접 발급한 키, 로컬 모델, 또는 byphil Cloud를 사용하세요.",
           "translatedAt": "2026-11-26T17:47:33.076Z",
           "model": "claude-sonnet-5-5"
         },
         "sv": {
-          "text": "AI Summary Helper är ett gratis webbläsartillägg med öppen källkod. Ta med din egen nyckel, kör en lokal modell eller använd byPhil Cloud.",
+          "text": "AI Summary Helper är ett gratis webbläsartillägg med öppen källkod. Ta med din egen nyckel, kör en lokal modell eller använd byphil Cloud.",
           "translatedAt": "2026-11-26T18:38:00.682Z",
           "model": "claude-sonnet-5-5"
         },
         "da": {
-          "text": "AI Summary Helper er en gratis browserudvidelse med open source. Brug din egen nøgle, kør en lokal model, eller brug byPhil Cloud.",
+          "text": "AI Summary Helper er en gratis browserudvidelse med open source. Brug din egen nøgle, kør en lokal model, eller brug byphil Cloud.",
           "translatedAt": "2026-11-26T18:39:46.531Z",
           "model": "claude-sonnet-5-5"
         },
         "no": {
-          "text": "AI Summary Helper er en gratis nettleserutvidelse med åpen kildekode. Bruk egen nøkkel, kjør en lokal modell eller bruk byPhil Cloud.",
+          "text": "AI Summary Helper er en gratis nettleserutvidelse med åpen kildekode. Bruk egen nøkkel, kjør en lokal modell eller bruk byphil Cloud.",
           "translatedAt": "2026-11-26T18:41:31.274Z",
           "model": "claude-sonnet-5-5"
         },
         "fi": {
-          "text": "AI Summary Helper on ilmainen avoimen lähdekoodin selainlaajennus. Tuo oma avaimesi, aja paikallista mallia tai käytä byPhil Cloudia.",
+          "text": "AI Summary Helper on ilmainen avoimen lähdekoodin selainlaajennus. Tuo oma avaimesi, aja paikallista mallia tai käytä byphil Cloudia.",
           "translatedAt": "2026-11-26T18:45:14.515Z",
           "model": "claude-sonnet-5-5"
         },
         "id": {
-          "text": "AI Summary Helper adalah ekstensi browser gratis bersumber terbuka. Bawa kunci sendiri, jalankan model lokal, atau gunakan byPhil Cloud.",
+          "text": "AI Summary Helper adalah ekstensi browser gratis bersumber terbuka. Bawa kunci sendiri, jalankan model lokal, atau gunakan byphil Cloud.",
           "translatedAt": "2026-11-26T18:47:10.430Z",
           "model": "claude-sonnet-5-5"
         },
         "pl": {
-          "text": "AI Summary Helper to darmowe rozszerzenie przeglądarki z otwartym źródłem. Użyj własnego klucza, uruchom model lokalny lub skorzystaj z byPhil Cloud.",
+          "text": "AI Summary Helper to darmowe rozszerzenie przeglądarki z otwartym źródłem. Użyj własnego klucza, uruchom model lokalny lub skorzystaj z byphil Cloud.",
           "translatedAt": "2026-11-26T18:49:10.087Z",
           "model": "claude-sonnet-5-5"
         },
         "ru": {
-          "text": "AI Summary Helper — бесплатное расширение для браузера с открытым кодом. Используйте свой ключ, локальную модель или byPhil Cloud.",
+          "text": "AI Summary Helper — бесплатное расширение для браузера с открытым кодом. Используйте свой ключ, локальную модель или byphil Cloud.",
           "translatedAt": "2026-11-26T18:51:51.687Z",
           "model": "claude-sonnet-5-5"
         },
         "uk": {
-          "text": "AI Summary Helper — безкоштовне розширення для браузера з відкритим кодом. Користуйтеся власним ключем, локальною моделлю або byPhil Cloud.",
+          "text": "AI Summary Helper — безкоштовне розширення для браузера з відкритим кодом. Користуйтеся власним ключем, локальною моделлю або byphil Cloud.",
           "translatedAt": "2026-11-26T18:53:34.813Z",
           "model": "claude-sonnet-5-5"
         },
         "tr": {
-          "text": "AI Summary Helper ücretsiz, açık kaynak bir tarayıcı uzantısıdır. Kendi anahtarınızı getirin, yerel bir model çalıştırın veya byPhil Cloud'u kullanın.",
+          "text": "AI Summary Helper ücretsiz, açık kaynak bir tarayıcı uzantısıdır. Kendi anahtarınızı getirin, yerel bir model çalıştırın veya byphil Cloud'u kullanın.",
           "translatedAt": "2026-11-26T18:55:40.244Z",
           "model": "claude-sonnet-5-5"
         },
         "vi": {
-          "text": "AI Summary Helper là tiện ích trình duyệt miễn phí, mã nguồn mở. Dùng khóa riêng, chạy mô hình tại máy hoặc dùng byPhil Cloud.",
+          "text": "AI Summary Helper là tiện ích trình duyệt miễn phí, mã nguồn mở. Dùng khóa riêng, chạy mô hình tại máy hoặc dùng byphil Cloud.",
           "translatedAt": "2026-11-26T18:58:54.193Z",
           "model": "claude-sonnet-5-5"
         },
         "th": {
-          "text": "AI Summary Helper คือส่วนขยายเบราว์เซอร์โอเพนซอร์สที่ใช้ฟรี ใช้คีย์ของตัวเอง รันโมเดลในเครื่อง หรือใช้ byPhil Cloud",
+          "text": "AI Summary Helper คือส่วนขยายเบราว์เซอร์โอเพนซอร์สที่ใช้ฟรี ใช้คีย์ของตัวเอง รันโมเดลในเครื่อง หรือใช้ byphil Cloud",
           "translatedAt": "2026-11-26T19:01:36.803Z",
           "model": "claude-sonnet-5-5"
         },
         "hi": {
-          "text": "AI Summary Helper एक मुफ़्त, open-source browser extension है। अपनी key लाएँ, local model चलाएँ या byPhil Cloud इस्तेमाल करें।",
+          "text": "AI Summary Helper एक मुफ़्त, open-source browser extension है। अपनी key लाएँ, local model चलाएँ या byphil Cloud इस्तेमाल करें।",
           "translatedAt": "2026-11-26T19:03:38.731Z",
           "model": "claude-sonnet-5-5"
         },
         "ar": {
-          "text": "AI Summary Helper إضافة متصفح مجانية مفتوحة المصدر. أحضر مفتاحك، أو شغّل نموذجًا محليًا، أو استخدم byPhil Cloud.",
+          "text": "AI Summary Helper إضافة متصفح مجانية مفتوحة المصدر. أحضر مفتاحك، أو شغّل نموذجًا محليًا، أو استخدم byphil Cloud.",
           "translatedAt": "2026-11-26T19:06:00.775Z",
           "model": "claude-sonnet-5-5"
         },
         "fil": {
-          "text": "Ang AI Summary Helper ay isang libre at open-source na browser extension. Gamitin ang sarili mong key, magpatakbo ng lokal na model, o gamitin ang byPhil Cloud.",
+          "text": "Ang AI Summary Helper ay isang libre at open-source na browser extension. Gamitin ang sarili mong key, magpatakbo ng lokal na model, o gamitin ang byphil Cloud.",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }

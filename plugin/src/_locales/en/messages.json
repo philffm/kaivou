@@ -1914,8 +1914,8 @@
   "f_mood_483d": {
     "message": "😊 Mood"
   },
-  "f_byphil_cloud_17f0": {
-    "message": "byPhil Cloud"
+  "f_byphil_cloud_8710": {
+    "message": "byphil Cloud"
   },
   "f_ask_a_follow_up_32ca": {
     "message": "Ask a follow-up…"
@@ -2531,8 +2531,8 @@
   "f_import_settings_8d81": {
     "message": "Import settings"
   },
-  "f_included_with_your_byphil_ac_42c6": {
-    "message": "Included with your byPhil account — no API key needed."
+  "f_included_with_your_byphil_ac_e666": {
+    "message": "Included with your byphil account — no API key needed."
   },
   "f_infrastructural_link_executi_8f72": {
     "message": "Infrastructural link execution failed. Ensure network connection to gateway."
@@ -2966,8 +2966,8 @@
   "f_sign_in_to_unlock_free_cloud_f976": {
     "message": "Sign in to unlock free cloud models and sync your summaries, or bring your own API keys."
   },
-  "f_signed_in_byphil_cloud_f9ba": {
-    "message": "Signed in · byPhil Cloud"
+  "f_signed_in_byphil_cloud_55da": {
+    "message": "Signed in · byphil Cloud"
   },
   "f_something_went_wrong_please__7745": {
     "message": "Something went wrong — please try again."
@@ -4461,8 +4461,8 @@
   "f_profile_text_size_motion_83ac": {
     "message": "Profile · text size · motion"
   },
-  "f_sign_in_to_use_byphil_cloud__e62e": {
-    "message": "Sign in to use byPhil Cloud models"
+  "f_sign_in_to_use_byphil_cloud__ad0e": {
+    "message": "Sign in to use byphil Cloud models"
   },
   "f_skip_for_now_3101": {
     "message": "Skip for now"
@@ -4658,8 +4658,8 @@
   "f_research_fd8d": {
     "message": "🎓 Research"
   },
-  "f_can_t_reach_byphil_cloud_rig_4386": {
-    "message": "Can't reach byPhil Cloud right now."
+  "f_can_t_reach_byphil_cloud_rig_7566": {
+    "message": "Can't reach byphil Cloud right now."
   },
   "f_check_now_0677": {
     "message": "Check now"
@@ -8568,8 +8568,8 @@
   "f_withdraw_6cb7": {
     "message": "Withdraw"
   },
-  "f_byphil_cloud_which_passes_it_b809": {
-    "message": "byPhil Cloud, which passes it on to OpenRouter and the company behind the chosen model"
+  "f_byphil_cloud_which_passes_it_9729": {
+    "message": "byphil Cloud, which passes it on to OpenRouter and the company behind the chosen model"
   },
   "f_a_calm_start_page_in_its_own_142c": {
     "message": "A calm start page in its own tab: continue reading, new articles, your feeds and a search (⌘K / Ctrl+K). It does not replace your browser's new tab page."
@@ -8783,20 +8783,20 @@
   "f_part_of_the_support_pass_5af4": {
     "message": "Part of the Support Pass."
   },
-  "f_encrypted_on_this_device_and_c4f7": {
-    "message": "Encrypted on this device and kept on byPhil’s storage. No server to set up."
+  "f_encrypted_on_this_device_and_8e57": {
+    "message": "Encrypted on this device and kept on byphil’s storage. No server to set up."
   },
-  "f_forgot_the_words_delete_ever_b7ed": {
-    "message": "Forgot the words? Delete everything in byPhil Cloud…"
+  "f_forgot_the_words_delete_ever_b00d": {
+    "message": "Forgot the words? Delete everything in byphil Cloud…"
   },
-  "f_delete_everything_in_byphil__68a3": {
-    "message": "Delete everything in byPhil Cloud…"
+  "f_delete_everything_in_byphil__9f43": {
+    "message": "Delete everything in byphil Cloud…"
   },
-  "f_delete_everything_in_byphil__fa78": {
-    "message": "Delete everything in byPhil Cloud?"
+  "f_delete_everything_in_byphil__3118": {
+    "message": "Delete everything in byphil Cloud?"
   },
-  "f_this_cannot_be_undone_every__d913": {
-    "message": "This cannot be undone. Every library and backup in your byPhil Cloud is deleted. Your other devices have to connect again with new words, and changes they have not sent are lost. Articles on your devices stay."
+  "f_this_cannot_be_undone_every__4133": {
+    "message": "This cannot be undone. Every library and backup in your byphil Cloud is deleted. Your other devices have to connect again with new words, and changes they have not sent are lost. Articles on your devices stay."
   },
   "f_delete_everything_6e57": {
     "message": "Delete everything"
@@ -9105,5 +9105,14 @@
   },
   "f_voice_memos_play_here_once_a_2203": {
     "message": "Voice memos play here once a library sync is set up."
+  },
+  "f_email_address_5053": {
+    "message": "Email address"
+  },
+  "f_kindle_email_address_de60": {
+    "message": "Kindle email address"
+  },
+  "f_ip_address_cc14": {
+    "message": "IP address"
   }
 }

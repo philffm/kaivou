@@ -62,12 +62,12 @@ async function refreshSubtitles() {
     };
     try {
         const local = await chrome.storage.local.get([SK.token]);
-        set('account', local[SK.token] ? T('Signed in · byPhil Cloud') : T('Not signed in'));
+        set('account', local[SK.token] ? T('Signed in · byphil Cloud') : T('Not signed in'));
         const sync = await chrome.storage.sync.get(['connectionMode', 'preferredCloudModel']);
         const mode = sync.connectionMode || 'cloud';
         if (mode === 'cloud') {
             const m = (sync.preferredCloudModel || selectedText('cloudModelSelect') || '').split('/').pop();
-            set('models', T('byPhil Cloud') + (m ? ' · ' + m : ''));
+            set('models', T('byphil Cloud') + (m ? ' · ' + m : ''));
         } else {
             const prov = selectedText('model');
             set('models', T('Own key') + (prov ? ' · ' + prov : ''));

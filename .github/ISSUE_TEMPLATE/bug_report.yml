@@ -25,7 +25,7 @@ body:
     id: provider
     attributes:
       label: Model source
-      options: [byPhil Cloud, Own key (OpenAI), Own key (Gemini), Own key (Mistral), Own key (DeepSeek), Own key (other), Ollama, Not relevant]
+      options: [byphil Cloud, Own key (OpenAI), Own key (Gemini), Own key (Mistral), Own key (DeepSeek), Own key (other), Ollama, Not relevant]
   - type: textarea
     id: extra
     attributes:

@@ -92,7 +92,7 @@ class MainActivity : ComponentActivity() {
         if (savedInstanceState == null) intent?.action?.takeIf { it in Shortcuts.ALL }?.let { model.asked = it }
         // Only on a fresh start: after a system restart the saved state already holds the page that was open.
         if (savedInstanceState == null) intent?.getStringExtra(EXTRA_OPEN_URL)?.takeIf { it.isNotEmpty() }?.let { model.pendingRecommendation = recommendationIn(intent); model.pendingShare = it to (intent?.getBooleanExtra(EXTRA_SUMMARIZE, false) == true) }
-        androidx.work.WorkManager.getInstance(this).cancelUniqueWork("receive-articles")   // the inbox through the byPhil database is gone: the library carries the articles
+        androidx.work.WorkManager.getInstance(this).cancelUniqueWork("receive-articles")   // the inbox through the byphil database is gone: the library carries the articles
         FeedWorker.schedule(this)
         runCatching { AlarmScheduler.reschedule(this) }   // keeps the alarm right after updates, restarts and clock changes
         setContent {

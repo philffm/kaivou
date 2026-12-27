@@ -12,13 +12,13 @@ struct PassView: View {
             Section {
                 Label {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("Summaries from byPhil Cloud").font(.headline)
+                        Text("Summaries from byphil Cloud").font(.headline)
                         Text("AI summaries without a key or server of your own.").font(.subheadline).foregroundStyle(.secondary)
                     }
                 } icon: { Image(systemName: "text.alignleft") }
                 Label {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(verbatim: "byPhil Cloud").font(.headline)
+                        Text(verbatim: "byphil Cloud").font(.headline)
                         Text("Your library on all your devices, encrypted before it leaves this one.").font(.subheadline).foregroundStyle(.secondary)
                     }
                 } icon: { Image(systemName: "lock.icloud") }
@@ -90,7 +90,7 @@ struct PassView: View {
             Group {
                 switch notice {
                 case .waiting: Text("The purchase waits for an approval. The pass unlocks when it comes.")
-                case .later: Text("byPhil could not be reached. Your purchase is kept and handed over at the next start.")
+                case .later: Text("byphil could not be reached. Your purchase is kept and handed over at the next start.")
                 case .otherAccount: Text("This purchase belongs to another account. Sign in with the account you bought it with.")
                 case .testOnly: Text("Test purchases unlock the pass for test accounts only.")
                 case .refused: Text("This purchase is not the Support Pass.")

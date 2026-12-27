@@ -643,7 +643,7 @@ import {
       ]).then(async ([syncData, localData]) => {
         const data = { ...syncData, ...localData };
         const moodOn = data.moodEnabled !== false;
-        // Cloud mode only (own keys / local models never talk to the byPhil API): a token close to its end is swapped before it is read.
+        // Cloud mode only (own keys / local models never talk to the byphil API): a token close to its end is swapped before it is read.
         if ((data.connectionMode || 'cloud') === 'cloud') await refreshSession({ apiBase: API_BASE }).catch(() => {});
         const localAuth = await chrome.storage.local.get([SK.token]).catch(() => ({}));
         const sessionToken = localAuth?.[SK.token] || '';

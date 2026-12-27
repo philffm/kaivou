@@ -1,7 +1,7 @@
 import XCTest
 @testable import Kaivo
 
-/// byPhil's service stood in for: answers by path, and what was asked is kept.
+/// byphil's service stood in for: answers by path, and what was asked is kept.
 final class FakeByPhil: URLProtocol, @unchecked Sendable {
     struct Asked { let method: String; let path: String; let query: String; let headers: [String: String]; let body: Data }
     private static let lock = NSLock()
@@ -262,7 +262,7 @@ final class AccountTests: XCTestCase {
     }
 
     func testTheAccountOfSafariIsOfferedAndTakenOnlyWithATap() async {
-        var connection = ModelConnection(mode: "cloud", service: "cloud", name: "byPhil Cloud", format: "openai", url: "https://byphil.test/chat", model: "m",
+        var connection = ModelConnection(mode: "cloud", service: "cloud", name: "byphil Cloud", format: "openai", url: "https://byphil.test/chat", model: "m",
                                          key: FakeByPhil.token(ends: .now + 86_400))
         let account = Account(api: ByPhilAPI(base: URL(string: "https://byphil.test")!, session: FakeByPhil.session), vault: vault, safari: { connection })
         FakeByPhil.answer("/v1/auth/me", 200, #"{"success":true,"record":\#(user)}"#)
@@ -283,7 +283,7 @@ final class AccountTests: XCTestCase {
         connection.mode = "own"
         connection.key = FakeByPhil.token(ends: .now + 86_400)
         await account.lookAtSafari()
-        XCTAssertNil(account.fromSafari, "a key of one's own is never sent to byPhil")
+        XCTAssertNil(account.fromSafari, "a key of one's own is never sent to byphil")
     }
 
     func testWhatATransactionDoesAfterTheAnswer() {

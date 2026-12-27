@@ -99,12 +99,12 @@ struct ModelEndpoint: Equatable {
         return ModelEndpoint(url: url, model: "apple-intelligence", format: .device, name: String(localized: "This device"))
     }
 
-    /// byPhil Cloud for the Support Pass of the account signed in in the app, asked as the extension asks it.
+    /// byphil Cloud for the Support Pass of the account signed in in the app, asked as the extension asks it.
     static func account(_ session: Account.Session?, base: URL = ByPhilAPI.standard) -> ModelEndpoint? {
         guard let session, session.user.hasPass else { return nil }
         return ModelEndpoint(url: base.appending(path: "v1/projects/ai_summary_helper/chat"), model: "google/gemini-3.8-flash",
                              headers: ["Authorization": "Bearer " + session.token, "X-AISH-Feature": "summary"],
-                             fromAccount: true, name: "byPhil Cloud")
+                             fromAccount: true, name: "byphil Cloud")
     }
 
     /// Safari's connection unless the reader chose the own server; whichever works when the other cannot. Where the
@@ -241,7 +241,7 @@ extension ModelEndpoint {
     /// Who receives the text, in words a person can judge.
     var recipient: String {
         let host = url.host()?.lowercased() ?? ""
-        if host == "api.byphil.eu" { return String(localized: "byPhil Cloud, which passes it on to OpenRouter and the company behind the chosen model") }
+        if host == "api.byphil.eu" { return String(localized: "byphil Cloud, which passes it on to OpenRouter and the company behind the chosen model") }
         return name.isEmpty || name == host ? host : "\(name) (\(host))"
     }
 }

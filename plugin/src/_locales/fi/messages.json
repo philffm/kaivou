@@ -1914,8 +1914,8 @@
   "f_mood_483d": {
     "message": "😊 Tunnelma"
   },
-  "f_byphil_cloud_17f0": {
-    "message": "byPhil Cloud"
+  "f_byphil_cloud_8710": {
+    "message": "byphil Cloud"
   },
   "f_ask_a_follow_up_32ca": {
     "message": "Esitä jatkokysymys…"
@@ -2531,8 +2531,8 @@
   "f_import_settings_8d81": {
     "message": "Tuo asetukset"
   },
-  "f_included_with_your_byphil_ac_42c6": {
-    "message": "Sisältyy byPhil-tiliisi – API-avainta ei tarvita."
+  "f_included_with_your_byphil_ac_e666": {
+    "message": "Sisältyy byphil-tiliisi – API-avainta ei tarvita."
   },
   "f_infrastructural_link_executi_8f72": {
     "message": "Infrastruktuurilinkin suoritus epäonnistui. Varmista verkkoyhteys yhdyskäytävään."
@@ -2966,8 +2966,8 @@
   "f_sign_in_to_unlock_free_cloud_f976": {
     "message": "Kirjaudu avataksesi ilmaiset pilvimallit ja synkronoidaksesi tiivistelmäsi, tai käytä omia API-avaimiasi."
   },
-  "f_signed_in_byphil_cloud_f9ba": {
-    "message": "Kirjautunut · byPhil Cloud"
+  "f_signed_in_byphil_cloud_55da": {
+    "message": "Kirjautunut · byphil Cloud"
   },
   "f_something_went_wrong_please__7745": {
     "message": "Jokin meni pieleen – yritä uudelleen."
@@ -4461,8 +4461,8 @@
   "f_profile_text_size_motion_83ac": {
     "message": "Profiili · tekstin koko · liike"
   },
-  "f_sign_in_to_use_byphil_cloud__e62e": {
-    "message": "Kirjaudu käyttääksesi byPhil Cloud -malleja"
+  "f_sign_in_to_use_byphil_cloud__ad0e": {
+    "message": "Kirjaudu käyttääksesi byphil Cloud -malleja"
   },
   "f_skip_for_now_3101": {
     "message": "Ohita toistaiseksi"
@@ -4658,8 +4658,8 @@
   "f_research_fd8d": {
     "message": "🎓 Tutkimus"
   },
-  "f_can_t_reach_byphil_cloud_rig_4386": {
-    "message": "byPhil Cloudiin ei saada yhteyttä juuri nyt."
+  "f_can_t_reach_byphil_cloud_rig_7566": {
+    "message": "byphil Cloudiin ei saada yhteyttä juuri nyt."
   },
   "f_check_now_0677": {
     "message": "Tarkista nyt"
@@ -8407,8 +8407,8 @@
   "f_withdraw_6cb7": {
     "message": "Peru lupa"
   },
-  "f_byphil_cloud_which_passes_it_b809": {
-    "message": "byPhil Cloud, joka välittää sen OpenRouterille ja valitun mallin tarjoajalle"
+  "f_byphil_cloud_which_passes_it_9729": {
+    "message": "byphil Cloud, joka välittää sen OpenRouterille ja valitun mallin tarjoajalle"
   },
   "f_a_calm_start_page_in_its_own_142c": {
     "message": "Rauhallinen aloitussivu omassa välilehdessään: jatka lukemista, uudet artikkelit, syötteesi ja haku (⌘K / Ctrl+K). Se ei korvaa selaimen uuden välilehden sivua."
@@ -8617,20 +8617,20 @@
   "f_part_of_the_support_pass_5af4": {
     "message": "Sisältyy Support Passiin."
   },
-  "f_encrypted_on_this_device_and_c4f7": {
-    "message": "Salataan tällä laitteella ja säilytetään byPhilin tallennustilassa. Palvelinta ei tarvitse määrittää."
+  "f_encrypted_on_this_device_and_8e57": {
+    "message": "Salataan tällä laitteella ja säilytetään byphilin tallennustilassa. Palvelinta ei tarvitse määrittää."
   },
-  "f_forgot_the_words_delete_ever_b7ed": {
-    "message": "Unohditko sanat? Poista kaikki byPhil Cloudista…"
+  "f_forgot_the_words_delete_ever_b00d": {
+    "message": "Unohditko sanat? Poista kaikki byphil Cloudista…"
   },
-  "f_delete_everything_in_byphil__68a3": {
-    "message": "Poista kaikki byPhil Cloudista…"
+  "f_delete_everything_in_byphil__9f43": {
+    "message": "Poista kaikki byphil Cloudista…"
   },
-  "f_delete_everything_in_byphil__fa78": {
-    "message": "Poistetaanko kaikki byPhil Cloudista?"
+  "f_delete_everything_in_byphil__3118": {
+    "message": "Poistetaanko kaikki byphil Cloudista?"
   },
-  "f_this_cannot_be_undone_every__d913": {
-    "message": "Tätä ei voi kumota. Kaikki byPhil Cloudin kirjastot ja varmuuskopiot poistetaan. Muiden laitteidesi on yhdistettävä uudelleen uusilla sanoilla, ja lähettämättömät muutokset menetetään. Laitteillasi olevat artikkelit säilyvät."
+  "f_this_cannot_be_undone_every__4133": {
+    "message": "Tätä ei voi kumota. Kaikki byphil Cloudin kirjastot ja varmuuskopiot poistetaan. Muiden laitteidesi on yhdistettävä uudelleen uusilla sanoilla, ja lähettämättömät muutokset menetetään. Laitteillasi olevat artikkelit säilyvät."
   },
   "f_delete_everything_6e57": {
     "message": "Poista kaikki"
@@ -8932,5 +8932,14 @@
   },
   "f_voice_memos_play_here_once_a_2203": {
     "message": "Äänimuistiot toistuvat täällä, kun kirjaston synkronointi on otettu käyttöön."
+  },
+  "f_email_address_5053": {
+    "message": "Sähköpostiosoite"
+  },
+  "f_kindle_email_address_de60": {
+    "message": "Kindle-sähköpostiosoite"
+  },
+  "f_ip_address_cc14": {
+    "message": "IP-osoite"
   }
 }
