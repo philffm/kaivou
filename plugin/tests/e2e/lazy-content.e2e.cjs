@@ -63,10 +63,10 @@ const srv = http.createServer((q, r) => { r.setHeader('content-type', 'text/html
   const f = await ctx.newPage(); await f.goto('http://localhost:8123/f'); await wait(800);
   const tabF = await sw.evaluate(async () => (await chrome.tabs.query({ url: 'http://localhost:8123/f' }))[0].id);
   const pop = await ctx.newPage(); await pop.goto(`chrome-extension://${extId}/popup.html`); await wait(1500);
-  const probe = await pop.evaluate(async (id) => { const m = await import('./modules/mainScreen.js'); try { await m.sendMessageToTab(id, { action: 'getSummaryState' }); return 'ok'; } catch (e) { return 'rejected: ' + e.message; } }, tabF);
+  const probe = await pop.evaluate(async (id) => { const m = await import('./modules/pageAccess.js'); try { await m.sendMessageToTab(id, { action: 'getSummaryState' }); return 'ok'; } catch (e) { return 'rejected: ' + e.message; } }, tabF);
   s = await states(f); check('F probe (getSummaryState) does not inject', !s.full, { probe, s });
-  const real = await pop.evaluate(async (id) => { const m = await import('./modules/mainScreen.js'); try { const r = await m.sendMessageToTab(id, { action: 'getSummaryState' }); return r; } catch (e) { return 'rejected'; } }, tabF);
-  const act = await pop.evaluate(async (id) => { const m = await import('./modules/mainScreen.js'); try { return await m.sendMessageToTab(id, { action: 'contextMenuClearHighlights' }); } catch (e) { return 'rejected: ' + e.message; } }, tabF);
+  const real = await pop.evaluate(async (id) => { const m = await import('./modules/pageAccess.js'); try { const r = await m.sendMessageToTab(id, { action: 'getSummaryState' }); return r; } catch (e) { return 'rejected'; } }, tabF);
+  const act = await pop.evaluate(async (id) => { const m = await import('./modules/pageAccess.js'); try { return await m.sendMessageToTab(id, { action: 'contextMenuClearHighlights' }); } catch (e) { return 'rejected: ' + e.message; } }, tabF);
   await wait(500); s = await states(f); check('F real message injects the full script and gets answered', s.full && act && act.status === 'ok', { act, s });
 
   await ctx.close(); srv.close(); console.log(ok ? 'ALL PASS' : 'SOME FAILED'); process.exit(ok ? 0 : 1);

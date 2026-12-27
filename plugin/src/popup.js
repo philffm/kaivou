@@ -260,7 +260,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                 try { await ffSidebar.open(); window.close(); return; } catch (err) { console.warn('[sidebar] open failed, using the in-page sidebar:', err && err.message); }
             }
             try {
-                const mod = await import('./modules/mainScreen.js').catch(() => null);
+                const mod = await import('./modules/pageAccess.js').catch(() => null);
                 const activeTab = mod?.getActiveTab ? await mod.getActiveTab() : null;
 
                 // No native side panel here (Safari/iOS, or attaching failed): the in-page sidebar iframe
@@ -481,7 +481,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         setModelChip(activeId || svcId, modelIconName({ connectionMode, service: svcId, modelId: activeId }));
     };
 
-    // byPhil Cloud needs an account: the model list stays browsable, but choosing one sends signed-out users to sign-in.
+    // byphil Cloud needs an account: the model list stays browsable, but choosing one sends signed-out users to sign-in.
     const requireCloudSignIn = async () => {
         const { [SK.token]: token } = await chrome.storage.local.get([SK.token]);
         if (token) return true;
@@ -489,7 +489,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         document.querySelector('.chip[data-panel="model"]')?.classList.remove('active');
         ui.showScreen('settings');
         openSettingsPanel('account', 'otpEmail');
-        ui.showToast(T('Sign in to use byPhil Cloud models'));
+        ui.showToast(T('Sign in to use byphil Cloud models'));
         return false;
     };
 
@@ -526,17 +526,17 @@ document.addEventListener("DOMContentLoaded", async () => {
             })
             .catch(e => console.error('Error loading services:', e));
 
-        // Always-visible source switch: byPhil Cloud | Your own model.
+        // Always-visible source switch: byphil Cloud | Your own model.
         // Keeps the same two buttons in place in both modes (only the
         // active state changes), so nothing "disappears" when switching.
-        // Three sources, two stored modes: byPhil Cloud = 'cloud'; Own key and Ollama are both 'local'
+        // Three sources, two stored modes: byphil Cloud = 'cloud'; Own key and Ollama are both 'local'
         // and differ by activeService (Ollama is left out of the own-key provider list).
         let lastOwnKeyService = '';
         const renderModeSeg = (mode) => {
             const grid = document.getElementById('modelModeGrid');
             if (!grid) return;
             grid.innerHTML = '';
-            [{ id: 'cloud', label: '☁️ byPhil Cloud' }, { id: 'local', label: '💻 ' + T('Own key') }, { id: 'ollama', label: '🖥️ ' + T('Local') }   /* Ollama, the browser's model, LM Studio, apfel … (see Settings › Models › Local) */].forEach(m => {
+            [{ id: 'cloud', label: '☁️ byphil Cloud' }, { id: 'local', label: '💻 ' + T('Own key') }, { id: 'ollama', label: '🖥️ ' + T('Local') }   /* Ollama, the browser's model, LM Studio, apfel … (see Settings › Models › Local) */].forEach(m => {
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 btn.className = 'pill pill--sm pill--soft' + (m.id === mode ? ' active' : '');
@@ -561,7 +561,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             const show = (id, on) => { const e = document.getElementById(id); if (e) e.style.display = on ? '' : 'none'; };
             show('modelNote', mode === 'cloud'); show('providerLabel', mode === 'local'); show('modelProviderGrid', mode === 'local');
             const note = document.getElementById('modelNote');
-            if (note) note.textContent = T('Included with your byPhil account — no API key needed.');
+            if (note) note.textContent = T('Included with your byphil account — no API key needed.');
             const ml = document.getElementById('modelIdLabel'); if (ml) ml.textContent = mode === 'cloud' ? T('Recent models') : mode === 'ollama' ? T('Installed models') : T('Model');
             customModelInput.placeholder = mode === 'cloud' ? T('Search cloud models…') : mode === 'ollama' ? T('Search installed models…') : T('Add model ID, e.g. gemma4:e2b');
             customModelInput.setAttribute('aria-label', customModelInput.placeholder);
@@ -663,7 +663,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                     setModelChip(chipLabel, modelIconName({ connectionMode: 'cloud' }));
 
                     modelProviderGrid.innerHTML = '';
-                    setModelStatus('byPhil Cloud', '');
+                    setModelStatus('byphil Cloud', '');
 
                     // Model ID tags: Fetch from local proxy for quick select
                     const { recentCloudModels = ['google/gemini-3.8-flash'] } = await chrome.storage.sync.get('recentCloudModels');

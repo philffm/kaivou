@@ -45,6 +45,8 @@ import { PRESET_IDS, PRESETS, REFERENCE, REQUEST_STEPS, DEFAULT_REQUESTS, preset
 import { planLibrary, runLibrary, categoryCounts, chunksOf, countRequests, formatEta, cleanBatchSize, BATCH_SIZES, DEFAULT_BATCH } from './libraryBatch.js';
 import { subTitle, hash, safeHttpUrl, normalizeInputUrl, timeAgo } from './feedUtil.js';
 import { parseFeed, opmlXml } from './feedParse.js';
+import { fetchText, resolveFeed } from './feedNetwork.js';
+import { cardTitle } from './cardTitle.js';
 import { saveFeedBodies, pruneFeedBodies } from './feedBodies.js';
 import { stackItems } from './feedStacks.js';
 import { conceptKey, topicLabel } from './topicConcepts.js';
@@ -69,7 +71,6 @@ const MAX_ITEMS_TOTAL = 6000;
 const PAGE_SIZE = 100;          // cards rendered at once; "Show more" adds another page
 const CONCURRENCY = 4;
 const SAVE_EVERY = 1200;   // ms between saves while a refresh runs
-const COMMON_FEED_PATHS = ['/feed', '/rss', '/atom.xml', '/feed.xml', '/rss.xml', '/index.xml'];
 const DAY_MS = 86400000;
 
 export const FEED_DEFAULTS = {
@@ -362,77 +363,6 @@ async function toggleFavorite(item) {
 
 function toast(ui, msg) {
     if (ui && ui.showToast) ui.showToast(msg);
-}
-
-// ── Network (via background) ───────────────────────────────────────────────
-function sendFetch(url, options = {}) {
-    return new Promise((resolve, reject) => {
-        chrome.runtime.sendMessage({ action: 'fetchFeedText', url, ...options }, (res) => {
-            if (chrome.runtime.lastError) {
-                const m = chrome.runtime.lastError.message || '';
-                // Nobody answered: the background worker is an older build that
-                // doesn't know about feeds yet — the extension needs a reload.
-                return reject(new Error(/port closed|Receiving end/i.test(m)
-                    ? T('Background script is outdated — reload the extension at chrome://extensions')
-                    : m));
-            }
-            if (!res || !res.ok) {
-                const error = new Error((res && res.error) || T('Request failed'));
-                if (res) Object.assign(error, res);
-                return reject(error);
-            }
-            resolve(res);
-        });
-    });
-}
-
-const ALL_SITES = { origins: ['<all_urls>'] };
-const permCall = (fn, arg) => new Promise((resolve) => {
-    try { fn.call(chrome.permissions, arg, (r) => resolve(chrome.runtime.lastError ? null : !!r)); }
-    catch (_) { resolve(null); }
-});
-
-// Firefox MV3 doesn't grant <all_urls> at install; without it the background
-// fetch is subject to CORS and fails with "NetworkError". Detect that, ask for
-// access (works when called from a click), and retry once.
-async function fetchText(url, options = {}) {
-    try {
-        return await sendFetch(url, options);
-    } catch (e) {
-        if (!/NetworkError|Failed to fetch|Load failed|CORS/i.test(e.message || '') || typeof chrome.permissions?.contains !== 'function') throw e;
-        if (await permCall(chrome.permissions.contains, ALL_SITES) !== false) throw e;
-        if (await permCall(chrome.permissions.request, ALL_SITES)) return sendFetch(url, options);
-        throw new Error(T('Website access is off. Allow it in about:addons → this extension → Permissions ("Access your data for all websites"), then refresh.'));
-    }
-}
-
-/** Given a site or feed URL, find an actual feed. */
-async function resolveFeed(inputUrl) {
-    const first = await fetchText(inputUrl);
-    let parsed = parseFeed(first.text, first.url);
-    if (parsed) return { feedUrl: first.url, parsed };
-
-    // Not a feed — treat as HTML and look for <link rel="alternate">.
-    const html = new DOMParser().parseFromString(first.text, 'text/html');
-    const candidates = [];
-    html.querySelectorAll('link[rel~="alternate"]').forEach(l => {
-        const type = (l.getAttribute('type') || '').toLowerCase();
-        if (/rss|atom|xml/.test(type)) {
-            const href = safeHttpUrl(l.getAttribute('href'), first.url);
-            if (href) candidates.push(href);
-        }
-    });
-    const origin = new URL(first.url).origin;
-    COMMON_FEED_PATHS.forEach(p => candidates.push(origin + p));
-
-    for (const c of [...new Set(candidates)]) {
-        try {
-            const res = await fetchText(c);
-            parsed = parseFeed(res.text, res.url);
-            if (parsed) return { feedUrl: res.url, parsed };
-        } catch (e) { /* try next */ }
-    }
-    throw new Error(T('No feed found at that address'));
 }
 
 // ── Merge + refresh ────────────────────────────────────────────────────────
@@ -1236,7 +1166,7 @@ function renderCard(item, sm) {
         m.title = mood === 'pos' ? T('AI-rated: positive news') : T('AI-rated: heavy news');
         about.append(m);
     }
-    const title = el('h4', null, item.title);
+    const title = cardTitle(item.title, { link: true });
     const head = el('div', 'article-header');
     const headText = el('div');
     headText.append(title);
@@ -1276,10 +1206,7 @@ function renderCard(item, sm) {
     actions.append(sum);
     const row = el('div', 'feed-row'); row.append(meta, actions);
     li.appendChild(row);
-    li.tabIndex = 0;
-    li.setAttribute('role', 'link');
-    li.addEventListener('click', () => onCardClick(item));
-    li.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target === li) onCardClick(item); });
+    li.addEventListener('click', () => onCardClick(item));   // the title's press arrives here too
     return li;
 }
 
@@ -1689,7 +1616,7 @@ function openFilterSheet(opts = {}) {
 
 async function useCurrentSite() {
     try {
-        const { getActiveTab } = await import('./mainScreen.js');
+        const { getActiveTab } = await import('./pageAccess.js');
         const tab = await getActiveTab();
         if (tab && /^https?:/i.test(tab.url || '')) {
             addFeed(uiRef, tab.url, null);

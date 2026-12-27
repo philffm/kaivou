@@ -133,6 +133,8 @@ popup.html / popup.js        — Main UI (popup + sidebar)
     articleManager.js        — History rendering, search, graph toggle
     settingsManager.js       — Settings form, backup/restore
     mainScreen.js            — Fetch button, ping/retry, streaming relay
+    pageAccess.js            — Active tab, site access, content script check, messages to the page
+    onboardingExtras.js      — Onboarding card: wording, no-account choices
     modelManager.js          — Provider/model selection
     languageManager.js       — Language picker
     storageManager.js        — chrome.storage abstraction
