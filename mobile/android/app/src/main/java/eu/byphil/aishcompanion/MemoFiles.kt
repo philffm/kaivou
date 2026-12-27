@@ -47,14 +47,17 @@ class MemoFiles(context: Context) {
             pending = pending - id
         }
         val waiting = pending
-        dir.listFiles()?.forEach { f ->
-            val id = f.name.removeSuffix(".m4a")
-            if (f.name.endsWith(".m4a") && id !in live && id !in waiting) f.delete()
-        }
+        dir.list()?.filter { isLeftover(it, live, waiting) }?.forEach { File(dir, it).delete() }
     }
 
     companion object {
         private const val PENDING = "pending"
+        /** A sound whose note is gone. Only files named after a note: a recording under way (`rec-….m4a`) is in the same folder and has no note yet. */
+        fun isLeftover(name: String, live: Set<String>, waiting: Set<String>): Boolean {
+            if (!name.startsWith("n_") || !name.endsWith(".m4a")) return false
+            val id = name.removeSuffix(".m4a")
+            return id !in live && id !in waiting
+        }
         /** "Voice memo · 0:42": the text of a memo. */
         fun placeholder(seconds: Double) = "Voice memo · ${formatMemoTime(seconds)}"
     }
