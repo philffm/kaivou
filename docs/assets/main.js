@@ -186,6 +186,9 @@ function setBilling(period) {
   // The page declares where its other-language versions live (also with localized names); landing pages need one, other pages fall back to the folder swap.
   if (isLanding && (!altHref || altHref === window.location.pathname)) return;
   if (altHref === window.location.pathname) altHref = null;
+  // A page that exists in some languages only (locales.json "onlyLocales"): elsewhere its address just redirects to English.
+  var only = document.querySelector('meta[name="aish:languages"]');
+  if (only && !altHref) return;
 
   var dismissed = false;
   try { dismissed = localStorage.getItem(DISMISS_KEY) === '1'; } catch (e) {}

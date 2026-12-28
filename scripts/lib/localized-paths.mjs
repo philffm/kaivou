@@ -13,6 +13,15 @@ let MAP = {};
 try { MAP = JSON.parse(readFileSync(path.join(process.cwd(), 'docs', 'i18n', 'slugs.json'), 'utf8')); } catch { MAP = {}; }
 delete MAP._about;
 
+/**
+ * Is `page` (English path) translated into `code`? locales.json "onlyLocales" limits a page to some languages, e.g. the privacy
+ * policy: an old translation of it is worse than none. In the other languages its address redirects to the English page.
+ */
+export function isTranslatedInto(config, page, code) {
+    const only = config.onlyLocales?.[page];
+    return !only || only.includes(code);
+}
+
 /** English path -> path inside the locale folder (unchanged when there is no entry). */
 export function localizedPath(relPath, code) { return (MAP[relPath] && MAP[relPath][code]) || relPath; }
 
@@ -100,6 +109,7 @@ export function buildLocalizedPageInventory(config, docsRoot = path.join(process
 
     for (const [code, locale] of Object.entries(config.locales)) {
         for (const source of config.content || []) {
+            if (!isTranslatedInto(config, source, code)) continue;   // links go to the English page
             const target = localizedPath(source, code);
             inventory[code][pagePath(source)] = pagePath(target);
         }
@@ -122,6 +132,7 @@ export function buildLocalizedPageInventory(config, docsRoot = path.join(process
         } catch {
             continue;
         }
+        if (!isTranslatedInto(config, sourcePath, locale.code)) continue;
         const targetPath = path.posix.relative(locale.dir, fileRel);
         if (targetPath && !targetPath.startsWith('../')) inventory[locale.code][sourcePath] = targetPath;
     }

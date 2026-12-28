@@ -35,6 +35,8 @@
 //   node scripts/translate.mjs --priority=2    # selected translation priority (default: 1)
 //   node scripts/translate.mjs --file=index.html  # only this source file
 //
+// A page listed in locales.json "onlyLocales" is translated into those languages only; elsewhere its address redirects to English.
+//
 // Without OpenRouter (translations written by hand or by an assistant such as Claude):
 //   node scripts/translate.mjs --priority=2 --export-missing=pending.json   # strings not in the cache yet; writes no pages
 //   node scripts/translate.mjs --import=done.json --model=<who translated>  # { locale: { key: text } } into the cache
@@ -49,7 +51,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import * as cheerio from 'cheerio';
 import { untrackedPages } from './lib/translation-coverage.mjs';
-import { localizedPath, englishPath, rewriteLocalizedLinks, buildLocalizedPageInventory, rewriteAvailablePageLinks, redirectStub, SITE_URL } from './lib/localized-paths.mjs';
+import { localizedPath, isTranslatedInto, englishPath, rewriteLocalizedLinks, buildLocalizedPageInventory, rewriteAvailablePageLinks, redirectStub, SITE_URL } from './lib/localized-paths.mjs';
 import { localizedAssetPrefix } from './lib/localized-asset-paths.mjs';
 
 const REPO_ROOT = process.cwd();
@@ -315,6 +317,7 @@ function addHreflangTags($, config, currentLocaleCode, relPath) {
     head.append(entry('x-default', `${base}/${relPath}`));
     head.append(entry('en', `${base}/${relPath}`));
     for (const [code, loc] of Object.entries(config.locales)) {
+        if (!isTranslatedInto(config, relPath, code)) continue;
         head.append(entry(loc.hreflang, `${base}/${loc.dir}/${localizedPath(relPath, code)}`));
     }
 }
@@ -474,6 +477,19 @@ async function translateFile(relPath, config, targetLocales, manifest, apiKey, p
 
     for (const [code, locale] of Object.entries(targetLocales)) {
         if (!locale) continue;
+
+        if (!isTranslatedInto(config, relPath, code)) {   // locales.json "onlyLocales": every address of the page redirects to the English one
+            if (EXPORT_FILE) continue;
+            const title = cheerio.load(srcContent)('head > title').text().trim();
+            for (const rel of new Set([relPath, localizedPath(relPath, code)])) {
+                const file = path.join(ROOT, locale.dir, rel);
+                const newRel = path.posix.relative(path.posix.dirname(`${locale.dir}/${rel}`), relPath);
+                await ensureDir(file);
+                await writeFile(file, redirectStub({ lang: config.sourceLocale, newRel, newAbs: `${SITE_URL}/${relPath}`, title }), 'utf8');
+            }
+            console.log(`english    ${relPath} [${code}] — only translated into ${config.onlyLocales[relPath].join(', ')}, redirects to the English page`);
+            continue;
+        }
 
         const $ = cheerio.load(srcContent, { decodeEntities: false });
         const units = extractUnits($);

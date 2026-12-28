@@ -4,7 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import * as cheerio from 'cheerio';
-import { buildLocalizedPageInventory, localizedPath, rewriteAvailablePageLinks, rewriteLocalizedLinks } from '../lib/localized-paths.mjs';
+import { buildLocalizedPageInventory, isTranslatedInto, localizedPath, rewriteAvailablePageLinks, rewriteLocalizedLinks } from '../lib/localized-paths.mjs';
 import { localizedAssetPrefix } from '../lib/localized-asset-paths.mjs';
 
 test('calculates the shared-asset prefix from the translated page depth', () => {
@@ -76,5 +76,23 @@ test('rewrites links to pages present in the locale inventory', () => {
         assert.equal(source('a').eq(2).attr('href'), 'not-translated.html');
     } finally {
         fs.rmSync(docs, { recursive: true, force: true });
+    }
+});
+
+test('a page limited by onlyLocales redirects to English elsewhere and is linked there directly', () => {
+    const docs = path.resolve(import.meta.dirname, '..', '..', 'docs');
+    const config = JSON.parse(fs.readFileSync(path.join(docs, 'i18n', 'locales.json'), 'utf8'));
+    for (const [page, only] of Object.entries(config.onlyLocales)) {
+        for (const code of only) assert.ok(config.locales[code], `${code} is a configured locale`);
+        for (const [code, { dir }] of Object.entries(config.locales)) {
+            const redirects = (rel) => fs.readFileSync(path.join(docs, dir, rel), 'utf8').includes(`<meta name="aish:redirect" content="https://kaivo.byphil.eu/${page}">`);
+            assert.equal(redirects(localizedPath(page, code)), !isTranslatedInto(config, page, code), `${dir}/${localizedPath(page, code)}`);
+            if (isTranslatedInto(config, page, code)) continue;
+            assert.ok(redirects(page), `${dir}/${page}`);
+            const home = cheerio.load(fs.readFileSync(path.join(docs, dir, 'index.html'), 'utf8'));
+            const links = home('a[href]').map((_, a) => home(a).attr('href')).get();
+            assert.ok(links.includes(`../${page}`), `${dir}/index.html links to the English ${page}`);
+            assert.ok(!links.includes(page) && !links.includes(localizedPath(page, code)), `${dir}/index.html has no link to the redirect`);
+        }
     }
 });

@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { findMissingLocalLinks } from './lib/sitemap-links.mjs';
-import { localizedPath } from './lib/localized-paths.mjs';
+import { isTranslatedInto, localizedPath } from './lib/localized-paths.mjs';
 
 const DOCS = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', 'docs');
 const FILE = path.join(DOCS, 'sitemap.xml');
@@ -74,6 +74,10 @@ for (const [code, locale] of Object.entries(I18N.locales)) {
     if (!fs.existsSync(file)) errors.push(`${locale.dir}/${localizedPath(source, code)}: configured translated page is missing`);
     const urlPath = rel.replace(/(^|\/)index\.html$/, '$1');
     const loc = `${BASE}${urlPath}`;
+    if (!isTranslatedInto(I18N, source, code)) {   // "onlyLocales": a redirect to the English page, which must not be listed
+      if (listed.has(loc)) errors.push(`${loc}: redirects to the English page but is in the sitemap`);
+      continue;
+    }
     if (!listed.has(loc)) errors.push(`${loc}: configured translated page is not in the sitemap`);
   }
 }

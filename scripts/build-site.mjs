@@ -24,7 +24,7 @@ import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { existsSync } from 'node:fs';
 import * as cheerio from 'cheerio';
-import { localizedPath } from './lib/localized-paths.mjs';
+import { localizedPath, isTranslatedInto } from './lib/localized-paths.mjs';
 
 const ROOT = process.cwd();
 const SITE_SRC = path.join(ROOT, 'site-src');
@@ -286,10 +286,13 @@ function baseFor(relPath) {
 function addHreflangTags($, config, relPath) {
     const head = $('head');
     $('link[rel="alternate"][hreflang]').remove();
+    // Read by the language banner (main.js): it must not suggest a language in which this address only redirects back.
+    if (config.onlyLocales?.[relPath]) head.append(`<meta name="aish:languages" content="en ${config.onlyLocales[relPath].join(' ')}">`);
     const entry = (hreflang, href) => `<link rel="alternate" hreflang="${hreflang}" href="${href}">`;
     head.append(entry('x-default', `${SITE_BASE}/${relPath}`));
     head.append(entry('en', `${SITE_BASE}/${relPath}`));
     for (const [code, loc] of Object.entries(config.locales)) {
+        if (!isTranslatedInto(config, relPath, code)) continue;
         head.append(entry(loc.hreflang, `${SITE_BASE}/${loc.dir}/${localizedPath(relPath, code)}`));
     }
 }
