@@ -21,7 +21,7 @@ export function problemsOf(en, text) {
         if (bad) out.push(`${name} differs (${a || 'none'} → ${b || 'none'})`);
     }
     if (/AI Summary Helper/.test(en) && !/AI Summary Helper/.test(text)) out.push('product name "AI Summary Helper" is missing');
-    if (/Kaivo\b/.test(text) && !/Kaivo\b/i.test(en)) out.push('"Kaivo" in the cache: docs/ is the source brand, the brand build renames');
+    if (/Kaivou?\b/.test(text) && !/Kaivou?\b/i.test(en)) out.push('"Kaivou" in the cache: docs/ is the source brand, the brand build renames');
     return out;
 }
 

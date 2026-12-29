@@ -13,7 +13,7 @@ import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import * as cheerio from 'cheerio';
 
-const BASE = 'https://kaivo.byphil.eu';
+const BASE = 'https://kaivou.byphil.eu';
 // Locale folders (docs/de/, docs/fr/ …) come from the translation config, so renaming them needs no change here.
 const LOCALES = Object.values(JSON.parse(fs.readFileSync(path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', 'docs', 'i18n', 'locales.json'), 'utf8')).locales);
 const LOCALE_DIRS = LOCALES.map((l) => l.dir);
@@ -254,8 +254,8 @@ const llms = [
   `- Install (Chrome): ${STORE}`,
   `- Install (Firefox): https://addons.mozilla.org/en-US/firefox/addon/ai-summary-helper/`,
   `- Live demo (runs in the browser, nothing is sent anywhere): ${BASE}/demo/`,
-  `- Android companion app (beta): https://github.com/philffm/kaivo/releases/latest/download/aish-companion.apk`,
-  '- Source code: https://github.com/philffm/kaivo',
+  `- Android companion app (beta): https://github.com/philffm/kaivou/releases/latest/download/aish-companion.apk`,
+  '- Source code: https://github.com/philffm/kaivou',
   '- Maker: byphil (https://byphil.eu/)',
   '',
   '## Pages',

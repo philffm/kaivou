@@ -61,11 +61,11 @@ No manifest permission. When the user picks a folder as a sync or backup place, 
 
 ## Remote code
 
-> No. The extension does not load or run remotely hosted code; all scripts are in the package. Its source is public on GitHub (philffm/kaivo).
+> No. The extension does not load or run remotely hosted code; all scripts are in the package. Its source is public on GitHub (philffm/kaivou).
 
 ## Data usage disclosures (checklist)
 
-Answer to match the privacy policy at https://kaivo.byphil.eu/privacy.html:
+Answer to match the privacy policy at https://kaivou.byphil.eu/privacy.html:
 
 - Collected: website content (text of pages the user summarizes, sent to the AI provider they chose, or to byphil Cloud if they use it) and, only with the optional byphil sign-in, the user's email address.
 - Not collected: health, financial, location, personal communications, authentication information beyond the optional sign-in.

@@ -19,7 +19,7 @@ test('rewrites links to pages present in the locale inventory', () => {
     const write = (file, englishUrl) => {
         const absolute = path.join(docs, file);
         fs.mkdirSync(path.dirname(absolute), { recursive: true });
-        fs.writeFileSync(absolute, `<link rel="alternate" hreflang="en" href="https://kaivo.byphil.eu${englishUrl}">`);
+        fs.writeFileSync(absolute, `<link rel="alternate" hreflang="en" href="https://kaivou.byphil.eu${englishUrl}">`);
     };
 
     try {
@@ -85,7 +85,7 @@ test('a page limited by onlyLocales redirects to English elsewhere and is linked
     for (const [page, only] of Object.entries(config.onlyLocales)) {
         for (const code of only) assert.ok(config.locales[code], `${code} is a configured locale`);
         for (const [code, { dir }] of Object.entries(config.locales)) {
-            const redirects = (rel) => fs.readFileSync(path.join(docs, dir, rel), 'utf8').includes(`<meta name="aish:redirect" content="https://kaivo.byphil.eu/${page}">`);
+            const redirects = (rel) => fs.readFileSync(path.join(docs, dir, rel), 'utf8').includes(`<meta name="aish:redirect" content="https://kaivou.byphil.eu/${page}">`);
             assert.equal(redirects(localizedPath(page, code)), !isTranslatedInto(config, page, code), `${dir}/${localizedPath(page, code)}`);
             if (isTranslatedInto(config, page, code)) continue;
             assert.ok(redirects(page), `${dir}/${page}`);

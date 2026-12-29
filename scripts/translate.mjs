@@ -312,7 +312,7 @@ function addHreflangTags($, config, currentLocaleCode, relPath) {
     $('link[rel="alternate"][hreflang]').remove();
 
     const entry = (hreflang, href) => `<link rel="alternate" hreflang="${hreflang}" href="${href}">`;
-    const base = 'https://kaivo.byphil.eu';
+    const base = 'https://kaivou.byphil.eu';
 
     head.append(entry('x-default', `${base}/${relPath}`));
     head.append(entry('en', `${base}/${relPath}`));
@@ -414,7 +414,7 @@ ${transcreationBrief}`;
             headers: {
                 'Content-Type': 'application/json',
                 'Authorization': `Bearer ${apiKey}`,
-                'HTTP-Referer': 'https://kaivo.byphil.eu',
+                'HTTP-Referer': 'https://kaivou.byphil.eu',
                 'X-Title': 'AI Summary Helper i18n pipeline'
             },
             body: JSON.stringify({

@@ -86,7 +86,7 @@ node scripts/seo.mjs && node scripts/tag-store-links.mjs && node scripts/build-s
 Rules for the translated text: follow `transcreation-brief.md` and the locale's `marketNotes` (for German, `registers`
 says whether a page uses "du" or "Sie"); keep "AI Summary Helper", URLs, code and numbers as they are. `--import`
 rejects text that changes URLs, backtick code or angle brackets, adds HTML entities, drops the product name or
-brings in "Kaivo" (`docs/` is the source brand; the brand build renames).
+brings in "Kaivou" (`docs/` is the source brand; the brand build renames).
 
 ## GitHub Actions (optional: OpenRouter)
 

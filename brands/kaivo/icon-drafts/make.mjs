@@ -1,4 +1,4 @@
-// Draft iOS icons for Kaivo. Writes layer SVGs, flat 1024 PNGs and a comparison sheet next to this file.
+// Draft iOS icons for Kaivou. Writes layer SVGs, flat 1024 PNGs and a comparison sheet next to this file.
 // Run: PLAYWRIGHT=<path to playwright> node make.mjs
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module';
 const dir = path.dirname(new URL(import.meta.url).pathname);

@@ -255995,21 +255995,6 @@
         }
       }
     },
-    "739f3705f44af92ece13de56a1f078e8a9533fa0d35513e4061c4f0535aa3a19": {
-      "en": "Kaivo Cloud",
-      "translations": {
-        "de": {
-          "text": "Kaivo Cloud",
-          "translatedAt": "2026-11-30T23:31:21.452Z",
-          "model": "Claude Sonnet 5.5"
-        },
-        "fil": {
-          "text": "Kaivo Cloud",
-          "translatedAt": "2026-12-08T11:57:06.478Z",
-          "model": "claude-sonnet-5-5"
-        }
-      }
-    },
     "c304230cddf074b7e0268a4e116f51e2e5468e5999f57862bb81bcb8e3130e4f": {
       "en": "If you disagree with any part of this policy, please do not install or use the extension or the app.",
       "translations": {
@@ -256020,21 +256005,6 @@
         },
         "fil": {
           "text": "Kung hindi ka sang-ayon sa anumang bahagi ng patakarang ito, huwag i-install o gamitin ang extension o ang app.",
-          "translatedAt": "2026-12-08T11:57:06.478Z",
-          "model": "claude-sonnet-5-5"
-        }
-      }
-    },
-    "94923384da349f64b0f484242e5bcdf966352fd2e597ba562d2fbe2552f9060a": {
-      "en": "An account is only needed for the hosted services: byphil Cloud (summaries without your own key), Kaivo Cloud (encrypted storage for your library) and Send to Kindle. Signing in works with your email address and a one-time code, or in the app with Sign in with Apple. We store that email address, your plan or license status and basic usage counters (for example the number of requests and Kindle sends) so we can apply plan limits. Asking for a code creates an account entry for the address; one that is never confirmed may be removed.",
-      "translations": {
-        "de": {
-          "text": "Ein Konto ist nur für die gehosteten Dienste nötig: byphil Cloud (Zusammenfassungen ohne eigenen Schlüssel), Kaivo Cloud (verschlüsselter Speicher für deine Bibliothek) und An Kindle senden. Die Anmeldung erfolgt mit deiner E-Mail-Adresse und einem Einmalcode oder in der App mit „Mit Apple anmelden“. Wir speichern diese E-Mail-Adresse, deinen Tarif- oder Lizenzstatus und grundlegende Nutzungszähler (zum Beispiel die Zahl der Anfragen und Kindle-Sendungen), um Tarifgrenzen anwenden zu können. Wird ein Code angefordert, entsteht ein Kontoeintrag für die Adresse; ein nie bestätigter Eintrag kann entfernt werden.",
-          "translatedAt": "2026-12-01T14:08:54.201Z",
-          "model": "claude-sonnet-5-5"
-        },
-        "fil": {
-          "text": "Kailangan lang ang account para sa mga hosted na serbisyo: byphil Cloud (mga summary nang walang sariling key), Kaivo Cloud (naka-encrypt na storage para sa iyong library) at Send to Kindle. Gumagana ang pag-sign in gamit ang iyong email address at isang one-time code, o sa app gamit ang Sign in with Apple. Iniimbak namin ang email address na iyon, ang status ng iyong plan o license at mga pangunahing usage counter (halimbawa ang bilang ng mga request at Kindle send) para mailapat namin ang mga limitasyon ng plan. Ang paghingi ng code ay lumilikha ng account entry para sa address; maaaring alisin ang isang hindi kailanman nakumpirma.",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -256065,51 +256035,6 @@
         },
         "fil": {
           "text": ", at naka-encrypt lang:",
-          "translatedAt": "2026-12-08T11:57:06.478Z",
-          "model": "claude-sonnet-5-5"
-        }
-      }
-    },
-    "b521334307ef3488ef84d4e6817d7034ac2d5cbc65991f0524d498e9eb655a23": {
-      "en": "Off until you add a place in Settings → Backup & sync. A place is a folder on a server you choose (Nextcloud or another WebDAV server, or an S3-compatible bucket such as AWS S3, Cloudflare R2 or Backblaze B2) or a folder on your own computer. We do not run these servers, we are not involved, and we never see what you put there. The one exception is Kaivo Cloud, described next, which we run.",
-      "translations": {
-        "de": {
-          "text": "Aus, bis du unter Einstellungen → Sichern & Synchronisieren einen Ort hinzufügst. Ein Ort ist ein Ordner auf einem Server deiner Wahl (Nextcloud oder ein anderer WebDAV-Server oder ein S3-kompatibler Bucket wie AWS S3, Cloudflare R2 oder Backblaze B2) oder ein Ordner auf deinem eigenen Computer. Wir betreiben diese Server nicht, sind nicht beteiligt und sehen nie, was du dort ablegst. Die einzige Ausnahme ist die im Folgenden beschriebene Kaivo Cloud, die wir betreiben.",
-          "translatedAt": "2026-12-01T14:08:54.201Z",
-          "model": "claude-sonnet-5-5"
-        },
-        "fil": {
-          "text": "Naka-off hangga't hindi ka nagdadagdag ng lugar sa Settings → Backup & sync. Ang lugar ay isang folder sa server na pinili mo (Nextcloud o ibang WebDAV server, o isang S3-compatible na bucket gaya ng AWS S3, Cloudflare R2 o Backblaze B2) o isang folder sa sarili mong computer. Hindi namin pinapatakbo ang mga server na ito, hindi kami kasangkot, at hindi namin kailanman nakikita ang inilalagay mo roon. Ang tanging eksepsiyon ay ang Kaivo Cloud, na ipinaliliwanag sa susunod, na kami ang nagpapatakbo.",
-          "translatedAt": "2026-12-08T11:57:06.478Z",
-          "model": "claude-sonnet-5-5"
-        }
-      }
-    },
-    "7e10df634b8c35b9bb9f3df6fc09155828999fe3b0d9d1b6175f7b1dfd18faaa": {
-      "en": "Kaivo Cloud (optional, part of the Support Pass)",
-      "translations": {
-        "de": {
-          "text": "Kaivo Cloud (optional, Teil des Support Pass)",
-          "translatedAt": "2026-11-30T23:31:21.452Z",
-          "model": "Claude Sonnet 5.5"
-        },
-        "fil": {
-          "text": "Kaivo Cloud (opsyonal, bahagi ng Support Pass)",
-          "translatedAt": "2026-12-08T11:57:06.478Z",
-          "model": "claude-sonnet-5-5"
-        }
-      }
-    },
-    "1584ef29ed35ce4c013c60fb86d940acd1f9511c64c741046610eb505ae09c01": {
-      "en": "Off until you add it as a place. Kaivo Cloud is an encrypted place that we keep for you, so that you need no server of your own. It holds the same library as any encrypted place: articles, summaries, full texts, highlights, notes, collections, tags and your feed list.",
-      "translations": {
-        "de": {
-          "text": "Aus, bis du sie als Ort hinzufügst. Die Kaivo Cloud ist ein verschlüsselter Ort, den wir für dich vorhalten, sodass du keinen eigenen Server brauchst. Sie enthält dieselbe Bibliothek wie jeder verschlüsselte Ort: Artikel, Zusammenfassungen, Volltexte, Markierungen, Notizen, Sammlungen, Tags und deine Feedliste.",
-          "translatedAt": "2026-12-01T14:08:54.201Z",
-          "model": "claude-sonnet-5-5"
-        },
-        "fil": {
-          "text": "Naka-off hangga't hindi mo ito idinadagdag bilang lugar. Ang Kaivo Cloud ay isang naka-encrypt na lugar na iniingatan namin para sa iyo, para hindi mo kailangan ng sariling server. Hawak nito ang parehong library gaya ng anumang naka-encrypt na lugar: mga artikulo, summary, buong text, highlights, notes, collections, tags at ang listahan ng iyong feeds.",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -256320,21 +256245,6 @@
         }
       }
     },
-    "0be014087674bf301601a4a952f1349f5ad763bc8f7f92771811614ae415a1cb": {
-      "en": "use the model you chose: the one set in Kaivo in Safari, a model server in your own network, the model on your device where the system offers one, or byphil Cloud with the Support Pass. Before the first text goes to a service on the internet, the app names the recipient and asks you.",
-      "translations": {
-        "de": {
-          "text": "nutzen das von dir gewählte Modell: das in Kaivo in Safari eingestellte, einen Modellserver in deinem eigenen Netzwerk, das Modell auf deinem Gerät, wo das System eines anbietet, oder byphil Cloud mit dem Support Pass. Bevor der erste Text an einen Dienst im Internet geht, nennt die App den Empfänger und fragt dich.",
-          "translatedAt": "2026-12-01T14:08:54.201Z",
-          "model": "claude-sonnet-5-5"
-        },
-        "fil": {
-          "text": "ay gumagamit ng model na pinili mo: ang nakatakda sa Kaivo sa Safari, isang model server sa sarili mong network, ang model sa iyong device kung may iniaalok ang system, o byphil Cloud kasama ang Support Pass. Bago mapunta ang unang text sa isang serbisyo sa internet, pinapangalanan ng app ang tatanggap at tinatanong ka.",
-          "translatedAt": "2026-12-08T11:57:06.478Z",
-          "model": "claude-sonnet-5-5"
-        }
-      }
-    },
     "c0dd30b7db1d51de75507a194fca5ba28820aab521049fcccf37a923ec05bf6f": {
       "en": "Summaries and questions",
       "translations": {
@@ -256405,21 +256315,6 @@
         },
         "fil": {
           "text": "wake alarm",
-          "translatedAt": "2026-12-08T11:57:06.478Z",
-          "model": "claude-sonnet-5-5"
-        }
-      }
-    },
-    "e833fc483e8251c15cd66b64f2ea5915a2e444af2b1cb9bb00f4f6330067f0aa": {
-      "en": "reaches only the place you connect: your own server, S3-compatible storage, a folder in Files or iCloud Drive (read only), or Kaivo Cloud. If you let the app remember the six words of your cloud library, they are stored in your iCloud Keychain, which Apple encrypts end to end.",
-      "translations": {
-        "de": {
-          "text": "erreicht nur den Ort, den du verbindest: deinen eigenen Server, S3-kompatiblen Speicher, einen Ordner in „Dateien“ oder iCloud Drive (nur lesend) oder die Kaivo Cloud. Lässt du die App die sechs Wörter deiner Cloud-Bibliothek merken, werden sie in deinem iCloud-Schlüsselbund gespeichert, den Apple Ende-zu-Ende verschlüsselt.",
-          "translatedAt": "2026-12-01T14:08:54.201Z",
-          "model": "claude-sonnet-5-5"
-        },
-        "fil": {
-          "text": "ay umaabot lang sa lugar na ikinonekta mo: sarili mong server, S3-compatible na storage, isang folder sa Files o iCloud Drive (read only), o Kaivo Cloud. Kung hahayaan mong tandaan ng app ang anim na salita ng iyong cloud library, iniimbak ang mga ito sa iyong iCloud Keychain, na end-to-end na ine-encrypt ng Apple.",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }
@@ -256500,21 +256395,6 @@
         }
       }
     },
-    "6d5ad1b68952675fb39340de966b5ba07ecf89b5c274036814e83f47b967120b": {
-      "en": "Its only network requests go to the AI provider you configured, the feeds you subscribed to, the pages you ask it to fetch, the servers you set up for library sync, backup or publishing, and (if you use them) the byphil backend for byphil Cloud, Kaivo Cloud, sign-in, license checks and Send to Kindle. The feedback form, if you open it, is hosted by Formbricks.",
-      "translations": {
-        "de": {
-          "text": "Die einzigen Netzwerkanfragen der Erweiterung gehen an den von dir eingerichteten KI-Anbieter, die abonnierten Feeds, die Seiten, die du abrufen lässt, die Server, die du für Bibliotheks-Sync, Sicherung oder Veröffentlichung eingerichtet hast, und (falls genutzt) das byphil-Backend für byphil Cloud, Kaivo Cloud, Anmeldung, Lizenzprüfung und An Kindle senden. Das Feedback-Formular wird, wenn du es öffnest, von Formbricks bereitgestellt.",
-          "translatedAt": "2026-12-01T18:06:36.463Z",
-          "model": "claude-sonnet-5-5"
-        },
-        "fil": {
-          "text": "Ang tanging network request nito ay napupunta sa AI provider na na-configure mo, sa feeds na naka-subscribe ka, sa mga page na pinakukuha mo rito, sa mga server na in-set up mo para sa library sync, backup o pag-publish, at (kung ginagamit mo) sa byphil backend para sa byphil Cloud, Kaivo Cloud, sign-in, license check at Send to Kindle. Ang feedback form, kung bubuksan mo ito, ay naka-host sa Formbricks.",
-          "translatedAt": "2026-12-08T11:57:06.478Z",
-          "model": "claude-sonnet-5-5"
-        }
-      }
-    },
     "243a2a08f4300bd31658fe6997d980a11f08e4178622e22eeb5a4d5e390534ff": {
       "en": "(your encrypted files, their sizes and times) — to provide the storage you switch on, Art. 6(1)(b). Retention as described above.",
       "translations": {
@@ -256585,21 +256465,6 @@
         }
       }
     },
-    "8a5985796aeb6928fdfa2a9d131429df65675efd7e74302cb14fde14a5f6ca52": {
-      "en": "Our byphil backend, its database and the Kaivo Cloud storage, hosted by IONOS SE in Germany — only if you sign in, use byphil Cloud, Kaivo Cloud or Send to Kindle.",
-      "translations": {
-        "de": {
-          "text": "Unser byphil-Backend, seine Datenbank und der Speicher der Kaivo Cloud, gehostet von der IONOS SE in Deutschland — nur wenn du dich anmeldest oder byphil Cloud, Kaivo Cloud oder An Kindle senden nutzt.",
-          "translatedAt": "2026-12-01T14:08:54.201Z",
-          "model": "claude-sonnet-5-5"
-        },
-        "fil": {
-          "text": "Ang aming byphil backend, ang database nito at ang Kaivo Cloud storage, na naka-host sa IONOS SE sa Germany — kung mag-sign in ka lang, o gagamit ng byphil Cloud, Kaivo Cloud o Send to Kindle.",
-          "translatedAt": "2026-12-08T11:57:06.478Z",
-          "model": "claude-sonnet-5-5"
-        }
-      }
-    },
     "f0706518aa5f444c584b02d83de45e5bedb059e183016d00489025f613965ac4": {
       "en": "Apple — for Sign in with Apple, for purchases in the app and, if you choose it, for keeping your six words in iCloud Keychain, under Apple's own privacy terms.",
       "translations": {
@@ -256640,21 +256505,6 @@
         },
         "fil": {
           "text": "Stripe — mga bayad at pamamahala ng subscription para sa mga pagbiling ginawa sa web, bilang Merchant of Record.",
-          "translatedAt": "2026-12-08T11:57:06.478Z",
-          "model": "claude-sonnet-5-5"
-        }
-      }
-    },
-    "88be29bc8ad1d84804fbbccbe6d86225d4d38a09e997006252ed1ce70ad6aa69": {
-      "en": "Since almost all of your data is stored locally on your own device, you already have direct control over it — you can view, export, or delete it at any time via the extension's Settings, or by uninstalling the extension. For any data we do hold on our servers (account and subscription data, usage counters and your encrypted Kaivo Cloud files), you can manage and export your account data, and delete your account (in the app under Settings, or at",
-      "translations": {
-        "de": {
-          "text": "Da fast alle deine Daten lokal auf deinem Gerät liegen, hast du unmittelbar die Kontrolle darüber — du kannst sie jederzeit über die Einstellungen der Erweiterung ansehen, exportieren oder löschen oder die Erweiterung deinstallieren. Die Daten, die auf unseren Servern liegen (Konto- und Abonnementdaten, Nutzungszähler und deine verschlüsselten Dateien in der Kaivo Cloud): Deine Kontodaten kannst du verwalten und exportieren und dein Konto löschen (in der App unter Einstellungen oder unter",
-          "translatedAt": "2026-12-01T14:08:54.201Z",
-          "model": "claude-sonnet-5-5"
-        },
-        "fil": {
-          "text": "Dahil halos lahat ng iyong data ay lokal na naka-store sa sarili mong device, may direkta ka nang kontrol dito — maaari mo itong tingnan, i-export o burahin anumang oras sa Settings ng extension, o sa pag-uninstall ng extension. Para sa anumang data na hawak namin sa aming mga server (data ng account at subscription, usage counters at ang iyong naka-encrypt na Kaivo Cloud files), maaari mong pamahalaan at i-export ang data ng iyong account, at burahin ang iyong account (sa app sa ilalim ng Settings, o sa",
           "translatedAt": "2026-12-08T11:57:06.478Z",
           "model": "claude-sonnet-5-5"
         }

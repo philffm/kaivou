@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // scripts/brand-shots.mjs: the website's product screenshots in a brand, taken from the live demo (the real extension UI).
 //
-//   node plugin/scripts/build-demo.mjs            # the demo has to be built in the brand first (Kaivo by default)
+//   node plugin/scripts/build-demo.mjs            # the demo has to be built in the brand first (Kaivou by default)
 //   node scripts/brand-shots.mjs [--only=posters,panels,inpage,wide,story]
 //
 // → brands/<id>/site/shots/*.webp and brands/<id>/site/demo-poster/<lang>-<theme>.webp (committed). The brand build lays

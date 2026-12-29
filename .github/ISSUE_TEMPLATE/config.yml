@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Security vulnerability
-    url: https://github.com/philffm/kaivo/security/advisories/new
+    url: https://github.com/philffm/kaivou/security/advisories/new
     about: Please report security problems privately, not as a public issue.
   - name: Question or support
-    url: https://kaivo.byphil.eu/
+    url: https://kaivou.byphil.eu/
     about: Check the website and the README first.

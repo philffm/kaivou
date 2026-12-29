@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // scripts/brand-images.mjs: draws the raster artwork of the blog (post images and the social preview) in a brand.
 //
-//   node scripts/brand-images.mjs            # Kaivo → brands/kaivo/site/**.webp (committed; run again after a text or colour change)
+//   node scripts/brand-images.mjs            # Kaivou → brands/kaivo/site/**.webp (committed; run again after a text or colour change)
 //   node scripts/brand-images.mjs --lang=de,ja   # only these languages (en = the default pictures)
 //
 // docs/ keeps the source brand's pictures. The brand build copies these over them (brands/<id>.json › assets.site), so

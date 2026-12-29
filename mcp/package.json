@@ -30,11 +30,11 @@
   "homepage": "https://kaivou.byphil.eu/blog/ai-apps-mcp.html",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/philffm/kaivo.git",
+    "url": "git+https://github.com/philffm/kaivou.git",
     "directory": "mcp"
   },
   "bugs": {
-    "url": "https://github.com/philffm/kaivo/issues"
+    "url": "https://github.com/philffm/kaivou/issues"
   },
   "author": "Phil Wornath"
 }

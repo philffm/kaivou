@@ -32,7 +32,7 @@ const PAGES_DIR = path.join(SITE_SRC, 'pages');
 const PARTIALS_DIR = path.join(SITE_SRC, 'partials');
 const OUT_DIR = path.join(ROOT, 'docs');
 const LOCALES_PATH = path.join(OUT_DIR, 'i18n', 'locales.json');
-const SITE_BASE = 'https://kaivo.byphil.eu';
+const SITE_BASE = 'https://kaivou.byphil.eu';
 
 // One place for the product name (the rename is undecided): pages written with {{product}} pick it up from site-src/site.json.
 const PRODUCT = JSON.parse(await readFile(path.join(SITE_SRC, 'site.json'), 'utf8')).product;
@@ -147,10 +147,10 @@ function evidenceSection(persona) {
             ['Five picked for you', 'A digest that curates itself', 'One tap picks a varied digest instead of five versions of one story and bundles it for Kindle or LocalSend.', '', '']
         ],
         mcp: [
-            ['Read-only', 'Your AI app can read, not edit', 'Connected apps can search your saved articles, summaries, highlights, collections and feeds. They cannot edit or delete anything, and nothing works while the browser is closed. The one write is saving a link to your inbox, marked “added by AI app”, and only if you allow it.', 'kaivo-mcp documentation, What it can and can’t do', 'https://github.com/philffm/kaivo/blob/main/mcp/README.md'],
-            ['Off by default', 'You switch each permission on', 'The feature is off until you turn it on in AISH settings. Full article text, feeds and saving links are separate switches, and anything you have not enabled is refused inside the extension. Articles tagged private never appear in a result.', 'kaivo-mcp documentation, Security notes', 'https://github.com/philffm/kaivo/blob/main/mcp/README.md'],
-            ['Local only', 'Paired, checked, not reachable from the web', 'The relay listens on 127.0.0.1 only. The extension connects to it with a pairing token, and a web page cannot drive it. One command, kaivo-mcp reset, makes the old token stop working immediately.', 'kaivo-mcp documentation, Security notes', 'https://github.com/philffm/kaivo/blob/main/mcp/README.md'],
-            ['Ask your library', 'What you can ask once it is connected', 'For example: “Do any of my saved articles on this topic disagree? Show both sides with sources.” Your AI app sends only what it needs to its own model; the relay keeps no library data.', 'kaivo-mcp documentation, Try asking', 'https://github.com/philffm/kaivo/blob/main/mcp/README.md']
+            ['Read-only', 'Your AI app can read, not edit', 'Connected apps can search your saved articles, summaries, highlights, collections and feeds. They cannot edit or delete anything, and nothing works while the browser is closed. The one write is saving a link to your inbox, marked “added by AI app”, and only if you allow it.', 'kaivo-mcp documentation, What it can and can’t do', 'https://github.com/philffm/kaivou/blob/main/mcp/README.md'],
+            ['Off by default', 'You switch each permission on', 'The feature is off until you turn it on in AISH settings. Full article text, feeds and saving links are separate switches, and anything you have not enabled is refused inside the extension. Articles tagged private never appear in a result.', 'kaivo-mcp documentation, Security notes', 'https://github.com/philffm/kaivou/blob/main/mcp/README.md'],
+            ['Local only', 'Paired, checked, not reachable from the web', 'The relay listens on 127.0.0.1 only. The extension connects to it with a pairing token, and a web page cannot drive it. One command, kaivo-mcp reset, makes the old token stop working immediately.', 'kaivo-mcp documentation, Security notes', 'https://github.com/philffm/kaivou/blob/main/mcp/README.md'],
+            ['Ask your library', 'What you can ask once it is connected', 'For example: “Do any of my saved articles on this topic disagree? Show both sides with sources.” Your AI app sends only what it needs to its own model; the relay keeps no library data.', 'kaivo-mcp documentation, Try asking', 'https://github.com/philffm/kaivou/blob/main/mcp/README.md']
         ]
     };
     // One photo per evidence slide, chosen per persona so the landing pages do not all repeat the same four pictures.

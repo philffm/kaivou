@@ -150,7 +150,7 @@ Tekoälysovelluksesi ei ole koskaan lukenut sitä, mitä sinä luet. Kytke Asetu
 • Sivun sisältö lähetetään vain valitsemallesi tekoälypalveluntarjoajalle, tai laitteella toimivalla mallilla ei kenellekään.
 • Tekoälysovellukset voivat lukea kirjastoasi vain, jos kytket sen päälle, vain koneellasi ja vain sen, minkä sallit.
 • Ei seurantaa eikä analytiikka-SDK:ta, ei mainoksia, ei tietojen myyntiä.
-• Avoin lähdekoodi: koko koodi on julkinen GitHubissa (philffm/kaivo) kenen tahansa tarkastettavaksi.
+• Avoin lähdekoodi: koko koodi on julkinen GitHubissa (philffm/kaivou) kenen tahansa tarkastettavaksi.
 • Tehty EU:ssa, byphil.
 
 ━━━━━━━━━━━━━━━━━━━━

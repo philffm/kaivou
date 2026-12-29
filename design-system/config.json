@@ -1,5 +1,5 @@
 {
-  "$description": "Where the generated tokens go. Each output is a marked region in a stylesheet (/* @tokens:start <name> */ … /* @tokens:end <name> */); each block lists the token files whose tokens it declares, in cascade order. `stacks` say which files are in effect in a theme, for the contrast gate, Figma and Android. defaultBrand is the brand the source stylesheets are written in (Kaivo); a context can override it (the website stays AISH until it is rebranded). Builds of a brand rewrite the regions for that brand: the AISH build (plugin/scripts/build.js) puts the AISH blue back.",
+  "$description": "Where the generated tokens go. Each output is a marked region in a stylesheet (/* @tokens:start <name> */ … /* @tokens:end <name> */); each block lists the token files whose tokens it declares, in cascade order. `stacks` say which files are in effect in a theme, for the contrast gate, Figma and Android. defaultBrand is the brand the source stylesheets are written in (Kaivou); a context can override it (the website stays AISH until it is rebranded). Builds of a brand rewrite the regions for that brand: the AISH build (plugin/scripts/build.js) puts the AISH blue back.",
   "defaultBrand": "kaivo",
   "contexts": {
     "app": {

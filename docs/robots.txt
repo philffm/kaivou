@@ -16,5 +16,5 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 
-Sitemap: https://kaivo.byphil.eu/sitemap-index.xml
-Sitemap: https://kaivo.byphil.eu/sitemap-video.xml
+Sitemap: https://kaivou.byphil.eu/sitemap-index.xml
+Sitemap: https://kaivou.byphil.eu/sitemap-video.xml
