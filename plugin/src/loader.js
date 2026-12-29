@@ -250,13 +250,14 @@
   // and open AISH when one is clicked. Nothing is set or listened to on any other site.
   if (location.protocol === 'https:' && location.hostname === 'kaivou.byphil.eu') {
     document.documentElement.setAttribute('data-aish', 'installed');
-    // …/#open-aish as an address (a link in a mail or a doc) opens AISH once, then the hash is removed again.
-    const openFromSite = () => { try { const p = api.runtime.sendMessage({ action: 'aish:openFromSite' }); if (p && typeof p.catch === 'function') p.catch(() => {}); } catch (_) { /* context gone */ } };
+    // …/#open-kaivou (or the older #open-aish) as an address opens AISH once, then the hash is removed again.
+    // false = this copy of the loader is cut off: the extension was updated or reloaded while the tab stayed open.
+    const openFromSite = () => { try { const p = api.runtime.sendMessage({ action: 'aish:openFromSite' }); if (p && typeof p.catch === 'function') p.catch(() => {}); return true; } catch (_) { return false; } };
     // The page's own script may already have rewritten the address by now, so the first check also reads the URL the
     // page was opened with (the navigation entry keeps the hash).
     const navHash = () => { try { const n = performance.getEntriesByType('navigation')[0]; return n ? new URL(n.name).hash : ''; } catch (_) { return ''; } };
     const openFromHash = (first) => {
-      if ((location.hash || (first === true ? navHash() : '')) !== '#open-aish') return;
+      if (!/^#open-(kaivou|aish)$/.test(location.hash || (first === true ? navHash() : ''))) return;
       if (location.hash) { try { history.replaceState(null, '', location.pathname + location.search); } catch (_) { /* sandboxed page */ } }
       openFromSite();
     };
@@ -266,7 +267,8 @@
       const el = e.target && e.target.closest ? e.target.closest('[data-aish-open]') : null;
       if (!el) return;
       e.preventDefault();
-      openFromSite();
+      // cut off: load the page again with the hash, the fresh loader then opens AISH
+      if (!openFromSite()) { location.hash = '#open-kaivou'; location.reload(); }
     }, true);
     // Support Pass thank-you page (/thanks?session_id=…): claim the payment and show the result through attributes the
     // page styles itself by (data-aish-claim = working | pending | active | signed_in | confirm | code_required | error).

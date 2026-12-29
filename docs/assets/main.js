@@ -2186,11 +2186,20 @@ function setBilling(period) {
     document.querySelectorAll('a[href]').forEach(function (a) {
       if (!a.matches(BUTTONS) || !STORE.test(a.href)) return;
       a.setAttribute('data-aish-open', '');
-      a.setAttribute('href', '#open-aish');
+      a.setAttribute('href', '#open-kaivou');
       a.removeAttribute('target');
       a.textContent = label;
     });
   }
   swap();
   if (window.MutationObserver) new MutationObserver(swap).observe(root, { attributes: true, attributeFilter: ['data-aish'] });
+  // The loader takes the click before this runs. Not taken = it is gone (extension updated or removed while the tab was open):
+  // load the page again. The loader then opens the extension (#open-aish: every version knows it), or the store buttons are back.
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('[data-aish-open]') : null;
+    if (!a || e.defaultPrevented) return;
+    e.preventDefault();
+    location.hash = '#open-aish';
+    location.reload();
+  });
 })();

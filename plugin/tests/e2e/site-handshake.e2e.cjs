@@ -57,7 +57,7 @@ const fakeApi = https.createServer({ key: fs.readFileSync(path.join(tmp, 'k.pem'
   await a.goto('https://kaivou.byphil.eu/'); await wait(1500);
   check('1 own site: <html data-aish="installed">', (await a.evaluate(() => document.documentElement.getAttribute('data-aish'))) === 'installed');
   const btnA = await buttons(a);
-  check('1 own site: every store button reads "Open AISH"', btnA.length > 0 && btnA.every(b => b.open && b.text === 'Open AISH' && b.href === '#open-aish'), btnA.slice(0, 3));
+  check('1 own site: every store button reads "Open AISH"', btnA.length > 0 && btnA.every(b => b.open && b.text === 'Open AISH' && b.href === '#open-kaivou'), btnA.slice(0, 3));
   const textLinks = await a.evaluate(() => [...document.querySelectorAll('a[href*="chromewebstore.google.com"]')].filter(x => !x.hasAttribute('data-aish-open')).length);
   console.log('     (store text links left as they are: ' + textLinks + ')');
 
@@ -82,7 +82,7 @@ const fakeApi = https.createServer({ key: fs.readFileSync(path.join(tmp, 'k.pem'
   const b = await ctx.newPage(); await b.goto('http://localhost:8125/'); await wait(1500);
   check('3 other site: no data-aish attribute', (await b.evaluate(() => document.documentElement.hasAttribute('data-aish'))) === false);
   const btnB = await buttons(b);
-  check('3 other site: store buttons unchanged', btnB.length > 0 && btnB.every(x => !x.open && x.href !== '#open-aish'), btnB.slice(0, 2));
+  check('3 other site: store buttons unchanged', btnB.length > 0 && btnB.every(x => !x.open && x.href !== '#open-kaivou'), btnB.slice(0, 2));
 
   // 4. A forged message from a content script on another site is refused
   const cdp = await ctx.newCDPSession(b); const ctxs = [];
@@ -116,6 +116,27 @@ const fakeApi = https.createServer({ key: fs.readFileSync(path.join(tmp, 'k.pem'
   const t3 = await ctx.newPage(); await t3.goto('http://localhost:8125/thanks.html?session_id=cs_test_newbuyer0001'); await wait(1500);
   check('5 other site: no claim, nothing sent', (await t3.evaluate(() => document.documentElement.hasAttribute('data-aish-claim'))) === false && apiCalls.length === before5);
   fakeApi.close();
+  // 6. A browser that reports success but shows no popup: the app opens in a tab instead
+  const homeTabs = () => sw.evaluate(async () => (await chrome.runtime.getContexts({ contextTypes: ['TAB'] })).filter((c) => /home\.html/.test(c.documentUrl || '')).length);
+  await a.bringToFront(); await wait(500);
+  const h0 = await homeTabs();
+  await sw.evaluate(() => { self.__open = chrome.action.openPopup; chrome.action.openPopup = async () => {}; });
+  await a.locator('[data-aish-open]:visible').first().click(); await wait(2500);
+  check('6 no popup shown: the app opens in a tab', (await homeTabs()) === h0 + 1, { before: h0, after: await homeTabs() });
+  await sw.evaluate(() => { chrome.action.openPopup = self.__open; });
+
+  // 7. The extension is reloaded (an update) while the tab stays open: the click loads the page again and opens the app
+  // (switched off and on again on chrome://extensions: cuts old tabs off the same way; runtime.reload() does not come back in this harness)
+  const mgr = await ctx.newPage(); await mgr.goto('chrome://extensions/');
+  const toggle = (enabled) => mgr.evaluate(([id, on]) => chrome.management ? new Promise((r) => chrome.management.setEnabled(id, on, () => r(String((chrome.runtime.lastError || {}).message || 'ok')))) : chrome.developerPrivate.updateExtensionConfiguration({ extensionId: id, enabled: on }), [extId, enabled]);
+  await toggle(false); await wait(800); await toggle(true); await wait(2000); await mgr.close();
+  await a.bringToFront();
+  let loads = 0; a.on('load', () => { loads++; });
+  await a.locator('[data-aish-open]:visible').first().click(); await wait(4000);
+  const sw2 = ctx.serviceWorkers().find((x) => x.url().includes(extId));
+  const views = sw2 ? await sw2.evaluate(async () => (await chrome.runtime.getContexts({})).filter((c) => /(popup|home)\.html/.test(c.documentUrl || '')).map((c) => c.contextType)).catch((e) => String(e)) : 'no worker';
+  check('7 old tab after an update: page loaded again, app open', loads === 1 && Array.isArray(views) && views.length > 0, { loads, views, url: a.url() });
+
   await ctx.close(); own.close(); other.close();
   console.log(ok ? '\nALL PASS' : '\nSOME FAILED'); process.exit(ok ? 0 : 1);
 })().catch((e) => { console.error(e); process.exit(1); });
