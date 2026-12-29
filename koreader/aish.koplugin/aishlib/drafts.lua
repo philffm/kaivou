@@ -1,5 +1,5 @@
 --[[--
-Drafts: your Kaivou notes tagged #draft, each also a Markdown file in a folder of its own on this reader (Kaivo/Write/).
+Drafts: your Kaivou notes tagged #draft, each also a Markdown file in a folder of its own on this reader (Kaivou/Write/).
 The note is what syncs (record type "note", like every other); the file is what is written in. The folder lies outside the
 plugin's data folder, so the files stay when the library is disconnected. "Wipe device" removes them (main.lua).
 

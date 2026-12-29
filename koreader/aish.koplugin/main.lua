@@ -154,7 +154,7 @@ end
 function AISH:conn() return self.settings:readSetting("connection") end
 function AISH:isConnected() local c = self:conn(); return c and c.url and c.url ~= "" end
 --- A path as KOReader names the open book: real path, no doubled or trailing slashes (a home folder set as
---- "/mnt/onboard/" made "/mnt/onboard//Kaivo/…", and the open article was never recognised).
+--- "/mnt/onboard/" made "/mnt/onboard//Kaivou/…", and the open article was never recognised).
 local function normPath(p)
     if not p then return p end
     local dir, name = p:match("^(.*)/([^/]*)$")
@@ -165,15 +165,22 @@ end
 AISH.normPath = normPath
 AISH._shared = shared   -- for the tests: a restart of KOReader starts with none
 
+--- The library's folder below `base`. It was called Kaivo and before that AISH: an existing one stays in use (its files, and the
+--- books in "<folder> Books" next to it, are known by their paths).
+local function libraryFolder(base)
+    local function isDir(p) return lfs.attributes(p, "mode") == "directory" end
+    for _, name in ipairs({ "Kaivou", "Kaivo", "AISH" }) do
+        if isDir(base .. "/" .. name) or isDir(base .. "/" .. name .. " Books") then return base .. "/" .. name end
+    end
+    return base .. "/Kaivou"
+end
+
 function AISH:outDir()
     local d = self.settings:readSetting("folder")
     if not (d and d ~= "") then
         local home = G_reader_settings:readSetting("home_dir") or require("apps/filemanager/filemanagerutil").getDefaultDir()
         local base = home or DataStorage:getDataDir()
-        d = base .. "/Kaivo"
-        -- before the rename the folder was called AISH: an existing one stays in use (its files are known by their paths)
-        local old = base .. "/AISH"
-        if lfs.attributes(old, "mode") == "directory" and lfs.attributes(d, "mode") ~= "directory" then d = old end
+        d = libraryFolder(base)
     end
     return (d:gsub("//+", "/"):gsub("(.)/$", "%1"))
 end
@@ -336,7 +343,7 @@ Copy the file %1 into KOReader's home folder (over USB), or paste the code (aish
                 callback = function(touchmenu)
                     require("ui/downloadmgr"):new{
                         onConfirm = function(path)
-                            self.settings:saveSetting("folder", path .. "/Kaivo"); self:save()
+                            self.settings:saveSetting("folder", libraryFolder(path)); self:save()
                             if touchmenu then touchmenu:updateItems() end
                         end,
                     }:chooseDir()

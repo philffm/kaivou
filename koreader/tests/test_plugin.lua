@@ -71,8 +71,9 @@ mod("ffi/util", { template = function(s, ...) local a = { ... }; return (s:gsub(
     realpath = function(p) return p end, purgeDir = function(d) os.execute("rm -rf '" .. d .. "'") end })
 mod("libs/libkoreader-lfs", { attributes = function(p, what)
     if what == "modification" then return fsu.mtime(p) end
-    if fsu.exists(p) then return "file" end
-    return os.execute("test -d '" .. p .. "'") == 0 and "directory" or nil end,
+    local isDir = os.execute("test -d '" .. p .. "'")   -- first: opening a directory for reading works too
+    if isDir == 0 or isDir == true then return "directory" end
+    return fsu.exists(p) and "file" or nil end,
     touch = function(p, _, m) fsu.touch(p, m) end,
     dir = function(d) local l = fsu.ls(d); local i = 0; return function() i = i + 1; return l[i] end end })
 local opened = {}
@@ -95,7 +96,20 @@ local AISH = require("main")
 local menu = {}
 local plugin = setmetatable({ ui = { menu = { registerToMainMenu = function(_, p) p:addToMainMenu(menu) end } } }, { __index = AISH })
 plugin:init()
-local sleepFile = home .. "/Kaivo/Why we sleep what the new studies show [ka1].epub"
+-- the library's folder: "Kaivou" on a new reader; one from before the rename stays in use, also when only its books are left
+if phase == "plugin" then
+    local dir = work .. "/rename"
+    local function folder(...)
+        local base = dir .. "/" .. select("#", ...) .. table.concat({ ... }, "+"):gsub("%W", "")
+        for _, name in ipairs({ "", ... }) do fsu.mkdirp(base .. "/" .. name) end
+        G_reader_settings:saveSetting("home_dir", base)
+        return (plugin:outDir():gsub("^.*/", ""))
+    end
+    assert(folder() == "Kaivou"); assert(folder("Kaivo") == "Kaivo"); assert(folder("Kaivo Books") == "Kaivo"); assert(folder("AISH") == "AISH")
+    assert(folder("Kaivou", "Kaivo") == "Kaivou"); assert(folder("Kaivo", "AISH") == "Kaivo")
+    G_reader_settings:saveSetting("home_dir", home .. "/")
+end
+local sleepFile = home .. "/Kaivou/Why we sleep what the new studies show [ka1].epub"
 local function unzipText(file, member)
     local h = io.popen("unzip -p '" .. file .. "' '" .. member .. "' 2>/dev/null"); local t = h:read("*a"); h:close(); return t
 end
@@ -162,9 +176,9 @@ if phase == "plugin3" then
     assert(shown[#shown].text == "Wrong PIN." and fresh:isLocked())
     fresh:syncNow(); press("Unlock", "123456")
     assert(shown[#shown].text and shown[#shown].text:find("Kaivou library: 2 articles", 1, true), "synced after the PIN: " .. tostring(shown[#shown].text))
-    local books = fsu.ls(home .. "/Kaivo Books")
+    local books = fsu.ls(home .. "/Kaivou Books")
     assert(#books == 1 and books[1]:find("^Wells %- Ada Quell %(%x+%)%.epub$"), "the book added in the browser is on the reader: " .. table.concat(books, ", "))
-    assert(#fsu.read(home .. "/Kaivo Books/" .. books[1]) == 4000)
+    assert(#fsu.read(home .. "/Kaivou Books/" .. books[1]) == 4000)
     -- the reader's own Nextcloud login by QR code (the PIN stays on: the new login is sealed too)
     shown = {}
     fresh:connectWithNextcloud()
@@ -178,21 +192,21 @@ if phase == "plugin3" then
     assert(shown[#shown].text:find("Kaivou library: 2 articles", 1, true), "synced through the new login: " .. tostring(shown[#shown].text))
     -- lost: "Wipe device" in Nextcloud. The server refuses the login; the reader asks, deletes everything, confirms
     AISH._shared.secrets.password = "revoked"
-    assert(fsu.exists(home .. "/Kaivo/Write/Draft from the reader.md"))
+    assert(fsu.exists(home .. "/Kaivou/Write/Draft from the reader.md"))
     shown = {}
     fresh:syncNow()
     assert(fakeCalls[#fakeCalls - 1] == "wipe? revoked" and fakeCalls[#fakeCalls] == "wiped revoked", table.concat(fakeCalls, ", "))
-    assert(#fsu.ls(home .. "/Kaivo") == 0, "articles and drafts deleted")
-    assert(#fsu.ls(home .. "/Kaivo Books") == 0, "downloaded books deleted")
+    assert(#fsu.ls(home .. "/Kaivou") == 0, "articles and drafts deleted")
+    assert(#fsu.ls(home .. "/Kaivou Books") == 0, "downloaded books deleted")
     st = settingsStore[settingsFile]
     assert(not st.connection and not st.sealed and not st.master and not AISH._shared.secrets, "login, key and seal deleted")
     assert(not fsu.exists(work .. "/data/aish/index.json"), "library data deleted")
     assert(shown[#shown].text:find("Wipe device", 1, true))
     -- "Disconnect", unlike a wipe, leaves what was written
-    fsu.mkdirp(home .. "/Kaivo/Write"); fsu.write(home .. "/Kaivo/Write/mine.md", "mine\n")
+    fsu.mkdirp(home .. "/Kaivou/Write"); fsu.write(home .. "/Kaivou/Write/mine.md", "mine\n")
     shown = {}
     fresh:disconnect(); press("Disconnect")
-    assert(fsu.read(home .. "/Kaivo/Write/mine.md") == "mine\n", "drafts stay on disconnect")
+    assert(fsu.read(home .. "/Kaivou/Write/mine.md") == "mine\n", "drafts stay on disconnect")
     print("TEST plugin3 OK")
     os.exit(0)
 end
@@ -210,7 +224,7 @@ if phase == "plugin2" then
         if it.aish_id == "h-3" then h3 = it end
     end
     assert(ko and ko.note == "Edited in the browser.", "comment edited in the browser → note in the closed book: " .. tostring(ko and ko.note))
-    assert(fsu.read(home .. "/Kaivo/Write/Draft from the reader.md") == "Draft from the reader\n\nfinished in the browser\n", "the draft edited in the browser → its file")
+    assert(fsu.read(home .. "/Kaivou/Write/Draft from the reader.md") == "Draft from the reader\n\nfinished in the browser\n", "the draft edited in the browser → its file")
     assert(not h3, "highlight deleted in the browser → gone from the book")
     local RCo = require("readcollection")
     local arch = {}; for f in pairs(RCo.coll["Kaivou · Archive"] or {}) do arch[#arch + 1] = f end
@@ -266,7 +280,7 @@ assert(#offered == 26 and offered[1].text ~= "Code file found: connect", "used: 
 assert(not fsu.exists(home .. "/aish-library.txt"), "the code file (it holds the login) is removed after reading")
 local last = shown[#shown]
 assert(last.kind == "info" and last.text:find("Kaivou library: 2 articles", 1, true), "sync result: " .. tostring(last.text))
-local files = fsu.ls(home .. "/Kaivo")
+local files = fsu.ls(home .. "/Kaivou")
 assert(#files == 2, "2 files in the Kaivou folder of the home folder: " .. table.concat(files, ", "))
 local exam = RC.coll["Kaivou: Exam prep"]
 local n = 0; for _ in pairs(exam or {}) do n = n + 1 end
@@ -285,7 +299,7 @@ assert(opf:find("<dc:title>Why we sleep: what the new studies show</dc:title>", 
 assert(opf:find("<dc:subject>science</dc:subject>", 1, true) and opf:find("<dc:date>2026-11-02</dc:date>", 1, true), "tags, date saved")
 assert(opf:find("<dc:description>• Sleep consolidates memory.</dc:description>", 1, true), "summary as description")
 assert(opf:find('<meta name="calibre:series" content="Exam prep"/>', 1, true), "AISH collection as series")
-assert(nav:find(">Summary</a>", 1, true) and not fsu.exists(home .. "/Kaivo/.images"), "table of contents; no loose image files")
+assert(nav:find(">Summary</a>", 1, true) and not fsu.exists(home .. "/Kaivou/.images"), "table of contents; no loose image files")
 -- gesture: the newest unread article opens
 plugin:onAishOpenNewest()
 assert(opened[#opened] and opened[#opened]:find("Only a summary here", 1, true), "newest unread opened")
@@ -440,7 +454,7 @@ editor.close_callback()
 local listed = draftMenu.sub_item_table_func()
 assert(#listed == 2 and listed[2].text == "Draft from the reader", "listed under its first line")
 plugin:syncNow()
-assert(fsu.read(home .. "/Kaivo/Write/Draft from the reader.md") == "Draft from the reader\n\nsecond line\n")
+assert(fsu.read(home .. "/Kaivou/Write/Draft from the reader.md") == "Draft from the reader\n\nsecond line\n")
 assert(settingsStore[work .. "/settings/aish.lua"].last_sync.pending == 0, "the draft was sent")
 -- a library that did not change leaves the collections alone (the stamp of the last run is kept)
 assert(settingsStore[work .. "/settings/aish.lua"].collections_stamp, "the collections stamp is kept")

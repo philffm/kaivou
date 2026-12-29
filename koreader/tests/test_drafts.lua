@@ -28,9 +28,9 @@ local browser = { clock = { t = 0 }, now = clock, device = "browser" }
 local function browserEdit(id, changes) clock = clock + 1000; browser.now = clock; serverWrite(id, (S.edit(serverRead(id), changes, browser))) end
 
 local dir = os.tmpname(); os.remove(dir); fsu.mkdirp(dir)
-local write = dir .. "/Kaivo/Write"
+local write = dir .. "/Kaivou/Write"
 local function open()
-    local lib = require("aishlib.library").new({ store = server, fs = fs, dataDir = dir .. "/data", outDir = dir .. "/Kaivo", now = function() clock = clock + 1; return clock end })
+    local lib = require("aishlib.library").new({ store = server, fs = fs, dataDir = dir .. "/data", outDir = dir .. "/Kaivou", now = function() clock = clock + 1; return clock end })
     return lib, D.new({ lib = lib, dir = write, fs = fs, now = function() return math.floor(clock / 1000) end })
 end
 --- As main.lua syncs: pull, bring together, send, note what arrived.

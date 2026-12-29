@@ -1,6 +1,6 @@
 # Kaivou library for KOReader
 
-> **Renamed:** this plugin was called "AISH library". Its id stays `aish.koplugin` (so your settings, login and library carry over). An existing `AISH` folder in KOReader's home folder stays in use (new installs use `Kaivo`); the old collection names (`AISH · Inbox`, `AISH: <name>`, `AISH #<tag>`) are replaced by the new ones at the next sync.
+> **Renamed:** this plugin was called "AISH library". Its id stays `aish.koplugin` (so your settings, login and library carry over). An existing `Kaivo` or `AISH` folder in KOReader's home folder stays in use (new installs use `Kaivou`); the old collection names (`AISH · Inbox`, `AISH: <name>`, `AISH #<tag>`) are replaced by the new ones at the next sync.
 
 `aish.koplugin` keeps your **encrypted Kaivou library** on an e-reader running [KOReader](https://koreader.rocks):
 the AI summaries, the full articles, your highlights and notes. It reads the same encrypted sync place the Kaivou browser
@@ -11,7 +11,7 @@ Highlights and notes go **both ways**: what you mark on the reader appears in th
 
 ## What you get
 
-- a folder `Kaivo` in KOReader's home folder, **one EPUB per article** with real **book information**: the source as
+- a folder `Kaivou` in KOReader's home folder, **one EPUB per article** with real **book information**: the source as
   author and publisher, the date saved, the language, the **Kaivou tags as keywords**, the **AI summary as description**,
   the first **Kaivou collection as series** (numbered by date), a **cover made for each article** (always the title, with
   the site and date, and the article's best picture when it has one: icons, logos, avatars and tiny images are never
@@ -77,7 +77,7 @@ Back goes to Today, then out. The writing desk is still in the menu and as a ges
 
 ## Drafts
 
-Kaivou notes tagged `#draft` are also Markdown files in `Kaivo/Write/`. **Kaivou library → Drafts** lists them and opens
+Kaivou notes tagged `#draft` are also Markdown files in `Kaivou/Write/`. **Kaivou library → Drafts** lists them and opens
 one in a full-screen editor (hold an entry to delete it here and in Kaivou). New `.md` files put into the folder become
 drafts too. A draft changed on the reader and elsewhere is kept twice; earlier texts of a file are in `Write/.history`.
 Disconnecting leaves the folder, "Wipe device" removes it. In the extension the drafts are under Notes.

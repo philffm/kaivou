@@ -14,7 +14,7 @@ local files = {}
 local fs = { mkdirp = function() end, exists = function(p) return files[p] ~= nil end, read = function(p) return files[p] end,
     write = function(p, s) files[p] = s end, remove = function(p) files[p] = nil end }
 local now = 1000000
-local function library() return Library.new({ fs = fs, dataDir = "/data", outDir = "/books/Kaivo", now = function() now = now + 1; return now end }) end
+local function library() return Library.new({ fs = fs, dataDir = "/data", outDir = "/books/Kaivou", now = function() now = now + 1; return now end }) end
 local lib = library()
 
 local function item(dt, text, more)

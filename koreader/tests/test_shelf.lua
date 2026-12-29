@@ -23,14 +23,14 @@ local logged = {}
 local fs = { mkdirp = fsu.mkdirp, exists = function(p) return slurp(p) ~= nil end, read = slurp,
     write = function(p, s) local f = assert(io.open(p, "wb")); f:write(s); f:close() end }
 local function shelf()
-    return Shelf.new({ store = store, keys = keys, crypto = C, json = json, fs = fs, dir = work .. "/Kaivo Books", index = work .. "/shelf.json",
+    return Shelf.new({ store = store, keys = keys, crypto = C, json = json, fs = fs, dir = work .. "/Kaivou Books", index = work .. "/shelf.json",
         fingerprint = function(file) return slurp(file) == plain and book.id or "other" end, log = function(...) logged[#logged + 1] = { ... } end })
 end
 
 local res = assert(shelf().pull())
 assert(res.cards == 1 and #res.fetched == 1 and #res.failed == 0, "one book came: " .. json.encode(res))
 local file = res.fetched[1]
-assert(file == work .. "/Kaivo Books/Über Brunnen a deep book - Ada Quell (" .. book.id:sub(1, 6) .. ").epub", file)
+assert(file == work .. "/Kaivou Books/Über Brunnen a deep book - Ada Quell (" .. book.id:sub(1, 6) .. ").epub", file)
 assert(slurp(file) == plain, "the EPUB is as it was added in the browser")
 assert(shelf().files()[1] == file)
 
