@@ -1,14 +1,14 @@
 {
  "analytics-de": {
-  "duration": 18.4,
-  "bytes": 899214,
+  "duration": 18.7,
+  "bytes": 962193,
   "uploaded": "2026-10-27",
   "transcript": "Wo ist deine Lesezeit geblieben? Öffne die Analysen, und deine Bibliothek wird zum Bericht: deine Serie, die Zeit, die Zusammenfassungen dir sparen, deine Themen über die Wochen und die Wörter, zu denen du immer wieder zurückkehrst.",
   "vtt": true
  },
  "analytics-en": {
-  "duration": 17.7,
-  "bytes": 810720,
+  "duration": 18,
+  "bytes": 869986,
   "uploaded": "2026-10-27",
   "transcript": "Where did your reading time go? Open Analytics and your library becomes a report: your streak, the time summaries saved you, your topics over the weeks and the words you keep coming back to.",
   "vtt": true
@@ -42,15 +42,15 @@
   "vtt": true
  },
  "bibliothek-de": {
-  "duration": 16.4,
-  "bytes": 776946,
+  "duration": 16.3,
+  "bytes": 786515,
   "uploaded": "2026-10-20",
   "transcript": "Endlich findest du alles Gelesene wieder. Jede Zusammenfassung bleibt auf deinem Gerät. Mit Tags, Suche und Statistik.",
   "vtt": true
  },
  "bibliothek-en": {
-  "duration": 15.7,
-  "bytes": 741876,
+  "duration": 16,
+  "bytes": 736974,
   "uploaded": "2026-10-20",
   "transcript": "Your reading, finally findable. Everything you summarized stays on your device. With tags, search and stats.",
   "vtt": true
@@ -112,25 +112,25 @@
   "vtt": true
  },
  "bildung-de": {
-  "duration": 57.2,
-  "bytes": 15068961,
+  "duration": 56.5,
+  "bytes": 14716780,
   "uploaded": "2026-11-02"
  },
  "bildung-en": {
-  "duration": 52.4,
-  "bytes": 13716936,
+  "duration": 51.6,
+  "bytes": 13307661,
   "uploaded": "2026-11-02"
  },
  "digest-de": {
-  "duration": 18.9,
-  "bytes": 834956,
+  "duration": 18.8,
+  "bytes": 859945,
   "uploaded": "2026-10-20",
   "transcript": "Wir speichern viel mehr, als wir je lesen. Mach aus dem Stapel ein Digest: ein paar Artikel auswählen, und sie landen als ein Magazin auf deinem Kindle.",
   "vtt": true
  },
  "digest-en": {
-  "duration": 18.2,
-  "bytes": 786017,
+  "duration": 18.5,
+  "bytes": 808669,
   "uploaded": "2026-10-20",
   "transcript": "We save far more than we ever read. So turn the pile into one digest: pick a few saves, and they land on your Kindle as one magazine.",
   "vtt": true
@@ -199,15 +199,15 @@
   "vtt": true
  },
  "export-de": {
-  "duration": 21.4,
-  "bytes": 1016851,
+  "duration": 21.3,
+  "bytes": 1037845,
   "uploaded": "2026-10-27",
   "transcript": "Deine Zusammenfassungen gehören in deine Notizen. Jede Zusammenfassung wird zur sauberen Notiz: direkt nach Obsidian, als Markdown, Word, OpenDocument oder PDF. Mit Titel, Quelle, deinen Tags und deinen Markierungen, bereit zum Aufbewahren.",
   "vtt": true
  },
  "export-en": {
-  "duration": 20.7,
-  "bytes": 926092,
+  "duration": 21,
+  "bytes": 949310,
   "uploaded": "2026-10-27",
   "transcript": "Your summaries belong in your notes. Every summary leaves as a clean note: to Obsidian, as Markdown, Word, OpenDocument or PDF. With the title, the source, your tags and your highlights, ready to keep.",
   "vtt": true
@@ -242,14 +242,14 @@
  },
  "feeds-de": {
   "duration": 16.9,
-  "bytes": 918587,
+  "bytes": 948590,
   "uploaded": "2026-10-20",
   "transcript": "Kein Algorithmus. Dein Feed gehört dir. Du wählst deine Quellen selbst und kuratierst sie, wie du willst. Ein Klick, und du bekommst ein Briefing des ganzen Tages.",
   "vtt": true
  },
  "feeds-en": {
-  "duration": 16.2,
-  "bytes": 829429,
+  "duration": 16.5,
+  "bytes": 854862,
   "uploaded": "2026-10-20",
   "transcript": "No algorithm. Your feed is yours. You pick your sources and curate them your way. One click, and you get a briefing of the whole day.",
   "vtt": true
@@ -318,15 +318,15 @@
   "vtt": true
  },
  "ghost-de": {
-  "duration": 17.9,
-  "bytes": 1249776,
+  "duration": 18.7,
+  "bytes": 1375110,
   "uploaded": "2026-10-21",
   "transcript": "Die KI markiert, was beim Lesen zählt. Nach der Zusammenfassung markiert die KI die wichtigsten Stellen direkt im Artikel, als Geister-Markierung. Tipp eine an, um sie zu behalten, oder verwirf sie. So wird aus Überfliegen gezieltes Lesen.",
   "vtt": true
  },
  "ghost-en": {
-  "duration": 17.2,
-  "bytes": 1124860,
+  "duration": 17.5,
+  "bytes": 1165985,
   "uploaded": "2026-10-21",
   "transcript": "The AI marks what matters while you read. After the summary, the AI marks the key passages right in the article, as ghost highlights. Tap one to keep it, or dismiss it. Skimming turns into reading on purpose.",
   "vtt": true
@@ -395,15 +395,15 @@
   "vtt": true
  },
  "graph-de": {
-  "duration": 17.9,
-  "bytes": 773942,
+  "duration": 17.8,
+  "bytes": 763608,
   "uploaded": "2026-10-20",
   "transcript": "Was du liest, hängt zusammen. Dein Wissensgraph verbindet Artikel über ihre Themen. Tipp eines an, und du bekommst ein Briefing zu allem, was du darüber gelesen hast.",
   "vtt": true
  },
  "graph-en": {
-  "duration": 17.2,
-  "bytes": 699840,
+  "duration": 17.5,
+  "bytes": 721049,
   "uploaded": "2026-10-20",
   "transcript": "What you read is connected. Your knowledge graph links articles through their topics. Tap one, and you get a briefing on everything you have read about it.",
   "vtt": true
@@ -473,14 +473,14 @@
  },
  "highlights-de": {
   "duration": 20.4,
-  "bytes": 1867469,
+  "bytes": 1909081,
   "uploaded": "2026-10-20",
   "transcript": "Markieren allein bringt beim Lernen kaum etwas. Das zeigt ein großer Überblick über Lerntechniken. Also hör nicht beim Markieren auf: Frag nach, und die Antwort zeigt dir, woher sie stammt.",
   "vtt": true
  },
  "highlights-en": {
-  "duration": 19.7,
-  "bytes": 1611607,
+  "duration": 20.1,
+  "bytes": 1618781,
   "uploaded": "2026-10-20",
   "transcript": "Highlighting barely helps you learn. That is what a big review of learning techniques found. So do not stop at the highlight: ask about it, and the answer shows you where it comes from.",
   "vtt": true
@@ -549,15 +549,15 @@
   "vtt": true
  },
  "instant-de": {
-  "duration": 25.9,
-  "bytes": 961040,
+  "duration": 25.8,
+  "bytes": 957958,
   "uploaded": "2026-10-21",
   "transcript": "Warum warten, bis die Zusammenfassung fertig ist? Schalte „Sofort vorlesen“ ein, und sie wird gesprochen, während sie noch entsteht.",
   "vtt": true
  },
  "instant-en": {
-  "duration": 26.5,
-  "bytes": 934966,
+  "duration": 26.8,
+  "bytes": 935242,
   "uploaded": "2026-10-21",
   "transcript": "Why wait for the summary to finish? Switch on Instant read, and it is spoken while it is still being written.",
   "vtt": true
@@ -693,15 +693,15 @@
   "transcript": "一分钟内，看完它的全部本事！任何网页，一键摘要！ YouTube 视频？搞定！ PDF？搞定！ 每个回答都附上出处！ AI 标出关键段落！ 论文凭 DOI 自动识别！ 同一个问题，对比多个来源！ 四十一种语言！ 边写边读给你听！ 带搜索和统计的资料库！ 你的阅读，变成报告！ 你的阅读，成为知识图谱！ RSS 订阅，附每日回顾！ 只看好消息，随你选！ 选几篇文章，摘要合集立刻传送到你的电子阅读器！ 导出到 Obsidian、Word、PDF！ 你的资料库，进入你的 AI 应用！ 同步并备份到 Nextcloud、WebDAV、S3 或文件夹！ 自己的密钥、本地模型，或云端！"
  },
  "mcp-de": {
-  "duration": 25.9,
-  "bytes": 1311458,
+  "duration": 25.8,
+  "bytes": 1361968,
   "uploaded": "2026-10-27",
   "transcript": "Deine KI-App hat nie gelesen, was du liest. Claude Desktop, LM Studio oder Cursor können jetzt deine Bibliothek durchsuchen und deine Markierungen zitieren. Frag, was fällig ist, lass die besten Feed-Artikel speichern, oder bitte um deinen Jahresrückblick. Nichts läuft über unseren Server, und du bestimmst, was sie lesen dürfen.",
   "vtt": true
  },
  "mcp-en": {
-  "duration": 25.2,
-  "bytes": 1163366,
+  "duration": 25.5,
+  "bytes": 1213185,
   "uploaded": "2026-10-27",
   "transcript": "Your AI app has never read what you read. Claude Desktop, LM Studio or Cursor can now search your library and quote your highlights. Ask what is due, let it save the best from your feeds, or ask for your year, wrapped. Nothing goes through our server, and you choose what they may read.",
   "vtt": true
@@ -735,70 +735,70 @@
   "vtt": true
  },
  "montage-de": {
-  "duration": 20.1,
-  "bytes": 1462934,
+  "duration": 24.3,
+  "bytes": 2008462,
   "uploaded": "2026-10-20"
  },
  "montage-en": {
-  "duration": 19.7,
-  "bytes": 1368801,
+  "duration": 24,
+  "bytes": 1868366,
   "uploaded": "2026-10-20"
  },
  "montage-es": {
-  "duration": 19.8,
-  "bytes": 1392983,
+  "duration": 23.8,
+  "bytes": 1936197,
   "uploaded": "2026-10-20"
  },
  "montage-fr": {
-  "duration": 20.1,
-  "bytes": 1407990,
+  "duration": 24.3,
+  "bytes": 1982245,
   "uploaded": "2026-10-21"
  },
  "montage-ja": {
-  "duration": 20.1,
-  "bytes": 1473010,
+  "duration": 25,
+  "bytes": 1985291,
   "uploaded": "2026-10-20"
  },
  "montage-ko": {
-  "duration": 20.5,
-  "bytes": 1301225,
+  "duration": 24.6,
+  "bytes": 1815350,
   "uploaded": "2026-10-20"
  },
  "montage-nl": {
-  "duration": 19.6,
-  "bytes": 1404283,
+  "duration": 24.5,
+  "bytes": 1923164,
   "uploaded": "2026-10-21"
  },
  "montage-pt": {
-  "duration": 19.8,
-  "bytes": 1395915,
+  "duration": 24.3,
+  "bytes": 1936722,
   "uploaded": "2026-10-21"
  },
  "montage-sv": {
-  "duration": 20.1,
-  "bytes": 1489402,
+  "duration": 24,
+  "bytes": 1949422,
   "uploaded": "2026-10-21"
  },
  "montage-zh-tw": {
-  "duration": 20,
-  "bytes": 1513829,
+  "duration": 24.3,
+  "bytes": 1806796,
   "uploaded": "2026-10-21"
  },
  "montage-zh": {
-  "duration": 20,
-  "bytes": 1466410,
+  "duration": 24.3,
+  "bytes": 1796294,
   "uploaded": "2026-10-21"
  },
  "paper-de": {
-  "duration": 20.4,
-  "bytes": 1233941,
+  "duration": 24.5,
+  "bytes": 1141773,
   "uploaded": "2026-10-21",
   "transcript": "Preprint oder begutachtet? Wissen, bevor du zitierst. Fasse ein Paper zusammen, und es wird an seiner DOI erkannt. Studie, Review oder Preprint: du siehst es auf einen Blick. Design, Stichprobe und Grenzen werden herausgezogen, und die Quellenangabe kommt direkt aus dem DOI-Verzeichnis.",
   "vtt": true
  },
  "paper-en": {
-  "duration": 19.7,
-  "bytes": 1130718,
+  "duration": 22,
+  "bytes": 1071701,
   "uploaded": "2026-10-21",
   "transcript": "Preprint or peer-reviewed? Know before you cite. Summarize a paper and it is recognised by its DOI. Trial, review or preprint: you see it at a glance. Design, sample and limitations are pulled out, and the citation comes straight from the DOI registry.",
   "vtt": true
@@ -867,15 +867,15 @@
   "vtt": true
  },
  "pdf-de": {
-  "duration": 19.9,
-  "bytes": 1150679,
+  "duration": 19.8,
+  "bytes": 1142930,
   "uploaded": "2026-10-21",
   "transcript": "Vierundachtzig Seiten PDF. Wer liest das? Öffne ein PDF im Browser und tipp auf Zusammenfassen. Berichte, Studien, Handbücher: die Kernpunkte in Sekunden, in deiner Sprache. Und du siehst, was das Modell gelesen hat.",
   "vtt": true
  },
  "pdf-en": {
-  "duration": 19.2,
-  "bytes": 1049508,
+  "duration": 19.5,
+  "bytes": 1081794,
   "uploaded": "2026-10-21",
   "transcript": "An 84-page PDF. Who reads that? Open a PDF in your browser and tap Summarize. Reports, studies, manuals: the key points in seconds, in your language. And you can see what the model read.",
   "vtt": true
@@ -944,15 +944,15 @@
   "vtt": true
  },
  "pocket-de": {
-  "duration": 17.9,
-  "bytes": 912127,
+  "duration": 17.8,
+  "bytes": 936978,
   "uploaded": "2026-10-20",
   "transcript": "Pocket ist weg. Und jetzt? Speichere jede Seite mit einem Klick, samt Zusammenfassung. Deine Bibliothek hat Tags und Suche und schickt an deinen Kindle. Kostenlos, und alles bleibt auf deinem Gerät.",
   "vtt": true
  },
  "pocket-en": {
-  "duration": 17.2,
-  "bytes": 837416,
+  "duration": 17.9,
+  "bytes": 889482,
   "uploaded": "2026-10-20",
   "transcript": "Pocket is gone. Now what? Save any page with one click, with a summary on top. Your library has tags and search, and sends to your Kindle. Free, and it all stays on your device.",
   "vtt": true
@@ -1021,15 +1021,15 @@
   "vtt": true
  },
  "privat-de": {
-  "duration": 18.2,
-  "bytes": 804320,
+  "duration": 19.2,
+  "bytes": 810396,
   "uploaded": "2026-10-20",
   "transcript": "Datenschutz? Eine Abwägung. Wer das Risiko kennt, teilt weniger. Also wählst du: deinen eigenen API-Key, ein lokales Modell mit Ollama oder byphil Cloud ohne Einrichtung. Deine Bibliothek bleibt im Browser.",
   "vtt": true
  },
  "privat-en": {
-  "duration": 15.2,
-  "bytes": 709955,
+  "duration": 16.9,
+  "bytes": 744562,
   "uploaded": "2026-10-20",
   "transcript": "Privacy is a trade-off. When the risk is clear, people share less. So you choose: your own API key, a local model with Ollama, or byphil Cloud with no setup. Your library stays in the browser.",
   "vtt": true
@@ -1098,15 +1098,15 @@
   "vtt": true
  },
  "quellen-de": {
-  "duration": 16.4,
-  "bytes": 1264069,
+  "duration": 16.3,
+  "bytes": 1222903,
   "uploaded": "2026-10-20",
   "transcript": "KI-Antworten. Mit Beleg. Stell Folgefragen. Jede Antwort zeigt dir die Stelle im Text, aus der sie stammt.",
   "vtt": true
  },
  "quellen-en": {
-  "duration": 15.7,
-  "bytes": 1094532,
+  "duration": 16,
+  "bytes": 1123840,
   "uploaded": "2026-10-20",
   "transcript": "AI answers. With receipts. Ask follow-up questions. Every answer points to the passage it came from.",
   "vtt": true
@@ -1175,15 +1175,15 @@
   "vtt": true
  },
  "recherche-de": {
-  "duration": 21.4,
-  "bytes": 1044348,
+  "duration": 21.3,
+  "bytes": 1049496,
   "uploaded": "2026-10-21",
   "transcript": "Eine Frage, fünf Quellen. Wo widersprechen sie sich? Bündle gespeicherte Artikel unter einer Frage. Jede Quelle bekommt einen Typ: begutachtet, Preprint, Nachricht oder Meinung. Ein Klick vergleicht sie: wo sie sich einig sind, wo nicht, und was fehlt.",
   "vtt": true
  },
  "recherche-en": {
-  "duration": 20.7,
-  "bytes": 973307,
+  "duration": 21,
+  "bytes": 1002529,
   "uploaded": "2026-10-21",
   "transcript": "One question, five sources. Where do they disagree? Bundle your saved articles under one question. Every source gets a type: peer-reviewed, preprint, news or opinion. One click compares them: where they agree, where they disagree, and what is missing.",
   "vtt": true
@@ -1252,15 +1252,15 @@
   "vtt": true
  },
  "senden-de": {
-  "duration": 17.9,
-  "bytes": 978282,
+  "duration": 17.8,
+  "bytes": 963385,
   "uploaded": "2026-10-20",
   "transcript": "Von der Zusammenfassung zum Kindle. Seite zusammenfassen, Menü öffnen, an den Kindle schicken. Sekunden später liegt sie auf deinem E-Reader, bereit fürs Sofa.",
   "vtt": true
  },
  "senden-en": {
-  "duration": 17.2,
-  "bytes": 871698,
+  "duration": 17.5,
+  "bytes": 909974,
   "uploaded": "2026-10-20",
   "transcript": "From summary to Kindle. Summarize the page, open the menu, send it to your Kindle. Seconds later it is on your e-reader, ready for the couch.",
   "vtt": true
@@ -1329,15 +1329,15 @@
   "vtt": true
  },
  "sprache-de": {
-  "duration": 14.3,
-  "bytes": 717268,
+  "duration": 14.4,
+  "bytes": 729247,
   "uploaded": "2026-10-20",
   "transcript": "Fremdsprachen bremsen dich beim Lesen. Das zeigen Eyetracking-Studien, selbst bei Geübten. Zusammenfassungen in 41 Sprachen: suchen, tippen, fertig.",
   "vtt": true
  },
  "sprache-en": {
-  "duration": 12.7,
-  "bytes": 650394,
+  "duration": 14.8,
+  "bytes": 703486,
   "uploaded": "2026-10-20",
   "transcript": "You read slower in a second language. Eye-tracking studies show it, even for fluent readers. Summaries in 41 languages: search, tap, done.",
   "vtt": true
@@ -1407,14 +1407,14 @@
  },
  "stimmung-de": {
   "duration": 20.4,
-  "bytes": 873595,
+  "bytes": 895304,
   "uploaded": "2026-10-21",
   "transcript": "Deine Nachrichten haben eine Stimmung. Die KI bewertet jede Meldung von schwer bis gut. Tipp auf das Lächeln, und nur die guten Nachrichten bleiben. Und der Stimmungsverlauf zeigt dir, wie sich dein Lesen über Wochen angefühlt hat.",
   "vtt": true
  },
  "stimmung-en": {
-  "duration": 19.7,
-  "bytes": 791759,
+  "duration": 20.1,
+  "bytes": 834289,
   "uploaded": "2026-10-21",
   "transcript": "Your news diet has a mood. The AI rates every headline from heavy to good. Tap the smile, and only the good news is left. And the mood chart shows how your reading has felt over the weeks.",
   "vtt": true
@@ -1483,15 +1483,15 @@
   "vtt": true
  },
  "sync-de": {
-  "duration": 18.5,
-  "bytes": 801744,
+  "duration": 21.1,
+  "bytes": 879787,
   "uploaded": "2026-11-02",
   "transcript": "Deine Bibliothek. Dein Speicherort. Ihre Bibliothek bleibt dort, wo Sie sie haben wollen. Verbinden Sie Nextcloud, WebDAV, S3 oder einen Ordner. Die Daten werden im Browser verschlüsselt, und dieselbe Passphrase öffnet Ihre Bibliothek auf dem zweiten Gerät.",
   "vtt": true
  },
  "sync-en": {
-  "duration": 16.2,
-  "bytes": 705074,
+  "duration": 18.8,
+  "bytes": 784295,
   "uploaded": "2026-11-02",
   "transcript": "Your library. Your storage. Keep your library where you want it. Connect Nextcloud, WebDAV, S3 or a folder. Your data is encrypted in the browser, and the same passphrase opens your library on a second device.",
   "vtt": true
@@ -1518,15 +1518,15 @@
   "vtt": true
  },
  "ytvideo-de": {
-  "duration": 17.9,
-  "bytes": 1383540,
+  "duration": 19.8,
+  "bytes": 1382616,
   "uploaded": "2026-10-21",
   "transcript": "Zweiundsiebzig Minuten Vortrag. Wer hat dafür Zeit? Öffne das Video und tipp auf Zusammenfassen. Die Erweiterung liest die Untertitel, und du bekommst die Kernpunkte in deiner Sprache. Frag nach, und jede Antwort zeigt dir die Stelle im Transkript.",
   "vtt": true
  },
  "ytvideo-en": {
-  "duration": 16.2,
-  "bytes": 1220694,
+  "duration": 17.6,
+  "bytes": 1304930,
   "uploaded": "2026-10-21",
   "transcript": "A 72-minute lecture. Who has the time? Open the video and tap Summarize. The extension reads the captions, and you get the key points in your language. Ask a follow-up, and every answer shows you the passage in the transcript.",
   "vtt": true
