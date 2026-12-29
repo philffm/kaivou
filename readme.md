@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/press/kaivo-banner-en.png" alt="Kaivou: go to the source, take it with you" width="100%">
+  <img src="assets/press/kaivou-banner-en.png" alt="Kaivou: go to the source, take it with you" width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: AGPL-3.0 or commercial" src="https://img.shields.io/badge/license-AGPL--3.0%20%2B%20commercial-blue"></a>
-  <a href="https://github.com/philffm/kaivo/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/philffm/kaivo?label=version&color=0F6675"></a>
+  <a href="https://github.com/philffm/kaivou/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/philffm/kaivou?label=version&color=0F6675"></a>
   <img alt="Manifest V3" src="https://img.shields.io/badge/Manifest-V3-555">
   <img alt="Vanilla JS, no framework" src="https://img.shields.io/badge/vanilla-ES_modules-F0C36B">
   <img alt="Privacy: your key, your data" src="https://img.shields.io/badge/privacy-your_key%2C_your_data-2EA043">
@@ -34,13 +34,13 @@
 ## Screenshots
 
 <p align="center">
-  <img src="assets/press/kaivo-summary-en.png" alt="A summary with sources in the side panel" width="49%">
-  <img src="assets/press/kaivo-home-en.png" alt="The start page: today's briefing, highlights, your library, what to continue and your topics" width="49%">
+  <img src="assets/press/kaivou-summary-en.png" alt="A summary with sources in the side panel" width="49%">
+  <img src="assets/press/kaivou-home-en.png" alt="The start page: today's briefing, highlights, your library, what to continue and your topics" width="49%">
 </p>
 <p align="center">
-  <img src="assets/press/kaivo-feeds-en.png" alt="The RSS reader, with a briefing of the day" width="32%">
-  <img src="assets/press/kaivo-graph-en.png" alt="The knowledge graph links your articles by topic" width="32%">
-  <img src="assets/press/kaivo-look-en.png" alt="Brightness, look and colour scheme" width="32%">
+  <img src="assets/press/kaivou-feeds-en.png" alt="The RSS reader, with a briefing of the day" width="32%">
+  <img src="assets/press/kaivou-graph-en.png" alt="The knowledge graph links your articles by topic" width="32%">
+  <img src="assets/press/kaivou-look-en.png" alt="Brightness, look and colour scheme" width="32%">
 </p>
 
 The images (and the same set in 8 more languages) live in [`assets/press/`](assets/press/) and in the store listing.
@@ -72,7 +72,7 @@ The images (and the same set in 8 more languages) live in [`assets/press/`](asse
 - **Library sync, backup and publishing.** Keep your library in step across your devices, back it up, or publish part of it, on **your own** storage: a Nextcloud/WebDAV server, an S3-compatible bucket (AWS, Cloudflare R2, Backblaze B2, MinIO) or a folder on your computer. Encrypted places are encrypted in your browser (one passphrase) and sync both ways; readable places publish plain files and an optional viewer page with search, a timeline, a tag graph and an immersive 3D "Sky" of your saves. Nothing leaves your device until you add a place. See [Library sync](#library-sync).
 - **Your language.** 41 summary languages (including Traditional and Simplified Chinese) and an interface in 14 languages.
 - **Export.** Markdown and Obsidian export alongside Send to Kindle and LocalSend.
-- **On your phone and your e-reader.** The Android companion (APK in the [latest release](https://github.com/philffm/kaivo/releases/latest)) shares links, reads your feeds and the articles you send. The [KOReader plugin](koreader/README.md) puts your library on an e-reader as one EPUB per article, with your highlights and notes in step.
+- **On your phone and your e-reader.** The Android companion (APK in the [latest release](https://github.com/philffm/kaivou/releases/latest)) shares links, reads your feeds and the articles you send. The [KOReader plugin](koreader/README.md) puts your library on an e-reader as one EPUB per article, with your highlights and notes in step.
 
 > **How sending works.** *Send to Kindle* goes through the byphil backend, because Amazon only accepts documents by email from approved senders: add `kindle@byphil.eu` to your approved senders in your Amazon account. The free tier includes 3 Kindle sends; unlimited Kindle sends require the [Support Pass](https://byphil.eu/#pass). *LocalSend* (and the system share sheet, e.g. AirDrop) is direct: the file goes from your browser to the device you pick, works with any device running a LocalSend-compatible app, and never touches our server. See the [privacy policy](privacy.md).
 
@@ -108,7 +108,7 @@ The images (and the same set in 8 more languages) live in [`assets/press/`](asse
 ## Quick start for contributors
 
 ```bash
-git clone https://github.com/philffm/kaivo.git
+git clone https://github.com/philffm/kaivou.git
 cd ai-summary-helper
 npm ci
 npm run build          # syncs plugin/src → plugin/dev/aish-extension-<platform>
